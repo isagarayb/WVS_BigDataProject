@@ -3,9 +3,15 @@ import getpass
 import csv
 import psycopg
 
+# Locate the WVS_Preprocessing folder
+base_folder = Path(__file__).resolve().parents[1]
+
 # Find the CSV in the data_processed folder
-base_folder = Path(__file__).resolve().parent
-csv_file = base_folder / "data_processed" / "WVS_Main_Four_Generations_Complete.csv"
+csv_file = (
+    base_folder
+    / "data_processed"
+    / "WVS_Main_Four_Generations_Complete.csv"
+)
 
 expected_rows = 363149
 

@@ -1,8 +1,13 @@
 import pandas as pd
 from pathlib import Path
 
+# Define folder locations
+BASE_FOLDER = Path(__file__).resolve().parents[1]
+SCRIPT_FOLDER = Path(__file__).resolve().parent
+
+# Locate the original WVS dataset
 file_path = (
-    Path(__file__).parent
+    BASE_FOLDER
     / "data_original"
     / "WVS_Time_Series_1981-2022_csv_v5_0.csv"
 )
@@ -57,7 +62,8 @@ final["mean_weight"] = final["weight_sum"] / final["records"]
 
 final = final.sort_values(["COUNTRY_ALPHA", "S020"])
 
-output_path = Path(__file__).parent / "S018_country_wave_audit.csv"
+# Save results inside the weight incorporation folder
+output_path = SCRIPT_FOLDER / "S018_country_wave_audit.csv"
 final.to_csv(output_path, index=False)
 
 print("\n--- COUNTRY AND SURVEY YEAR WEIGHT AUDIT ---")
@@ -65,3 +71,4 @@ print("Total country-wave combinations:", len(final))
 print(final.head(30).round(4).to_string(index=False))
 
 print("\nFull results saved to:", output_path)
+

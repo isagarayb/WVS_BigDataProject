@@ -2,16 +2,20 @@ from pathlib import Path
 import pandas as pd
 
 # Folder paths
-base_folder = Path(__file__).resolve().parent
+base_folder = Path(__file__).resolve().parents[1]
+script_folder = Path(__file__).resolve().parent
 
+# Main dataset
 main_file = (
     base_folder
     / "data_processed"
     / "WVS_Main_Four_Generations.csv"
 )
 
-weights_file = base_folder / "S018_selected_weights_audit.csv"
+# Audited weights file
+weights_file = script_folder / "S018_selected_weights_audit.csv"
 
+# Output dataset with S018 weights
 output_file = (
     base_folder
     / "data_processed"

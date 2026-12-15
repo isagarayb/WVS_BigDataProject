@@ -2,21 +2,25 @@ from pathlib import Path
 import pandas as pd
 
 # Locate the folders
-base_folder = Path(__file__).resolve().parent
+base_folder = Path(__file__).resolve().parents[1]
+script_folder = Path(__file__).resolve().parent
 
+# Locate the original WVS dataset
 raw_file = (
     base_folder
     / "data_original"
     / "WVS_Time_Series_1981-2022_csv_v5_0.csv"
 )
 
+# Locate the prepared dataset
 prepared_file = (
     base_folder
     / "data_processed"
     / "WVS_Main_Four_Generations.csv"
 )
 
-output_file = base_folder / "S018_selected_weights_audit.csv"
+# Save the audit inside the weight incorporation folder
+output_file = script_folder / "S018_selected_weights_audit.csv"
 
 # Check that both input files exist
 if not raw_file.exists():
