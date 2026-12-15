@@ -1,133 +1,205 @@
-country_alpha,item_code,item_label,generation,weighted_very_important,weighted_valid_responses,weighted_very_important_percentage
-ARG,D027,Faithfulness,Baby Boomers,318.363,376.247,84.62
-ARG,D027,Faithfulness,Gen X,144.711,184.631,78.38
-ARG,D028,Adequate income,Baby Boomers,159.680,376.247,42.44
-ARG,D028,Adequate income,Gen X,69.860,184.630,37.84
-ARG,D029,Same social background,Baby Boomers,75.848,376.247,20.16
-ARG,D029,Same social background,Gen X,26.946,184.630,14.59
-ARG,D030,Respect and appreciation,Baby Boomers,337.325,376.247,89.66
-ARG,D030,Respect and appreciation,Gen X,158.683,184.631,85.95
-ARG,D031,Religious beliefs,Baby Boomers,100.798,376.247,26.79
-ARG,D031,Religious beliefs,Gen X,25.948,184.630,14.05
-ARG,D043,Common tastes and interests,Baby Boomers,226.547,376.247,60.21
-ARG,D043,Common tastes and interests,Gen X,89.820,184.630,48.65
-CHE,D027,Faithfulness,Baby Boomers,305.714,407.143,75.09
-CHE,D027,Faithfulness,Gen X,62.857,80.000,78.57
-CHE,D028,Adequate income,Baby Boomers,115.000,405.714,28.35
-CHE,D028,Adequate income,Gen X,17.857,79.286,22.52
-CHE,D029,Same social background,Baby Boomers,45.714,403.571,11.33
-CHE,D029,Same social background,Gen X,5.714,79.286,7.21
-CHE,D030,Respect and appreciation,Baby Boomers,368.572,407.857,90.37
-CHE,D030,Respect and appreciation,Gen X,72.857,78.571,92.73
-CHE,D031,Religious beliefs,Baby Boomers,52.143,390.000,13.37
-CHE,D031,Religious beliefs,Gen X,5.000,77.857,6.42
-CHE,D043,Common tastes and interests,Baby Boomers,120.000,403.572,29.73
-CHE,D043,Common tastes and interests,Gen X,20.714,77.856,26.61
-CHL,D027,Faithfulness,Baby Boomers,400.667,436.000,91.90
-CHL,D027,Faithfulness,Gen X,215.333,236.666,90.99
-CHL,D028,Adequate income,Baby Boomers,294.000,436.000,67.43
-CHL,D028,Adequate income,Gen X,138.000,236.667,58.31
-CHL,D029,Same social background,Baby Boomers,133.334,436.001,30.58
-CHL,D029,Same social background,Gen X,39.333,236.667,16.62
-CHL,D030,Respect and appreciation,Baby Boomers,416.000,436.001,95.41
-CHL,D030,Respect and appreciation,Gen X,224.667,236.667,94.93
-CHL,D031,Religious beliefs,Baby Boomers,215.334,436.001,49.39
-CHL,D031,Religious beliefs,Gen X,90.000,236.666,38.03
-CHL,D043,Common tastes and interests,Baby Boomers,268.000,436.000,61.47
-CHL,D043,Common tastes and interests,Gen X,130.667,236.667,55.21
-CHN,D027,Faithfulness,Baby Boomers,377.000,414.000,91.06
-CHN,D027,Faithfulness,Gen X,158.000,184.000,85.87
-CHN,D028,Adequate income,Baby Boomers,133.000,416.000,31.97
-CHN,D028,Adequate income,Gen X,48.000,184.000,26.09
-CHN,D029,Same social background,Baby Boomers,50.000,412.000,12.14
-CHN,D029,Same social background,Gen X,26.000,181.000,14.36
-CHN,D030,Respect and appreciation,Baby Boomers,348.000,413.000,84.26
-CHN,D030,Respect and appreciation,Gen X,140.000,184.000,76.09
-CHN,D031,Religious beliefs,Baby Boomers,25.000,408.000,6.13
-CHN,D031,Religious beliefs,Gen X,10.000,182.000,5.49
-CHN,D043,Common tastes and interests,Baby Boomers,140.000,413.000,33.90
-CHN,D043,Common tastes and interests,Gen X,74.000,184.000,40.22
-ESP,D027,Faithfulness,Baby Boomers,267.549,364.238,73.45
-ESP,D027,Faithfulness,Gen X,125.828,180.795,69.60
-ESP,D028,Adequate income,Baby Boomers,149.007,362.252,41.13
-ESP,D028,Adequate income,Gen X,66.225,180.132,36.76
-ESP,D029,Same social background,Baby Boomers,72.848,360.265,20.22
-ESP,D029,Same social background,Gen X,30.464,180.133,16.91
-ESP,D030,Respect and appreciation,Baby Boomers,282.782,362.915,77.92
-ESP,D030,Respect and appreciation,Gen X,136.424,178.808,76.30
-ESP,D031,Religious beliefs,Baby Boomers,66.887,363.576,18.40
-ESP,D031,Religious beliefs,Gen X,30.464,180.796,16.85
-ESP,D043,Common tastes and interests,Baby Boomers,153.642,362.913,42.34
-ESP,D043,Common tastes and interests,Gen X,79.470,178.808,44.44
-IND,D027,Faithfulness,Baby Boomers,464.400,494.800,93.86
-IND,D027,Faithfulness,Gen X,255.600,271.600,94.11
-IND,D028,Adequate income,Baby Boomers,295.600,494.800,59.74
-IND,D028,Adequate income,Gen X,162.000,271.600,59.65
-IND,D029,Same social background,Baby Boomers,237.600,494.800,48.02
-IND,D029,Same social background,Gen X,115.600,271.600,42.56
-IND,D030,Respect and appreciation,Baby Boomers,398.000,494.800,80.44
-IND,D030,Respect and appreciation,Gen X,213.200,271.600,78.50
-IND,D031,Religious beliefs,Baby Boomers,197.200,494.800,39.85
-IND,D031,Religious beliefs,Gen X,93.200,271.600,34.32
-IND,D043,Common tastes and interests,Baby Boomers,247.200,494.800,49.96
-IND,D043,Common tastes and interests,Gen X,126.400,271.600,46.54
-JPN,D027,Faithfulness,Baby Boomers,289.812,415.429,69.76
-JPN,D027,Faithfulness,Gen X,96.934,148.368,65.33
-JPN,D028,Adequate income,Baby Boomers,234.422,416.420,56.29
-JPN,D028,Adequate income,Gen X,74.184,147.378,50.34
-JPN,D029,Same social background,Baby Boomers,82.097,415.431,19.76
-JPN,D029,Same social background,Gen X,30.663,148.368,20.67
-JPN,D030,Respect and appreciation,Baby Boomers,313.551,417.408,75.12
-JPN,D030,Respect and appreciation,Gen X,104.847,147.379,71.14
-JPN,D031,Religious beliefs,Baby Boomers,59.347,414.442,14.32
-JPN,D031,Religious beliefs,Gen X,16.815,147.379,11.41
-JPN,D043,Common tastes and interests,Baby Boomers,109.793,413.453,26.56
-JPN,D043,Common tastes and interests,Gen X,61.325,147.379,41.61
-KOR,D027,Faithfulness,Baby Boomers,452.438,507.594,89.13
-KOR,D027,Faithfulness,Gen X,185.452,202.239,91.70
-KOR,D028,Adequate income,Baby Boomers,175.060,505.995,34.60
-KOR,D028,Adequate income,Gen X,57.554,200.640,28.69
-KOR,D029,Same social background,Baby Boomers,111.111,502.798,22.10
-KOR,D029,Same social background,Gen X,37.570,202.238,18.58
-KOR,D030,Respect and appreciation,Baby Boomers,334.133,501.998,66.56
-KOR,D030,Respect and appreciation,Gen X,140.688,200.640,70.12
-KOR,D031,Religious beliefs,Baby Boomers,107.114,500.400,21.41
-KOR,D031,Religious beliefs,Gen X,26.379,196.643,13.41
-KOR,D043,Common tastes and interests,Baby Boomers,100.719,502.798,20.03
-KOR,D043,Common tastes and interests,Gen X,46.363,199.041,23.29
-MEX,D027,Faithfulness,Baby Boomers,361.856,450.034,80.41
-MEX,D027,Faithfulness,Gen X,251.470,306.990,81.91
-MEX,D028,Adequate income,Baby Boomers,237.754,447.421,53.14
-MEX,D028,Adequate income,Gen X,171.130,307.642,55.63
-MEX,D029,Same social background,Baby Boomers,118.876,445.459,26.69
-MEX,D029,Same social background,Gen X,81.646,303.723,26.88
-MEX,D030,Respect and appreciation,Baby Boomers,393.207,448.073,87.76
-MEX,D030,Respect and appreciation,Gen X,265.839,306.989,86.60
-MEX,D031,Religious beliefs,Baby Boomers,203.135,441.541,46.01
-MEX,D031,Religious beliefs,Gen X,148.922,307.642,48.41
-MEX,D043,Common tastes and interests,Baby Boomers,256.695,446.115,57.54
-MEX,D043,Common tastes and interests,Gen X,197.910,308.296,64.19
-NGA,D027,Faithfulness,Baby Boomers,499.500,509.490,98.04
-NGA,D027,Faithfulness,Gen X,360.639,364.635,98.90
-NGA,D028,Adequate income,Baby Boomers,377.622,509.490,74.12
-NGA,D028,Adequate income,Gen X,269.730,364.635,73.97
-NGA,D029,Same social background,Baby Boomers,250.749,509.490,49.22
-NGA,D029,Same social background,Gen X,164.835,364.635,45.21
-NGA,D030,Respect and appreciation,Baby Boomers,493.506,509.490,96.86
-NGA,D030,Respect and appreciation,Gen X,351.648,364.635,96.44
-NGA,D031,Religious beliefs,Baby Boomers,419.580,509.490,82.35
-NGA,D031,Religious beliefs,Gen X,294.705,364.635,80.82
-NGA,D043,Common tastes and interests,Baby Boomers,403.596,509.490,79.22
-NGA,D043,Common tastes and interests,Gen X,285.714,364.635,78.36
-RUS,D027,Faithfulness,Baby Boomers,338.603,454.359,74.52
-RUS,D027,Faithfulness,Gen X,99.439,141.254,70.40
-RUS,D028,Adequate income,Baby Boomers,260.072,452.830,57.43
-RUS,D028,Adequate income,Gen X,79.041,141.254,55.96
-RUS,D029,Same social background,Baby Boomers,38.246,448.240,8.53
-RUS,D029,Same social background,Gen X,7.649,139.724,5.47
-RUS,D030,Respect and appreciation,Baby Boomers,352.882,453.341,77.84
-RUS,D030,Respect and appreciation,Gen X,116.777,141.764,82.37
-RUS,D031,Religious beliefs,Baby Boomers,34.166,445.691,7.67
-RUS,D031,Religious beliefs,Gen X,8.669,139.724,6.20
-RUS,D043,Common tastes and interests,Baby Boomers,155.533,446.712,34.82
-RUS,D043,Common tastes and interests,Gen X,52.014,140.235,37.09
+country_alpha,survey_wave,sample_id,age_group,item_code,item_label,generation,weighted_very_important,weighted_valid_responses,weighted_very_important_percentage
+ARG,2,3202211991,18-29,D027,Faithfulness,Baby Boomers,69.860,81.836,85.37
+ARG,2,3202211991,18-29,D027,Faithfulness,Gen X,144.711,184.631,78.38
+ARG,2,3202211991,18-29,D028,Adequate income,Baby Boomers,40.918,81.836,50.00
+ARG,2,3202211991,18-29,D028,Adequate income,Gen X,69.860,184.630,37.84
+ARG,2,3202211991,18-29,D029,Same social background,Baby Boomers,15.968,81.836,19.51
+ARG,2,3202211991,18-29,D029,Same social background,Gen X,26.946,184.630,14.59
+ARG,2,3202211991,18-29,D030,Respect and appreciation,Baby Boomers,69.860,81.836,85.37
+ARG,2,3202211991,18-29,D030,Respect and appreciation,Gen X,158.683,184.631,85.95
+ARG,2,3202211991,18-29,D031,Religious beliefs,Baby Boomers,20.958,81.836,25.61
+ARG,2,3202211991,18-29,D031,Religious beliefs,Gen X,25.948,184.630,14.05
+ARG,2,3202211991,18-29,D043,Common tastes and interests,Baby Boomers,43.912,81.836,53.66
+ARG,2,3202211991,18-29,D043,Common tastes and interests,Gen X,89.820,184.630,48.65
+ARG,2,3202211991,30-44,D027,Faithfulness,Baby Boomers,244.511,287.425,85.07
+ARG,2,3202211991,30-44,D028,Adequate income,Baby Boomers,113.772,287.425,39.58
+ARG,2,3202211991,30-44,D029,Same social background,Baby Boomers,58.882,287.425,20.49
+ARG,2,3202211991,30-44,D030,Respect and appreciation,Baby Boomers,261.477,287.425,90.97
+ARG,2,3202211991,30-44,D031,Religious beliefs,Baby Boomers,77.844,287.425,27.08
+ARG,2,3202211991,30-44,D043,Common tastes and interests,Baby Boomers,179.641,287.425,62.50
+ARG,2,3202211991,45-59,D027,Faithfulness,Baby Boomers,3.992,6.986,57.14
+ARG,2,3202211991,45-59,D028,Adequate income,Baby Boomers,4.990,6.986,71.43
+ARG,2,3202211991,45-59,D029,Same social background,Baby Boomers,0.998,6.986,14.29
+ARG,2,3202211991,45-59,D030,Respect and appreciation,Baby Boomers,5.988,6.986,85.71
+ARG,2,3202211991,45-59,D031,Religious beliefs,Baby Boomers,1.996,6.986,28.57
+ARG,2,3202211991,45-59,D043,Common tastes and interests,Baby Boomers,2.994,6.986,42.86
+CHE,2,75602211989,18-29,D027,Faithfulness,Baby Boomers,75.714,96.429,78.52
+CHE,2,75602211989,18-29,D027,Faithfulness,Gen X,62.857,80.000,78.57
+CHE,2,75602211989,18-29,D028,Adequate income,Baby Boomers,20.000,97.857,20.44
+CHE,2,75602211989,18-29,D028,Adequate income,Gen X,17.857,79.286,22.52
+CHE,2,75602211989,18-29,D029,Same social background,Baby Boomers,7.143,97.857,7.30
+CHE,2,75602211989,18-29,D029,Same social background,Gen X,5.714,79.286,7.21
+CHE,2,75602211989,18-29,D030,Respect and appreciation,Baby Boomers,89.286,97.857,91.24
+CHE,2,75602211989,18-29,D030,Respect and appreciation,Gen X,72.857,78.571,92.73
+CHE,2,75602211989,18-29,D031,Religious beliefs,Baby Boomers,7.857,94.285,8.33
+CHE,2,75602211989,18-29,D031,Religious beliefs,Gen X,5.000,77.857,6.42
+CHE,2,75602211989,18-29,D043,Common tastes and interests,Baby Boomers,28.571,97.857,29.20
+CHE,2,75602211989,18-29,D043,Common tastes and interests,Gen X,20.714,77.856,26.61
+CHE,2,75602211989,30-44,D027,Faithfulness,Baby Boomers,230.000,310.714,74.02
+CHE,2,75602211989,30-44,D028,Adequate income,Baby Boomers,95.000,307.857,30.86
+CHE,2,75602211989,30-44,D029,Same social background,Baby Boomers,38.571,305.714,12.62
+CHE,2,75602211989,30-44,D030,Respect and appreciation,Baby Boomers,279.286,310.000,90.09
+CHE,2,75602211989,30-44,D031,Religious beliefs,Baby Boomers,44.286,295.715,14.98
+CHE,2,75602211989,30-44,D043,Common tastes and interests,Baby Boomers,91.429,305.715,29.91
+CHL,2,15202211990,18-29,D027,Faithfulness,Baby Boomers,114.000,122.666,92.94
+CHL,2,15202211990,18-29,D027,Faithfulness,Gen X,215.333,236.666,90.99
+CHL,2,15202211990,18-29,D028,Adequate income,Baby Boomers,76.667,122.667,62.50
+CHL,2,15202211990,18-29,D028,Adequate income,Gen X,138.000,236.667,58.31
+CHL,2,15202211990,18-29,D029,Same social background,Baby Boomers,28.667,122.667,23.37
+CHL,2,15202211990,18-29,D029,Same social background,Gen X,39.333,236.667,16.62
+CHL,2,15202211990,18-29,D030,Respect and appreciation,Baby Boomers,116.000,122.667,94.56
+CHL,2,15202211990,18-29,D030,Respect and appreciation,Gen X,224.667,236.667,94.93
+CHL,2,15202211990,18-29,D031,Religious beliefs,Baby Boomers,54.667,122.667,44.57
+CHL,2,15202211990,18-29,D031,Religious beliefs,Gen X,90.000,236.666,38.03
+CHL,2,15202211990,18-29,D043,Common tastes and interests,Baby Boomers,72.667,122.667,59.24
+CHL,2,15202211990,18-29,D043,Common tastes and interests,Gen X,130.667,236.667,55.21
+CHL,2,15202211990,30-44,D027,Faithfulness,Baby Boomers,286.667,313.334,91.49
+CHL,2,15202211990,30-44,D028,Adequate income,Baby Boomers,217.333,313.333,69.36
+CHL,2,15202211990,30-44,D029,Same social background,Baby Boomers,104.667,313.334,33.40
+CHL,2,15202211990,30-44,D030,Respect and appreciation,Baby Boomers,300.000,313.334,95.74
+CHL,2,15202211990,30-44,D031,Religious beliefs,Baby Boomers,160.667,313.334,51.28
+CHL,2,15202211990,30-44,D043,Common tastes and interests,Baby Boomers,195.333,313.333,62.34
+CHN,2,15602211990,18-29,D027,Faithfulness,Baby Boomers,100.000,116.000,86.21
+CHN,2,15602211990,18-29,D027,Faithfulness,Gen X,158.000,184.000,85.87
+CHN,2,15602211990,18-29,D028,Adequate income,Baby Boomers,33.000,116.000,28.45
+CHN,2,15602211990,18-29,D028,Adequate income,Gen X,48.000,184.000,26.09
+CHN,2,15602211990,18-29,D029,Same social background,Baby Boomers,13.000,116.000,11.21
+CHN,2,15602211990,18-29,D029,Same social background,Gen X,26.000,181.000,14.36
+CHN,2,15602211990,18-29,D030,Respect and appreciation,Baby Boomers,98.000,116.000,84.48
+CHN,2,15602211990,18-29,D030,Respect and appreciation,Gen X,140.000,184.000,76.09
+CHN,2,15602211990,18-29,D031,Religious beliefs,Baby Boomers,3.000,116.000,2.59
+CHN,2,15602211990,18-29,D031,Religious beliefs,Gen X,10.000,182.000,5.49
+CHN,2,15602211990,18-29,D043,Common tastes and interests,Baby Boomers,46.000,116.000,39.66
+CHN,2,15602211990,18-29,D043,Common tastes and interests,Gen X,74.000,184.000,40.22
+CHN,2,15602211990,30-44,D027,Faithfulness,Baby Boomers,277.000,298.000,92.95
+CHN,2,15602211990,30-44,D028,Adequate income,Baby Boomers,100.000,300.000,33.33
+CHN,2,15602211990,30-44,D029,Same social background,Baby Boomers,37.000,296.000,12.50
+CHN,2,15602211990,30-44,D030,Respect and appreciation,Baby Boomers,250.000,297.000,84.18
+CHN,2,15602211990,30-44,D031,Religious beliefs,Baby Boomers,22.000,292.000,7.53
+CHN,2,15602211990,30-44,D043,Common tastes and interests,Baby Boomers,94.000,297.000,31.65
+ESP,2,72402211990,18-29,D027,Faithfulness,Baby Boomers,61.589,92.053,66.91
+ESP,2,72402211990,18-29,D027,Faithfulness,Gen X,125.828,180.795,69.60
+ESP,2,72402211990,18-29,D028,Adequate income,Baby Boomers,31.788,92.053,34.53
+ESP,2,72402211990,18-29,D028,Adequate income,Gen X,66.225,180.132,36.76
+ESP,2,72402211990,18-29,D029,Same social background,Baby Boomers,9.934,91.391,10.87
+ESP,2,72402211990,18-29,D029,Same social background,Gen X,30.464,180.133,16.91
+ESP,2,72402211990,18-29,D030,Respect and appreciation,Baby Boomers,73.510,92.053,79.86
+ESP,2,72402211990,18-29,D030,Respect and appreciation,Gen X,136.424,178.808,76.30
+ESP,2,72402211990,18-29,D031,Religious beliefs,Baby Boomers,10.596,92.053,11.51
+ESP,2,72402211990,18-29,D031,Religious beliefs,Gen X,30.464,180.796,16.85
+ESP,2,72402211990,18-29,D043,Common tastes and interests,Baby Boomers,34.437,91.390,37.68
+ESP,2,72402211990,18-29,D043,Common tastes and interests,Gen X,79.470,178.808,44.44
+ESP,2,72402211990,30-44,D027,Faithfulness,Baby Boomers,205.960,272.185,75.67
+ESP,2,72402211990,30-44,D028,Adequate income,Baby Boomers,117.219,270.199,43.38
+ESP,2,72402211990,30-44,D029,Same social background,Baby Boomers,62.914,268.874,23.40
+ESP,2,72402211990,30-44,D030,Respect and appreciation,Baby Boomers,209.272,270.862,77.26
+ESP,2,72402211990,30-44,D031,Religious beliefs,Baby Boomers,56.291,271.523,20.73
+ESP,2,72402211990,30-44,D043,Common tastes and interests,Baby Boomers,119.205,271.523,43.90
+IND,2,35602211990,18-29,D027,Faithfulness,Baby Boomers,100.000,106.800,93.63
+IND,2,35602211990,18-29,D027,Faithfulness,Gen X,255.600,271.600,94.11
+IND,2,35602211990,18-29,D028,Adequate income,Baby Boomers,59.600,106.800,55.81
+IND,2,35602211990,18-29,D028,Adequate income,Gen X,162.000,271.600,59.65
+IND,2,35602211990,18-29,D029,Same social background,Baby Boomers,49.200,106.800,46.07
+IND,2,35602211990,18-29,D029,Same social background,Gen X,115.600,271.600,42.56
+IND,2,35602211990,18-29,D030,Respect and appreciation,Baby Boomers,88.400,106.800,82.77
+IND,2,35602211990,18-29,D030,Respect and appreciation,Gen X,213.200,271.600,78.50
+IND,2,35602211990,18-29,D031,Religious beliefs,Baby Boomers,34.000,106.800,31.84
+IND,2,35602211990,18-29,D031,Religious beliefs,Gen X,93.200,271.600,34.32
+IND,2,35602211990,18-29,D043,Common tastes and interests,Baby Boomers,52.000,106.800,48.69
+IND,2,35602211990,18-29,D043,Common tastes and interests,Gen X,126.400,271.600,46.54
+IND,2,35602211990,30-44,D027,Faithfulness,Baby Boomers,364.400,388.000,93.92
+IND,2,35602211990,30-44,D028,Adequate income,Baby Boomers,236.000,388.000,60.82
+IND,2,35602211990,30-44,D029,Same social background,Baby Boomers,188.400,388.000,48.56
+IND,2,35602211990,30-44,D030,Respect and appreciation,Baby Boomers,309.600,388.000,79.79
+IND,2,35602211990,30-44,D031,Religious beliefs,Baby Boomers,163.200,388.000,42.06
+IND,2,35602211990,30-44,D043,Common tastes and interests,Baby Boomers,195.200,388.000,50.31
+JPN,2,39202211990,18-29,D027,Faithfulness,Baby Boomers,39.565,62.314,63.49
+JPN,2,39202211990,18-29,D027,Faithfulness,Gen X,96.934,148.368,65.33
+JPN,2,39202211990,18-29,D028,Adequate income,Baby Boomers,30.663,63.304,48.44
+JPN,2,39202211990,18-29,D028,Adequate income,Gen X,74.184,147.378,50.34
+JPN,2,39202211990,18-29,D029,Same social background,Baby Boomers,17.804,63.304,28.12
+JPN,2,39202211990,18-29,D029,Same social background,Gen X,30.663,148.368,20.67
+JPN,2,39202211990,18-29,D030,Respect and appreciation,Baby Boomers,50.445,63.303,79.69
+JPN,2,39202211990,18-29,D030,Respect and appreciation,Gen X,104.847,147.379,71.14
+JPN,2,39202211990,18-29,D031,Religious beliefs,Baby Boomers,9.891,63.304,15.62
+JPN,2,39202211990,18-29,D031,Religious beliefs,Gen X,16.815,147.379,11.41
+JPN,2,39202211990,18-29,D043,Common tastes and interests,Baby Boomers,22.750,62.315,36.51
+JPN,2,39202211990,18-29,D043,Common tastes and interests,Gen X,61.325,147.379,41.61
+JPN,2,39202211990,30-44,D027,Faithfulness,Baby Boomers,250.247,353.115,70.87
+JPN,2,39202211990,30-44,D028,Adequate income,Baby Boomers,203.759,353.116,57.70
+JPN,2,39202211990,30-44,D029,Same social background,Baby Boomers,64.293,352.127,18.26
+JPN,2,39202211990,30-44,D030,Respect and appreciation,Baby Boomers,263.106,354.105,74.30
+JPN,2,39202211990,30-44,D031,Religious beliefs,Baby Boomers,49.456,351.138,14.08
+JPN,2,39202211990,30-44,D043,Common tastes and interests,Baby Boomers,87.043,351.138,24.79
+KOR,2,41002211990,18-29,D027,Faithfulness,Baby Boomers,111.111,120.703,92.05
+KOR,2,41002211990,18-29,D027,Faithfulness,Gen X,185.452,202.239,91.70
+KOR,2,41002211990,18-29,D028,Adequate income,Baby Boomers,42.366,120.703,35.10
+KOR,2,41002211990,18-29,D028,Adequate income,Gen X,57.554,200.640,28.69
+KOR,2,41002211990,18-29,D029,Same social background,Baby Boomers,27.178,120.703,22.52
+KOR,2,41002211990,18-29,D029,Same social background,Gen X,37.570,202.238,18.58
+KOR,2,41002211990,18-29,D030,Respect and appreciation,Baby Boomers,82.334,119.104,69.13
+KOR,2,41002211990,18-29,D030,Respect and appreciation,Gen X,140.688,200.640,70.12
+KOR,2,41002211990,18-29,D031,Religious beliefs,Baby Boomers,22.382,119.105,18.79
+KOR,2,41002211990,18-29,D031,Religious beliefs,Gen X,26.379,196.643,13.41
+KOR,2,41002211990,18-29,D043,Common tastes and interests,Baby Boomers,22.382,119.105,18.79
+KOR,2,41002211990,18-29,D043,Common tastes and interests,Gen X,46.363,199.041,23.29
+KOR,2,41002211990,30-44,D027,Faithfulness,Baby Boomers,341.327,386.891,88.22
+KOR,2,41002211990,30-44,D028,Adequate income,Baby Boomers,132.694,385.292,34.44
+KOR,2,41002211990,30-44,D029,Same social background,Baby Boomers,83.933,382.095,21.97
+KOR,2,41002211990,30-44,D030,Respect and appreciation,Baby Boomers,251.799,382.894,65.76
+KOR,2,41002211990,30-44,D031,Religious beliefs,Baby Boomers,84.732,381.295,22.22
+KOR,2,41002211990,30-44,D043,Common tastes and interests,Baby Boomers,78.337,383.693,20.42
+MEX,2,48402211990,18-29,D027,Faithfulness,Baby Boomers,99.282,127.368,77.95
+MEX,2,48402211990,18-29,D027,Faithfulness,Gen X,251.470,306.990,81.91
+MEX,2,48402211990,18-29,D028,Adequate income,Baby Boomers,64.664,127.368,50.77
+MEX,2,48402211990,18-29,D028,Adequate income,Gen X,171.130,307.642,55.63
+MEX,2,48402211990,18-29,D029,Same social background,Baby Boomers,32.005,126.061,25.39
+MEX,2,48402211990,18-29,D029,Same social background,Gen X,81.646,303.723,26.88
+MEX,2,48402211990,18-29,D030,Respect and appreciation,Baby Boomers,112.345,126.062,89.12
+MEX,2,48402211990,18-29,D030,Respect and appreciation,Gen X,265.839,306.989,86.60
+MEX,2,48402211990,18-29,D031,Religious beliefs,Baby Boomers,49.641,124.755,39.79
+MEX,2,48402211990,18-29,D031,Religious beliefs,Gen X,148.922,307.642,48.41
+MEX,2,48402211990,18-29,D043,Common tastes and interests,Baby Boomers,75.114,126.715,59.28
+MEX,2,48402211990,18-29,D043,Common tastes and interests,Gen X,197.910,308.296,64.19
+MEX,2,48402211990,30-44,D027,Faithfulness,Baby Boomers,262.574,322.666,81.38
+MEX,2,48402211990,30-44,D028,Adequate income,Baby Boomers,173.090,320.053,54.08
+MEX,2,48402211990,30-44,D029,Same social background,Baby Boomers,86.871,319.398,27.20
+MEX,2,48402211990,30-44,D030,Respect and appreciation,Baby Boomers,280.862,322.011,87.22
+MEX,2,48402211990,30-44,D031,Religious beliefs,Baby Boomers,153.494,316.786,48.45
+MEX,2,48402211990,30-44,D043,Common tastes and interests,Baby Boomers,181.581,319.400,56.85
+NGA,2,56602211990,18-29,D027,Faithfulness,Baby Boomers,162.837,163.836,99.39
+NGA,2,56602211990,18-29,D027,Faithfulness,Gen X,360.639,364.635,98.90
+NGA,2,56602211990,18-29,D028,Adequate income,Baby Boomers,115.884,163.836,70.73
+NGA,2,56602211990,18-29,D028,Adequate income,Gen X,269.730,364.635,73.97
+NGA,2,56602211990,18-29,D029,Same social background,Baby Boomers,72.927,163.836,44.51
+NGA,2,56602211990,18-29,D029,Same social background,Gen X,164.835,364.635,45.21
+NGA,2,56602211990,18-29,D030,Respect and appreciation,Baby Boomers,155.844,163.836,95.12
+NGA,2,56602211990,18-29,D030,Respect and appreciation,Gen X,351.648,364.635,96.44
+NGA,2,56602211990,18-29,D031,Religious beliefs,Baby Boomers,131.868,163.836,80.49
+NGA,2,56602211990,18-29,D031,Religious beliefs,Gen X,294.705,364.635,80.82
+NGA,2,56602211990,18-29,D043,Common tastes and interests,Baby Boomers,127.872,163.836,78.05
+NGA,2,56602211990,18-29,D043,Common tastes and interests,Gen X,285.714,364.635,78.36
+NGA,2,56602211990,30-44,D027,Faithfulness,Baby Boomers,336.663,345.654,97.40
+NGA,2,56602211990,30-44,D028,Adequate income,Baby Boomers,261.738,345.654,75.72
+NGA,2,56602211990,30-44,D029,Same social background,Baby Boomers,177.822,345.654,51.45
+NGA,2,56602211990,30-44,D030,Respect and appreciation,Baby Boomers,337.662,345.654,97.69
+NGA,2,56602211990,30-44,D031,Religious beliefs,Baby Boomers,287.712,345.654,83.24
+NGA,2,56602211990,30-44,D043,Common tastes and interests,Baby Boomers,275.724,345.654,79.77
+RUS,2,64302211990,18-29,D027,Faithfulness,Baby Boomers,66.293,87.200,76.02
+RUS,2,64302211990,18-29,D027,Faithfulness,Gen X,99.439,141.254,70.40
+RUS,2,64302211990,18-29,D028,Adequate income,Baby Boomers,56.094,87.200,64.33
+RUS,2,64302211990,18-29,D028,Adequate income,Gen X,79.041,141.254,55.96
+RUS,2,64302211990,18-29,D029,Same social background,Baby Boomers,8.669,85.670,10.12
+RUS,2,64302211990,18-29,D029,Same social background,Gen X,7.649,139.724,5.47
+RUS,2,64302211990,18-29,D030,Respect and appreciation,Baby Boomers,66.803,86.691,77.06
+RUS,2,64302211990,18-29,D030,Respect and appreciation,Gen X,116.777,141.764,82.37
+RUS,2,64302211990,18-29,D031,Religious beliefs,Baby Boomers,9.179,85.671,10.71
+RUS,2,64302211990,18-29,D031,Religious beliefs,Gen X,8.669,139.724,6.20
+RUS,2,64302211990,18-29,D043,Common tastes and interests,Baby Boomers,28.047,85.671,32.74
+RUS,2,64302211990,18-29,D043,Common tastes and interests,Gen X,52.014,140.235,37.09
+RUS,2,64302211990,30-44,D027,Faithfulness,Baby Boomers,272.310,367.159,74.17
+RUS,2,64302211990,30-44,D028,Adequate income,Baby Boomers,203.978,365.630,55.79
+RUS,2,64302211990,30-44,D029,Same social background,Baby Boomers,29.577,362.570,8.16
+RUS,2,64302211990,30-44,D030,Respect and appreciation,Baby Boomers,286.079,366.650,78.03
+RUS,2,64302211990,30-44,D031,Religious beliefs,Baby Boomers,24.987,360.020,6.94
+RUS,2,64302211990,30-44,D043,Common tastes and interests,Baby Boomers,127.486,361.041,35.31

@@ -1,4 +1,6 @@
 SELECT
+    survey_wave,
+    age_group,
     item_code,
     item_label,
     generation,
@@ -25,10 +27,15 @@ WHERE response_code IN (1, 2, 3)
   AND age_group = '18-29'
 
 GROUP BY
+    survey_wave,
+    age_group,
     item_code,
     item_label,
     generation
 
 ORDER BY
+    survey_wave,
+    age_group,
     item_code,
     generation;
+

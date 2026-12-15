@@ -1,6 +1,9 @@
 WITH country_results AS (
     SELECT
         country_alpha,
+        survey_wave,
+        sample_id,
+        age_group,
         item_code,
         item_label,
         generation,
@@ -9,9 +12,11 @@ WITH country_results AS (
             WHERE response_code = 1
         ) AS weighted_very_important,
 
-        SUM(weighted_responses) AS weighted_valid_responses,
+        SUM(weighted_responses)
+            AS weighted_valid_responses,
 
-        SUM(unweighted_responses) AS unweighted_valid_responses
+        SUM(unweighted_responses)
+            AS unweighted_valid_responses
 
     FROM wvs.v_weighted_partner_expectations
 
@@ -20,6 +25,9 @@ WITH country_results AS (
 
     GROUP BY
         country_alpha,
+        survey_wave,
+        sample_id,
+        age_group,
         item_code,
         item_label,
         generation
@@ -28,6 +36,9 @@ WITH country_results AS (
 country_percentages AS (
     SELECT
         country_alpha,
+        survey_wave,
+        sample_id,
+        age_group,
         item_code,
         item_label,
         generation,
@@ -45,6 +56,9 @@ country_percentages AS (
 
 SELECT
     country_alpha,
+    survey_wave,
+    sample_id,
+    age_group,
     item_code,
     item_label,
 
@@ -78,6 +92,9 @@ FROM country_percentages
 
 GROUP BY
     country_alpha,
+    survey_wave,
+    sample_id,
+    age_group,
     item_code,
     item_label
 
@@ -85,5 +102,9 @@ HAVING
     COUNT(DISTINCT generation) = 2
 
 ORDER BY
-    item_code,
-    country_alpha;
+    country_alpha,
+    survey_wave,
+    sample_id,
+    age_group,
+    item_code;
+
