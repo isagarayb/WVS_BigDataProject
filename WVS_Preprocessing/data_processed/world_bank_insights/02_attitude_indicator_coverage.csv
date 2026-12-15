@@ -1,0 +1,25 @@
+variable,attitude,indicator,indicator_label,country_years_with_attitude,country_years_with_indicator
+A001,Importance of family,gdp_per_capita_current_usd,GDP per capita (current US$),293,285
+A001,Importance of family,youth_unemployment_percent,Youth unemployment (%),293,270
+A001,Importance of family,fertility_rate_births_per_woman,Fertility rate (births per woman),293,287
+D027,Faithfulness for successful marriage/partnership,gdp_per_capita_current_usd,GDP per capita (current US$),11,11
+D027,Faithfulness for successful marriage/partnership,youth_unemployment_percent,Youth unemployment (%),11,1
+D027,Faithfulness for successful marriage/partnership,fertility_rate_births_per_woman,Fertility rate (births per woman),11,11
+D028,Adequate income for successful marriage/partnership,gdp_per_capita_current_usd,GDP per capita (current US$),11,11
+D028,Adequate income for successful marriage/partnership,youth_unemployment_percent,Youth unemployment (%),11,1
+D028,Adequate income for successful marriage/partnership,fertility_rate_births_per_woman,Fertility rate (births per woman),11,11
+D029,Same social background for successful marriage/partnership,gdp_per_capita_current_usd,GDP per capita (current US$),11,11
+D029,Same social background for successful marriage/partnership,youth_unemployment_percent,Youth unemployment (%),11,1
+D029,Same social background for successful marriage/partnership,fertility_rate_births_per_woman,Fertility rate (births per woman),11,11
+D030,Respect and appreciation for successful marriage/partnership,gdp_per_capita_current_usd,GDP per capita (current US$),11,11
+D030,Respect and appreciation for successful marriage/partnership,youth_unemployment_percent,Youth unemployment (%),11,1
+D030,Respect and appreciation for successful marriage/partnership,fertility_rate_births_per_woman,Fertility rate (births per woman),11,11
+D031,Shared religious beliefs for successful marriage/partnership,gdp_per_capita_current_usd,GDP per capita (current US$),11,11
+D031,Shared religious beliefs for successful marriage/partnership,youth_unemployment_percent,Youth unemployment (%),11,1
+D031,Shared religious beliefs for successful marriage/partnership,fertility_rate_births_per_woman,Fertility rate (births per woman),11,11
+D043,Common tastes/interests for successful marriage/partnership,gdp_per_capita_current_usd,GDP per capita (current US$),11,11
+D043,Common tastes/interests for successful marriage/partnership,youth_unemployment_percent,Youth unemployment (%),11,1
+D043,Common tastes/interests for successful marriage/partnership,fertility_rate_births_per_woman,Fertility rate (births per woman),11,11
+F135A,Justifiability of sex before marriage,gdp_per_capita_current_usd,GDP per capita (current US$),115,111
+F135A,Justifiability of sex before marriage,youth_unemployment_percent,Youth unemployment (%),115,110
+F135A,Justifiability of sex before marriage,fertility_rate_births_per_woman,Fertility rate (births per woman),115,111
