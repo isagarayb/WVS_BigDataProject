@@ -1,0 +1,27 @@
+Source file: WVS_Time_Series_1981-2022_csv_v5_0.csv
+File size (GB): 1.285
+Rows scanned: 443,488
+Country-wave combinations: 306
+Variables profiled: 38
+Minimum respondents per generation: 30
+Country-wave combinations meeting all-four-generation threshold: 63
+Encoding: utf-8-sig
+Delimiter: ','
+Chunk size: 50,000
+
+Method notes:
+- Adult eligibility uses reported age X003 >= 18 only.
+- No calculated age from S020 - X002 is used.
+- Birth year X002 is used only to assign generation.
+- Generations: Baby Boomer 1946-1964; Generation X 1965-1980; Millennial 1981-1996; Gen Z 1997-2012.
+- Negative/blank ages are treated as unavailable, not under-18.
+- Negative/blank birth years are treated as unavailable, not as Other cohort.
+- Other cohort means a valid birth year outside the four defined generation ranges.
+- Preliminary variable validity treats nonnegative, nonblank values as valid.
+- This is a broad screening rule, not final variable-specific recoding; verify positive response codes against the WVS codebook.
+- Four-generation coverage threshold is a screening threshold, not a claim of representativeness.
+- Source CSV was not modified.
+
+New outputs:
+- four_generation_country_wave_variable_coverage.csv
+- four_generation_pooled_variable_coverage.csv

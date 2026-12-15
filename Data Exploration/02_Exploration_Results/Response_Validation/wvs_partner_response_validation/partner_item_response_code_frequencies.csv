@@ -1,0 +1,478 @@
+country_alpha,survey_year,generation,variable,response_code,provisional_label,count,percent_of_adult_generation_group,adult_generation_group_n
+ARG,1991,Baby Boomer,D027,1,Very important (expected codebook label),319,84.62,377
+ARG,1991,Baby Boomer,D027,2,Rather important (expected codebook label),43,11.41,377
+ARG,1991,Baby Boomer,D027,3,Not very important (expected codebook label),15,3.98,377
+ARG,1991,Baby Boomer,D028,1,Very important (expected codebook label),160,42.44,377
+ARG,1991,Baby Boomer,D028,2,Rather important (expected codebook label),178,47.21,377
+ARG,1991,Baby Boomer,D028,3,Not very important (expected codebook label),39,10.34,377
+ARG,1991,Baby Boomer,D029,1,Very important (expected codebook label),76,20.16,377
+ARG,1991,Baby Boomer,D029,2,Rather important (expected codebook label),115,30.5,377
+ARG,1991,Baby Boomer,D029,3,Not very important (expected codebook label),186,49.34,377
+ARG,1991,Baby Boomer,D030,1,Very important (expected codebook label),338,89.66,377
+ARG,1991,Baby Boomer,D030,2,Rather important (expected codebook label),37,9.81,377
+ARG,1991,Baby Boomer,D030,3,Not very important (expected codebook label),2,0.53,377
+ARG,1991,Baby Boomer,D031,1,Very important (expected codebook label),101,26.79,377
+ARG,1991,Baby Boomer,D031,2,Rather important (expected codebook label),78,20.69,377
+ARG,1991,Baby Boomer,D031,3,Not very important (expected codebook label),198,52.52,377
+ARG,1991,Baby Boomer,D043,1,Very important (expected codebook label),227,60.21,377
+ARG,1991,Baby Boomer,D043,2,Rather important (expected codebook label),122,32.36,377
+ARG,1991,Baby Boomer,D043,3,Not very important (expected codebook label),28,7.43,377
+ARG,1991,Generation X,D027,1,Very important (expected codebook label),145,78.38,185
+ARG,1991,Generation X,D027,2,Rather important (expected codebook label),31,16.76,185
+ARG,1991,Generation X,D027,3,Not very important (expected codebook label),9,4.86,185
+ARG,1991,Generation X,D028,1,Very important (expected codebook label),70,37.84,185
+ARG,1991,Generation X,D028,2,Rather important (expected codebook label),84,45.41,185
+ARG,1991,Generation X,D028,3,Not very important (expected codebook label),31,16.76,185
+ARG,1991,Generation X,D029,1,Very important (expected codebook label),27,14.59,185
+ARG,1991,Generation X,D029,2,Rather important (expected codebook label),38,20.54,185
+ARG,1991,Generation X,D029,3,Not very important (expected codebook label),120,64.86,185
+ARG,1991,Generation X,D030,1,Very important (expected codebook label),159,85.95,185
+ARG,1991,Generation X,D030,2,Rather important (expected codebook label),23,12.43,185
+ARG,1991,Generation X,D030,3,Not very important (expected codebook label),3,1.62,185
+ARG,1991,Generation X,D031,1,Very important (expected codebook label),26,14.05,185
+ARG,1991,Generation X,D031,2,Rather important (expected codebook label),39,21.08,185
+ARG,1991,Generation X,D031,3,Not very important (expected codebook label),120,64.86,185
+ARG,1991,Generation X,D043,1,Very important (expected codebook label),90,48.65,185
+ARG,1991,Generation X,D043,2,Rather important (expected codebook label),67,36.22,185
+ARG,1991,Generation X,D043,3,Not very important (expected codebook label),28,15.14,185
+CHE,1989,Baby Boomer,D027,-1,Negative/special code (check codebook),10,1.72,580
+CHE,1989,Baby Boomer,D027,1,Very important (expected codebook label),428,73.79,580
+CHE,1989,Baby Boomer,D027,2,Rather important (expected codebook label),126,21.72,580
+CHE,1989,Baby Boomer,D027,3,Not very important (expected codebook label),16,2.76,580
+CHE,1989,Baby Boomer,D028,-1,Negative/special code (check codebook),12,2.07,580
+CHE,1989,Baby Boomer,D028,1,Very important (expected codebook label),161,27.76,580
+CHE,1989,Baby Boomer,D028,2,Rather important (expected codebook label),299,51.55,580
+CHE,1989,Baby Boomer,D028,3,Not very important (expected codebook label),108,18.62,580
+CHE,1989,Baby Boomer,D029,-1,Negative/special code (check codebook),15,2.59,580
+CHE,1989,Baby Boomer,D029,1,Very important (expected codebook label),64,11.03,580
+CHE,1989,Baby Boomer,D029,2,Rather important (expected codebook label),180,31.03,580
+CHE,1989,Baby Boomer,D029,3,Not very important (expected codebook label),321,55.34,580
+CHE,1989,Baby Boomer,D030,-1,Negative/special code (check codebook),9,1.55,580
+CHE,1989,Baby Boomer,D030,1,Very important (expected codebook label),516,88.97,580
+CHE,1989,Baby Boomer,D030,2,Rather important (expected codebook label),50,8.62,580
+CHE,1989,Baby Boomer,D030,3,Not very important (expected codebook label),5,0.86,580
+CHE,1989,Baby Boomer,D031,-1,Negative/special code (check codebook),34,5.86,580
+CHE,1989,Baby Boomer,D031,1,Very important (expected codebook label),73,12.59,580
+CHE,1989,Baby Boomer,D031,2,Rather important (expected codebook label),154,26.55,580
+CHE,1989,Baby Boomer,D031,3,Not very important (expected codebook label),319,55.0,580
+CHE,1989,Baby Boomer,D043,-1,Negative/special code (check codebook),15,2.59,580
+CHE,1989,Baby Boomer,D043,1,Very important (expected codebook label),168,28.97,580
+CHE,1989,Baby Boomer,D043,2,Rather important (expected codebook label),243,41.9,580
+CHE,1989,Baby Boomer,D043,3,Not very important (expected codebook label),154,26.55,580
+CHE,1989,Generation X,D027,-1,Negative/special code (check codebook),3,2.61,115
+CHE,1989,Generation X,D027,1,Very important (expected codebook label),88,76.52,115
+CHE,1989,Generation X,D027,2,Rather important (expected codebook label),22,19.13,115
+CHE,1989,Generation X,D027,3,Not very important (expected codebook label),2,1.74,115
+CHE,1989,Generation X,D028,-1,Negative/special code (check codebook),4,3.48,115
+CHE,1989,Generation X,D028,1,Very important (expected codebook label),25,21.74,115
+CHE,1989,Generation X,D028,2,Rather important (expected codebook label),52,45.22,115
+CHE,1989,Generation X,D028,3,Not very important (expected codebook label),34,29.57,115
+CHE,1989,Generation X,D029,-1,Negative/special code (check codebook),4,3.48,115
+CHE,1989,Generation X,D029,1,Very important (expected codebook label),8,6.96,115
+CHE,1989,Generation X,D029,2,Rather important (expected codebook label),31,26.96,115
+CHE,1989,Generation X,D029,3,Not very important (expected codebook label),72,62.61,115
+CHE,1989,Generation X,D030,-1,Negative/special code (check codebook),5,4.35,115
+CHE,1989,Generation X,D030,1,Very important (expected codebook label),102,88.7,115
+CHE,1989,Generation X,D030,2,Rather important (expected codebook label),8,6.96,115
+CHE,1989,Generation X,D031,-1,Negative/special code (check codebook),6,5.22,115
+CHE,1989,Generation X,D031,1,Very important (expected codebook label),7,6.09,115
+CHE,1989,Generation X,D031,2,Rather important (expected codebook label),26,22.61,115
+CHE,1989,Generation X,D031,3,Not very important (expected codebook label),76,66.09,115
+CHE,1989,Generation X,D043,-1,Negative/special code (check codebook),6,5.22,115
+CHE,1989,Generation X,D043,1,Very important (expected codebook label),29,25.22,115
+CHE,1989,Generation X,D043,2,Rather important (expected codebook label),54,46.96,115
+CHE,1989,Generation X,D043,3,Not very important (expected codebook label),26,22.61,115
+CHL,1990,Baby Boomer,D027,1,Very important (expected codebook label),601,91.9,654
+CHL,1990,Baby Boomer,D027,2,Rather important (expected codebook label),35,5.35,654
+CHL,1990,Baby Boomer,D027,3,Not very important (expected codebook label),18,2.75,654
+CHL,1990,Baby Boomer,D028,1,Very important (expected codebook label),441,67.43,654
+CHL,1990,Baby Boomer,D028,2,Rather important (expected codebook label),183,27.98,654
+CHL,1990,Baby Boomer,D028,3,Not very important (expected codebook label),30,4.59,654
+CHL,1990,Baby Boomer,D029,1,Very important (expected codebook label),200,30.58,654
+CHL,1990,Baby Boomer,D029,2,Rather important (expected codebook label),195,29.82,654
+CHL,1990,Baby Boomer,D029,3,Not very important (expected codebook label),259,39.6,654
+CHL,1990,Baby Boomer,D030,1,Very important (expected codebook label),624,95.41,654
+CHL,1990,Baby Boomer,D030,2,Rather important (expected codebook label),17,2.6,654
+CHL,1990,Baby Boomer,D030,3,Not very important (expected codebook label),13,1.99,654
+CHL,1990,Baby Boomer,D031,1,Very important (expected codebook label),323,49.39,654
+CHL,1990,Baby Boomer,D031,2,Rather important (expected codebook label),195,29.82,654
+CHL,1990,Baby Boomer,D031,3,Not very important (expected codebook label),136,20.8,654
+CHL,1990,Baby Boomer,D043,1,Very important (expected codebook label),402,61.47,654
+CHL,1990,Baby Boomer,D043,2,Rather important (expected codebook label),191,29.2,654
+CHL,1990,Baby Boomer,D043,3,Not very important (expected codebook label),61,9.33,654
+CHL,1990,Generation X,D027,1,Very important (expected codebook label),323,90.99,355
+CHL,1990,Generation X,D027,2,Rather important (expected codebook label),27,7.61,355
+CHL,1990,Generation X,D027,3,Not very important (expected codebook label),5,1.41,355
+CHL,1990,Generation X,D028,1,Very important (expected codebook label),207,58.31,355
+CHL,1990,Generation X,D028,2,Rather important (expected codebook label),127,35.77,355
+CHL,1990,Generation X,D028,3,Not very important (expected codebook label),21,5.92,355
+CHL,1990,Generation X,D029,1,Very important (expected codebook label),59,16.62,355
+CHL,1990,Generation X,D029,2,Rather important (expected codebook label),103,29.01,355
+CHL,1990,Generation X,D029,3,Not very important (expected codebook label),193,54.37,355
+CHL,1990,Generation X,D030,1,Very important (expected codebook label),337,94.93,355
+CHL,1990,Generation X,D030,2,Rather important (expected codebook label),8,2.25,355
+CHL,1990,Generation X,D030,3,Not very important (expected codebook label),10,2.82,355
+CHL,1990,Generation X,D031,1,Very important (expected codebook label),135,38.03,355
+CHL,1990,Generation X,D031,2,Rather important (expected codebook label),131,36.9,355
+CHL,1990,Generation X,D031,3,Not very important (expected codebook label),89,25.07,355
+CHL,1990,Generation X,D043,1,Very important (expected codebook label),196,55.21,355
+CHL,1990,Generation X,D043,2,Rather important (expected codebook label),116,32.68,355
+CHL,1990,Generation X,D043,3,Not very important (expected codebook label),43,12.11,355
+CHN,1990,Baby Boomer,D027,-1,Negative/special code (check codebook),2,0.48,416
+CHN,1990,Baby Boomer,D027,1,Very important (expected codebook label),377,90.62,416
+CHN,1990,Baby Boomer,D027,2,Rather important (expected codebook label),35,8.41,416
+CHN,1990,Baby Boomer,D027,3,Not very important (expected codebook label),2,0.48,416
+CHN,1990,Baby Boomer,D028,1,Very important (expected codebook label),133,31.97,416
+CHN,1990,Baby Boomer,D028,2,Rather important (expected codebook label),236,56.73,416
+CHN,1990,Baby Boomer,D028,3,Not very important (expected codebook label),47,11.3,416
+CHN,1990,Baby Boomer,D029,-1,Negative/special code (check codebook),3,0.72,416
+CHN,1990,Baby Boomer,D029,-2,Negative/special code (check codebook),1,0.24,416
+CHN,1990,Baby Boomer,D029,1,Very important (expected codebook label),50,12.02,416
+CHN,1990,Baby Boomer,D029,2,Rather important (expected codebook label),143,34.38,416
+CHN,1990,Baby Boomer,D029,3,Not very important (expected codebook label),219,52.64,416
+CHN,1990,Baby Boomer,D030,-1,Negative/special code (check codebook),2,0.48,416
+CHN,1990,Baby Boomer,D030,-2,Negative/special code (check codebook),1,0.24,416
+CHN,1990,Baby Boomer,D030,1,Very important (expected codebook label),348,83.65,416
+CHN,1990,Baby Boomer,D030,2,Rather important (expected codebook label),60,14.42,416
+CHN,1990,Baby Boomer,D030,3,Not very important (expected codebook label),5,1.2,416
+CHN,1990,Baby Boomer,D031,-1,Negative/special code (check codebook),6,1.44,416
+CHN,1990,Baby Boomer,D031,-2,Negative/special code (check codebook),2,0.48,416
+CHN,1990,Baby Boomer,D031,1,Very important (expected codebook label),25,6.01,416
+CHN,1990,Baby Boomer,D031,2,Rather important (expected codebook label),37,8.89,416
+CHN,1990,Baby Boomer,D031,3,Not very important (expected codebook label),346,83.17,416
+CHN,1990,Baby Boomer,D043,-1,Negative/special code (check codebook),2,0.48,416
+CHN,1990,Baby Boomer,D043,-2,Negative/special code (check codebook),1,0.24,416
+CHN,1990,Baby Boomer,D043,1,Very important (expected codebook label),140,33.65,416
+CHN,1990,Baby Boomer,D043,2,Rather important (expected codebook label),203,48.8,416
+CHN,1990,Baby Boomer,D043,3,Not very important (expected codebook label),70,16.83,416
+CHN,1990,Generation X,D027,-1,Negative/special code (check codebook),3,1.6,187
+CHN,1990,Generation X,D027,1,Very important (expected codebook label),158,84.49,187
+CHN,1990,Generation X,D027,2,Rather important (expected codebook label),24,12.83,187
+CHN,1990,Generation X,D027,3,Not very important (expected codebook label),2,1.07,187
+CHN,1990,Generation X,D028,-1,Negative/special code (check codebook),3,1.6,187
+CHN,1990,Generation X,D028,1,Very important (expected codebook label),48,25.67,187
+CHN,1990,Generation X,D028,2,Rather important (expected codebook label),96,51.34,187
+CHN,1990,Generation X,D028,3,Not very important (expected codebook label),40,21.39,187
+CHN,1990,Generation X,D029,-1,Negative/special code (check codebook),4,2.14,187
+CHN,1990,Generation X,D029,-2,Negative/special code (check codebook),2,1.07,187
+CHN,1990,Generation X,D029,1,Very important (expected codebook label),26,13.9,187
+CHN,1990,Generation X,D029,2,Rather important (expected codebook label),42,22.46,187
+CHN,1990,Generation X,D029,3,Not very important (expected codebook label),113,60.43,187
+CHN,1990,Generation X,D030,-1,Negative/special code (check codebook),3,1.6,187
+CHN,1990,Generation X,D030,1,Very important (expected codebook label),140,74.87,187
+CHN,1990,Generation X,D030,2,Rather important (expected codebook label),41,21.93,187
+CHN,1990,Generation X,D030,3,Not very important (expected codebook label),3,1.6,187
+CHN,1990,Generation X,D031,-1,Negative/special code (check codebook),4,2.14,187
+CHN,1990,Generation X,D031,-2,Negative/special code (check codebook),1,0.53,187
+CHN,1990,Generation X,D031,1,Very important (expected codebook label),10,5.35,187
+CHN,1990,Generation X,D031,2,Rather important (expected codebook label),17,9.09,187
+CHN,1990,Generation X,D031,3,Not very important (expected codebook label),155,82.89,187
+CHN,1990,Generation X,D043,-1,Negative/special code (check codebook),3,1.6,187
+CHN,1990,Generation X,D043,1,Very important (expected codebook label),74,39.57,187
+CHN,1990,Generation X,D043,2,Rather important (expected codebook label),87,46.52,187
+CHN,1990,Generation X,D043,3,Not very important (expected codebook label),23,12.3,187
+ESP,1990,Baby Boomer,D027,-1,Negative/special code (check codebook),1,0.18,551
+ESP,1990,Baby Boomer,D027,1,Very important (expected codebook label),404,73.32,551
+ESP,1990,Baby Boomer,D027,2,Rather important (expected codebook label),129,23.41,551
+ESP,1990,Baby Boomer,D027,3,Not very important (expected codebook label),17,3.09,551
+ESP,1990,Baby Boomer,D028,-1,Negative/special code (check codebook),4,0.73,551
+ESP,1990,Baby Boomer,D028,1,Very important (expected codebook label),225,40.83,551
+ESP,1990,Baby Boomer,D028,2,Rather important (expected codebook label),259,47.01,551
+ESP,1990,Baby Boomer,D028,3,Not very important (expected codebook label),63,11.43,551
+ESP,1990,Baby Boomer,D029,-1,Negative/special code (check codebook),7,1.27,551
+ESP,1990,Baby Boomer,D029,1,Very important (expected codebook label),110,19.96,551
+ESP,1990,Baby Boomer,D029,2,Rather important (expected codebook label),181,32.85,551
+ESP,1990,Baby Boomer,D029,3,Not very important (expected codebook label),253,45.92,551
+ESP,1990,Baby Boomer,D030,-1,Negative/special code (check codebook),3,0.54,551
+ESP,1990,Baby Boomer,D030,1,Very important (expected codebook label),427,77.5,551
+ESP,1990,Baby Boomer,D030,2,Rather important (expected codebook label),110,19.96,551
+ESP,1990,Baby Boomer,D030,3,Not very important (expected codebook label),11,2.0,551
+ESP,1990,Baby Boomer,D031,-1,Negative/special code (check codebook),2,0.36,551
+ESP,1990,Baby Boomer,D031,1,Very important (expected codebook label),101,18.33,551
+ESP,1990,Baby Boomer,D031,2,Rather important (expected codebook label),153,27.77,551
+ESP,1990,Baby Boomer,D031,3,Not very important (expected codebook label),295,53.54,551
+ESP,1990,Baby Boomer,D043,-1,Negative/special code (check codebook),3,0.54,551
+ESP,1990,Baby Boomer,D043,1,Very important (expected codebook label),232,42.11,551
+ESP,1990,Baby Boomer,D043,2,Rather important (expected codebook label),257,46.64,551
+ESP,1990,Baby Boomer,D043,3,Not very important (expected codebook label),59,10.71,551
+ESP,1990,Generation X,D027,1,Very important (expected codebook label),190,69.6,273
+ESP,1990,Generation X,D027,2,Rather important (expected codebook label),69,25.27,273
+ESP,1990,Generation X,D027,3,Not very important (expected codebook label),14,5.13,273
+ESP,1990,Generation X,D028,-1,Negative/special code (check codebook),1,0.37,273
+ESP,1990,Generation X,D028,1,Very important (expected codebook label),100,36.63,273
+ESP,1990,Generation X,D028,2,Rather important (expected codebook label),128,46.89,273
+ESP,1990,Generation X,D028,3,Not very important (expected codebook label),44,16.12,273
+ESP,1990,Generation X,D029,-1,Negative/special code (check codebook),1,0.37,273
+ESP,1990,Generation X,D029,1,Very important (expected codebook label),46,16.85,273
+ESP,1990,Generation X,D029,2,Rather important (expected codebook label),70,25.64,273
+ESP,1990,Generation X,D029,3,Not very important (expected codebook label),156,57.14,273
+ESP,1990,Generation X,D030,-1,Negative/special code (check codebook),3,1.1,273
+ESP,1990,Generation X,D030,1,Very important (expected codebook label),206,75.46,273
+ESP,1990,Generation X,D030,2,Rather important (expected codebook label),57,20.88,273
+ESP,1990,Generation X,D030,3,Not very important (expected codebook label),7,2.56,273
+ESP,1990,Generation X,D031,1,Very important (expected codebook label),46,16.85,273
+ESP,1990,Generation X,D031,2,Rather important (expected codebook label),62,22.71,273
+ESP,1990,Generation X,D031,3,Not very important (expected codebook label),165,60.44,273
+ESP,1990,Generation X,D043,-1,Negative/special code (check codebook),3,1.1,273
+ESP,1990,Generation X,D043,1,Very important (expected codebook label),120,43.96,273
+ESP,1990,Generation X,D043,2,Rather important (expected codebook label),115,42.12,273
+ESP,1990,Generation X,D043,3,Not very important (expected codebook label),35,12.82,273
+IND,1990,Baby Boomer,D027,1,Very important (expected codebook label),1161,93.86,1237
+IND,1990,Baby Boomer,D027,2,Rather important (expected codebook label),68,5.5,1237
+IND,1990,Baby Boomer,D027,3,Not very important (expected codebook label),8,0.65,1237
+IND,1990,Baby Boomer,D028,1,Very important (expected codebook label),739,59.74,1237
+IND,1990,Baby Boomer,D028,2,Rather important (expected codebook label),434,35.08,1237
+IND,1990,Baby Boomer,D028,3,Not very important (expected codebook label),64,5.17,1237
+IND,1990,Baby Boomer,D029,1,Very important (expected codebook label),594,48.02,1237
+IND,1990,Baby Boomer,D029,2,Rather important (expected codebook label),442,35.73,1237
+IND,1990,Baby Boomer,D029,3,Not very important (expected codebook label),201,16.25,1237
+IND,1990,Baby Boomer,D030,1,Very important (expected codebook label),995,80.44,1237
+IND,1990,Baby Boomer,D030,2,Rather important (expected codebook label),229,18.51,1237
+IND,1990,Baby Boomer,D030,3,Not very important (expected codebook label),13,1.05,1237
+IND,1990,Baby Boomer,D031,1,Very important (expected codebook label),493,39.85,1237
+IND,1990,Baby Boomer,D031,2,Rather important (expected codebook label),537,43.41,1237
+IND,1990,Baby Boomer,D031,3,Not very important (expected codebook label),207,16.73,1237
+IND,1990,Baby Boomer,D043,1,Very important (expected codebook label),618,49.96,1237
+IND,1990,Baby Boomer,D043,2,Rather important (expected codebook label),531,42.93,1237
+IND,1990,Baby Boomer,D043,3,Not very important (expected codebook label),88,7.11,1237
+IND,1990,Generation X,D027,1,Very important (expected codebook label),639,94.11,679
+IND,1990,Generation X,D027,2,Rather important (expected codebook label),35,5.15,679
+IND,1990,Generation X,D027,3,Not very important (expected codebook label),5,0.74,679
+IND,1990,Generation X,D028,1,Very important (expected codebook label),405,59.65,679
+IND,1990,Generation X,D028,2,Rather important (expected codebook label),240,35.35,679
+IND,1990,Generation X,D028,3,Not very important (expected codebook label),34,5.01,679
+IND,1990,Generation X,D029,1,Very important (expected codebook label),289,42.56,679
+IND,1990,Generation X,D029,2,Rather important (expected codebook label),250,36.82,679
+IND,1990,Generation X,D029,3,Not very important (expected codebook label),140,20.62,679
+IND,1990,Generation X,D030,1,Very important (expected codebook label),533,78.5,679
+IND,1990,Generation X,D030,2,Rather important (expected codebook label),137,20.18,679
+IND,1990,Generation X,D030,3,Not very important (expected codebook label),9,1.33,679
+IND,1990,Generation X,D031,1,Very important (expected codebook label),233,34.32,679
+IND,1990,Generation X,D031,2,Rather important (expected codebook label),303,44.62,679
+IND,1990,Generation X,D031,3,Not very important (expected codebook label),143,21.06,679
+IND,1990,Generation X,D043,1,Very important (expected codebook label),316,46.54,679
+IND,1990,Generation X,D043,2,Rather important (expected codebook label),297,43.74,679
+IND,1990,Generation X,D043,3,Not very important (expected codebook label),66,9.72,679
+JPN,1990,Baby Boomer,D027,-1,Negative/special code (check codebook),5,1.18,425
+JPN,1990,Baby Boomer,D027,1,Very important (expected codebook label),293,68.94,425
+JPN,1990,Baby Boomer,D027,2,Rather important (expected codebook label),113,26.59,425
+JPN,1990,Baby Boomer,D027,3,Not very important (expected codebook label),14,3.29,425
+JPN,1990,Baby Boomer,D028,-1,Negative/special code (check codebook),4,0.94,425
+JPN,1990,Baby Boomer,D028,1,Very important (expected codebook label),237,55.76,425
+JPN,1990,Baby Boomer,D028,2,Rather important (expected codebook label),172,40.47,425
+JPN,1990,Baby Boomer,D028,3,Not very important (expected codebook label),12,2.82,425
+JPN,1990,Baby Boomer,D029,-1,Negative/special code (check codebook),5,1.18,425
+JPN,1990,Baby Boomer,D029,1,Very important (expected codebook label),83,19.53,425
+JPN,1990,Baby Boomer,D029,2,Rather important (expected codebook label),214,50.35,425
+JPN,1990,Baby Boomer,D029,3,Not very important (expected codebook label),123,28.94,425
+JPN,1990,Baby Boomer,D030,-1,Negative/special code (check codebook),3,0.71,425
+JPN,1990,Baby Boomer,D030,1,Very important (expected codebook label),317,74.59,425
+JPN,1990,Baby Boomer,D030,2,Rather important (expected codebook label),98,23.06,425
+JPN,1990,Baby Boomer,D030,3,Not very important (expected codebook label),7,1.65,425
+JPN,1990,Baby Boomer,D031,-1,Negative/special code (check codebook),6,1.41,425
+JPN,1990,Baby Boomer,D031,1,Very important (expected codebook label),60,14.12,425
+JPN,1990,Baby Boomer,D031,2,Rather important (expected codebook label),154,36.24,425
+JPN,1990,Baby Boomer,D031,3,Not very important (expected codebook label),205,48.24,425
+JPN,1990,Baby Boomer,D043,-1,Negative/special code (check codebook),7,1.65,425
+JPN,1990,Baby Boomer,D043,1,Very important (expected codebook label),111,26.12,425
+JPN,1990,Baby Boomer,D043,2,Rather important (expected codebook label),231,54.35,425
+JPN,1990,Baby Boomer,D043,3,Not very important (expected codebook label),76,17.88,425
+JPN,1990,Generation X,D027,1,Very important (expected codebook label),98,65.33,150
+JPN,1990,Generation X,D027,2,Rather important (expected codebook label),48,32.0,150
+JPN,1990,Generation X,D027,3,Not very important (expected codebook label),4,2.67,150
+JPN,1990,Generation X,D028,-1,Negative/special code (check codebook),1,0.67,150
+JPN,1990,Generation X,D028,1,Very important (expected codebook label),75,50.0,150
+JPN,1990,Generation X,D028,2,Rather important (expected codebook label),70,46.67,150
+JPN,1990,Generation X,D028,3,Not very important (expected codebook label),4,2.67,150
+JPN,1990,Generation X,D029,1,Very important (expected codebook label),31,20.67,150
+JPN,1990,Generation X,D029,2,Rather important (expected codebook label),65,43.33,150
+JPN,1990,Generation X,D029,3,Not very important (expected codebook label),54,36.0,150
+JPN,1990,Generation X,D030,-1,Negative/special code (check codebook),1,0.67,150
+JPN,1990,Generation X,D030,1,Very important (expected codebook label),106,70.67,150
+JPN,1990,Generation X,D030,2,Rather important (expected codebook label),43,28.67,150
+JPN,1990,Generation X,D031,-1,Negative/special code (check codebook),1,0.67,150
+JPN,1990,Generation X,D031,1,Very important (expected codebook label),17,11.33,150
+JPN,1990,Generation X,D031,2,Rather important (expected codebook label),56,37.33,150
+JPN,1990,Generation X,D031,3,Not very important (expected codebook label),76,50.67,150
+JPN,1990,Generation X,D043,-1,Negative/special code (check codebook),1,0.67,150
+JPN,1990,Generation X,D043,1,Very important (expected codebook label),62,41.33,150
+JPN,1990,Generation X,D043,2,Rather important (expected codebook label),73,48.67,150
+JPN,1990,Generation X,D043,3,Not very important (expected codebook label),14,9.33,150
+KOR,1990,Baby Boomer,D027,-2,Negative/special code (check codebook),3,0.47,638
+KOR,1990,Baby Boomer,D027,1,Very important (expected codebook label),566,88.71,638
+KOR,1990,Baby Boomer,D027,2,Rather important (expected codebook label),67,10.5,638
+KOR,1990,Baby Boomer,D027,3,Not very important (expected codebook label),2,0.31,638
+KOR,1990,Baby Boomer,D028,-2,Negative/special code (check codebook),5,0.78,638
+KOR,1990,Baby Boomer,D028,1,Very important (expected codebook label),219,34.33,638
+KOR,1990,Baby Boomer,D028,2,Rather important (expected codebook label),387,60.66,638
+KOR,1990,Baby Boomer,D028,3,Not very important (expected codebook label),27,4.23,638
+KOR,1990,Baby Boomer,D029,-2,Negative/special code (check codebook),9,1.41,638
+KOR,1990,Baby Boomer,D029,1,Very important (expected codebook label),139,21.79,638
+KOR,1990,Baby Boomer,D029,2,Rather important (expected codebook label),372,58.31,638
+KOR,1990,Baby Boomer,D029,3,Not very important (expected codebook label),118,18.5,638
+KOR,1990,Baby Boomer,D030,-2,Negative/special code (check codebook),10,1.57,638
+KOR,1990,Baby Boomer,D030,1,Very important (expected codebook label),418,65.52,638
+KOR,1990,Baby Boomer,D030,2,Rather important (expected codebook label),182,28.53,638
+KOR,1990,Baby Boomer,D030,3,Not very important (expected codebook label),28,4.39,638
+KOR,1990,Baby Boomer,D031,-2,Negative/special code (check codebook),12,1.88,638
+KOR,1990,Baby Boomer,D031,1,Very important (expected codebook label),134,21.0,638
+KOR,1990,Baby Boomer,D031,2,Rather important (expected codebook label),237,37.15,638
+KOR,1990,Baby Boomer,D031,3,Not very important (expected codebook label),255,39.97,638
+KOR,1990,Baby Boomer,D043,-2,Negative/special code (check codebook),9,1.41,638
+KOR,1990,Baby Boomer,D043,1,Very important (expected codebook label),126,19.75,638
+KOR,1990,Baby Boomer,D043,2,Rather important (expected codebook label),385,60.34,638
+KOR,1990,Baby Boomer,D043,3,Not very important (expected codebook label),118,18.5,638
+KOR,1990,Generation X,D027,1,Very important (expected codebook label),232,91.7,253
+KOR,1990,Generation X,D027,2,Rather important (expected codebook label),19,7.51,253
+KOR,1990,Generation X,D027,3,Not very important (expected codebook label),2,0.79,253
+KOR,1990,Generation X,D028,-2,Negative/special code (check codebook),2,0.79,253
+KOR,1990,Generation X,D028,1,Very important (expected codebook label),72,28.46,253
+KOR,1990,Generation X,D028,2,Rather important (expected codebook label),169,66.8,253
+KOR,1990,Generation X,D028,3,Not very important (expected codebook label),10,3.95,253
+KOR,1990,Generation X,D029,1,Very important (expected codebook label),47,18.58,253
+KOR,1990,Generation X,D029,2,Rather important (expected codebook label),156,61.66,253
+KOR,1990,Generation X,D029,3,Not very important (expected codebook label),50,19.76,253
+KOR,1990,Generation X,D030,-2,Negative/special code (check codebook),2,0.79,253
+KOR,1990,Generation X,D030,1,Very important (expected codebook label),176,69.57,253
+KOR,1990,Generation X,D030,2,Rather important (expected codebook label),67,26.48,253
+KOR,1990,Generation X,D030,3,Not very important (expected codebook label),8,3.16,253
+KOR,1990,Generation X,D031,-2,Negative/special code (check codebook),7,2.77,253
+KOR,1990,Generation X,D031,1,Very important (expected codebook label),33,13.04,253
+KOR,1990,Generation X,D031,2,Rather important (expected codebook label),93,36.76,253
+KOR,1990,Generation X,D031,3,Not very important (expected codebook label),120,47.43,253
+KOR,1990,Generation X,D043,-2,Negative/special code (check codebook),4,1.58,253
+KOR,1990,Generation X,D043,1,Very important (expected codebook label),58,22.92,253
+KOR,1990,Generation X,D043,2,Rather important (expected codebook label),149,58.89,253
+KOR,1990,Generation X,D043,3,Not very important (expected codebook label),42,16.6,253
+MEX,1990,Baby Boomer,D027,-2,Negative/special code (check codebook),1,0.14,690
+MEX,1990,Baby Boomer,D027,1,Very important (expected codebook label),554,80.29,690
+MEX,1990,Baby Boomer,D027,2,Rather important (expected codebook label),108,15.65,690
+MEX,1990,Baby Boomer,D027,3,Not very important (expected codebook label),27,3.91,690
+MEX,1990,Baby Boomer,D028,-2,Negative/special code (check codebook),5,0.72,690
+MEX,1990,Baby Boomer,D028,1,Very important (expected codebook label),364,52.75,690
+MEX,1990,Baby Boomer,D028,2,Rather important (expected codebook label),287,41.59,690
+MEX,1990,Baby Boomer,D028,3,Not very important (expected codebook label),34,4.93,690
+MEX,1990,Baby Boomer,D029,-2,Negative/special code (check codebook),8,1.16,690
+MEX,1990,Baby Boomer,D029,1,Very important (expected codebook label),182,26.38,690
+MEX,1990,Baby Boomer,D029,2,Rather important (expected codebook label),254,36.81,690
+MEX,1990,Baby Boomer,D029,3,Not very important (expected codebook label),246,35.65,690
+MEX,1990,Baby Boomer,D030,-2,Negative/special code (check codebook),4,0.58,690
+MEX,1990,Baby Boomer,D030,1,Very important (expected codebook label),602,87.25,690
+MEX,1990,Baby Boomer,D030,2,Rather important (expected codebook label),65,9.42,690
+MEX,1990,Baby Boomer,D030,3,Not very important (expected codebook label),19,2.75,690
+MEX,1990,Baby Boomer,D031,-2,Negative/special code (check codebook),14,2.03,690
+MEX,1990,Baby Boomer,D031,1,Very important (expected codebook label),311,45.07,690
+MEX,1990,Baby Boomer,D031,2,Rather important (expected codebook label),226,32.75,690
+MEX,1990,Baby Boomer,D031,3,Not very important (expected codebook label),139,20.14,690
+MEX,1990,Baby Boomer,D043,-2,Negative/special code (check codebook),7,1.01,690
+MEX,1990,Baby Boomer,D043,1,Very important (expected codebook label),393,56.96,690
+MEX,1990,Baby Boomer,D043,2,Rather important (expected codebook label),245,35.51,690
+MEX,1990,Baby Boomer,D043,3,Not very important (expected codebook label),45,6.52,690
+MEX,1990,Generation X,D027,-2,Negative/special code (check codebook),4,0.84,474
+MEX,1990,Generation X,D027,1,Very important (expected codebook label),385,81.22,474
+MEX,1990,Generation X,D027,2,Rather important (expected codebook label),75,15.82,474
+MEX,1990,Generation X,D027,3,Not very important (expected codebook label),10,2.11,474
+MEX,1990,Generation X,D028,-2,Negative/special code (check codebook),3,0.63,474
+MEX,1990,Generation X,D028,1,Very important (expected codebook label),262,55.27,474
+MEX,1990,Generation X,D028,2,Rather important (expected codebook label),186,39.24,474
+MEX,1990,Generation X,D028,3,Not very important (expected codebook label),23,4.85,474
+MEX,1990,Generation X,D029,-2,Negative/special code (check codebook),9,1.9,474
+MEX,1990,Generation X,D029,1,Very important (expected codebook label),125,26.37,474
+MEX,1990,Generation X,D029,2,Rather important (expected codebook label),171,36.08,474
+MEX,1990,Generation X,D029,3,Not very important (expected codebook label),169,35.65,474
+MEX,1990,Generation X,D030,-2,Negative/special code (check codebook),4,0.84,474
+MEX,1990,Generation X,D030,1,Very important (expected codebook label),407,85.86,474
+MEX,1990,Generation X,D030,2,Rather important (expected codebook label),53,11.18,474
+MEX,1990,Generation X,D030,3,Not very important (expected codebook label),10,2.11,474
+MEX,1990,Generation X,D031,-2,Negative/special code (check codebook),3,0.63,474
+MEX,1990,Generation X,D031,1,Very important (expected codebook label),228,48.1,474
+MEX,1990,Generation X,D031,2,Rather important (expected codebook label),156,32.91,474
+MEX,1990,Generation X,D031,3,Not very important (expected codebook label),87,18.35,474
+MEX,1990,Generation X,D043,-2,Negative/special code (check codebook),2,0.42,474
+MEX,1990,Generation X,D043,1,Very important (expected codebook label),303,63.92,474
+MEX,1990,Generation X,D043,2,Rather important (expected codebook label),142,29.96,474
+MEX,1990,Generation X,D043,3,Not very important (expected codebook label),27,5.7,474
+NGA,1990,Baby Boomer,D027,1,Very important (expected codebook label),500,98.04,510
+NGA,1990,Baby Boomer,D027,2,Rather important (expected codebook label),6,1.18,510
+NGA,1990,Baby Boomer,D027,3,Not very important (expected codebook label),4,0.78,510
+NGA,1990,Baby Boomer,D028,1,Very important (expected codebook label),378,74.12,510
+NGA,1990,Baby Boomer,D028,2,Rather important (expected codebook label),85,16.67,510
+NGA,1990,Baby Boomer,D028,3,Not very important (expected codebook label),47,9.22,510
+NGA,1990,Baby Boomer,D029,1,Very important (expected codebook label),251,49.22,510
+NGA,1990,Baby Boomer,D029,2,Rather important (expected codebook label),117,22.94,510
+NGA,1990,Baby Boomer,D029,3,Not very important (expected codebook label),142,27.84,510
+NGA,1990,Baby Boomer,D030,1,Very important (expected codebook label),494,96.86,510
+NGA,1990,Baby Boomer,D030,2,Rather important (expected codebook label),14,2.75,510
+NGA,1990,Baby Boomer,D030,3,Not very important (expected codebook label),2,0.39,510
+NGA,1990,Baby Boomer,D031,1,Very important (expected codebook label),420,82.35,510
+NGA,1990,Baby Boomer,D031,2,Rather important (expected codebook label),36,7.06,510
+NGA,1990,Baby Boomer,D031,3,Not very important (expected codebook label),54,10.59,510
+NGA,1990,Baby Boomer,D043,1,Very important (expected codebook label),404,79.22,510
+NGA,1990,Baby Boomer,D043,2,Rather important (expected codebook label),68,13.33,510
+NGA,1990,Baby Boomer,D043,3,Not very important (expected codebook label),38,7.45,510
+NGA,1990,Generation X,D027,1,Very important (expected codebook label),361,98.9,365
+NGA,1990,Generation X,D027,2,Rather important (expected codebook label),3,0.82,365
+NGA,1990,Generation X,D027,3,Not very important (expected codebook label),1,0.27,365
+NGA,1990,Generation X,D028,1,Very important (expected codebook label),270,73.97,365
+NGA,1990,Generation X,D028,2,Rather important (expected codebook label),57,15.62,365
+NGA,1990,Generation X,D028,3,Not very important (expected codebook label),38,10.41,365
+NGA,1990,Generation X,D029,1,Very important (expected codebook label),165,45.21,365
+NGA,1990,Generation X,D029,2,Rather important (expected codebook label),80,21.92,365
+NGA,1990,Generation X,D029,3,Not very important (expected codebook label),120,32.88,365
+NGA,1990,Generation X,D030,1,Very important (expected codebook label),352,96.44,365
+NGA,1990,Generation X,D030,2,Rather important (expected codebook label),10,2.74,365
+NGA,1990,Generation X,D030,3,Not very important (expected codebook label),3,0.82,365
+NGA,1990,Generation X,D031,1,Very important (expected codebook label),295,80.82,365
+NGA,1990,Generation X,D031,2,Rather important (expected codebook label),31,8.49,365
+NGA,1990,Generation X,D031,3,Not very important (expected codebook label),39,10.68,365
+NGA,1990,Generation X,D043,1,Very important (expected codebook label),286,78.36,365
+NGA,1990,Generation X,D043,2,Rather important (expected codebook label),42,11.51,365
+NGA,1990,Generation X,D043,3,Not very important (expected codebook label),37,10.14,365
+RUS,1990,Baby Boomer,D027,-2,Negative/special code (check codebook),2,0.22,893
+RUS,1990,Baby Boomer,D027,1,Very important (expected codebook label),664,74.36,893
+RUS,1990,Baby Boomer,D027,2,Rather important (expected codebook label),186,20.83,893
+RUS,1990,Baby Boomer,D027,3,Not very important (expected codebook label),41,4.59,893
+RUS,1990,Baby Boomer,D028,-2,Negative/special code (check codebook),5,0.56,893
+RUS,1990,Baby Boomer,D028,1,Very important (expected codebook label),510,57.11,893
+RUS,1990,Baby Boomer,D028,2,Rather important (expected codebook label),336,37.63,893
+RUS,1990,Baby Boomer,D028,3,Not very important (expected codebook label),42,4.7,893
+RUS,1990,Baby Boomer,D029,-2,Negative/special code (check codebook),14,1.57,893
+RUS,1990,Baby Boomer,D029,1,Very important (expected codebook label),75,8.4,893
+RUS,1990,Baby Boomer,D029,2,Rather important (expected codebook label),160,17.92,893
+RUS,1990,Baby Boomer,D029,3,Not very important (expected codebook label),644,72.12,893
+RUS,1990,Baby Boomer,D030,-2,Negative/special code (check codebook),4,0.45,893
+RUS,1990,Baby Boomer,D030,1,Very important (expected codebook label),692,77.49,893
+RUS,1990,Baby Boomer,D030,2,Rather important (expected codebook label),180,20.16,893
+RUS,1990,Baby Boomer,D030,3,Not very important (expected codebook label),17,1.9,893
+RUS,1990,Baby Boomer,D031,-2,Negative/special code (check codebook),19,2.13,893
+RUS,1990,Baby Boomer,D031,1,Very important (expected codebook label),67,7.5,893
+RUS,1990,Baby Boomer,D031,2,Rather important (expected codebook label),125,14.0,893
+RUS,1990,Baby Boomer,D031,3,Not very important (expected codebook label),682,76.37,893
+RUS,1990,Baby Boomer,D043,-2,Negative/special code (check codebook),17,1.9,893
+RUS,1990,Baby Boomer,D043,1,Very important (expected codebook label),305,34.15,893
+RUS,1990,Baby Boomer,D043,2,Rather important (expected codebook label),432,48.38,893
+RUS,1990,Baby Boomer,D043,3,Not very important (expected codebook label),139,15.57,893
+RUS,1990,Generation X,D027,-2,Negative/special code (check codebook),5,1.77,282
+RUS,1990,Generation X,D027,1,Very important (expected codebook label),195,69.15,282
+RUS,1990,Generation X,D027,2,Rather important (expected codebook label),70,24.82,282
+RUS,1990,Generation X,D027,3,Not very important (expected codebook label),12,4.26,282
+RUS,1990,Generation X,D028,-2,Negative/special code (check codebook),5,1.77,282
+RUS,1990,Generation X,D028,1,Very important (expected codebook label),155,54.96,282
+RUS,1990,Generation X,D028,2,Rather important (expected codebook label),109,38.65,282
+RUS,1990,Generation X,D028,3,Not very important (expected codebook label),13,4.61,282
+RUS,1990,Generation X,D029,-2,Negative/special code (check codebook),8,2.84,282
+RUS,1990,Generation X,D029,1,Very important (expected codebook label),15,5.32,282
+RUS,1990,Generation X,D029,2,Rather important (expected codebook label),48,17.02,282
+RUS,1990,Generation X,D029,3,Not very important (expected codebook label),211,74.82,282
+RUS,1990,Generation X,D030,-2,Negative/special code (check codebook),4,1.42,282
+RUS,1990,Generation X,D030,1,Very important (expected codebook label),229,81.21,282
+RUS,1990,Generation X,D030,2,Rather important (expected codebook label),45,15.96,282
+RUS,1990,Generation X,D030,3,Not very important (expected codebook label),4,1.42,282
+RUS,1990,Generation X,D031,-2,Negative/special code (check codebook),8,2.84,282
+RUS,1990,Generation X,D031,1,Very important (expected codebook label),17,6.03,282
+RUS,1990,Generation X,D031,2,Rather important (expected codebook label),47,16.67,282
+RUS,1990,Generation X,D031,3,Not very important (expected codebook label),210,74.47,282
+RUS,1990,Generation X,D043,-2,Negative/special code (check codebook),7,2.48,282
+RUS,1990,Generation X,D043,1,Very important (expected codebook label),102,36.17,282
+RUS,1990,Generation X,D043,2,Rather important (expected codebook label),129,45.74,282
+RUS,1990,Generation X,D043,3,Not very important (expected codebook label),44,15.6,282

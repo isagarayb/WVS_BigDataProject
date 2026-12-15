@@ -1,0 +1,7 @@
+Generation_A,Generation_B,Common_countries,Adjusted_Rand_Index
+Baby Boomers,Gen X,63,0.33394720687538365
+Baby Boomers,Millennials,63,0.4141053263152153
+Baby Boomers,Gen Z,63,0.33431184693656024
+Gen X,Millennials,63,0.758171601265524
+Gen X,Gen Z,63,0.2297554989143774
+Millennials,Gen Z,63,0.22985001368660507

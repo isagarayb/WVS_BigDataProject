@@ -1,0 +1,7 @@
+variable,country_wave_combinations_in_dataset,country_waves_with_any_nonnegative_responses,country_waves_with_valid_responses_in_all_four_generations,adult_records_across_country_waves,nonnegative_responses,nonnegative_response_percent,baby_boomer_country_waves_with_valid,baby_boomer_country_waves_min_n_and_valid,baby_boomer_adult_n,baby_boomer_valid_n,generation_x_country_waves_with_valid,generation_x_country_waves_min_n_and_valid,generation_x_adult_n,generation_x_valid_n,millennial_country_waves_with_valid,millennial_country_waves_min_n_and_valid,millennial_adult_n,millennial_valid_n,gen_z_country_waves_with_valid,gen_z_country_waves_min_n_and_valid,gen_z_adult_n,gen_z_valid_n
+D027,300,11,0,363149,10250,2.82,11,11,133162,6947,11,11,139401,3303,0,0,81446,0,0,0,9140,0
+D028,300,11,0,363149,10235,2.82,11,11,133162,6936,11,11,139401,3299,0,0,81446,0,0,0,9140,0
+D029,300,11,0,363149,10199,2.81,11,11,133162,6909,11,11,139401,3290,0,0,81446,0,0,0,9140,0
+D030,300,11,0,363149,10231,2.82,11,11,133162,6935,11,11,139401,3296,0,0,81446,0,0,0,9140,0
+D031,300,11,0,363149,10164,2.8,11,11,133162,6876,11,11,139401,3288,0,0,81446,0,0,0,9140,0
+D043,300,11,0,363149,10202,2.81,11,11,133162,6910,11,11,139401,3292,0,0,81446,0,0,0,9140,0

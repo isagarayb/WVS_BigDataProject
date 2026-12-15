@@ -1,0 +1,1047 @@
+column_name,type_hint,missing_count,missing_percent,distinct_values,example_values
+version,text/categorical,0,0.0,1,5-0-0 (2024-04-30)
+doi,text/categorical,0,0.0,1,doi.org/10.14281/18241.25
+S001,numeric-looking (stored as text),0,0.0,1,2
+S002VS,numeric-looking (stored as text),0,0.0,7,3 | 7 | 5 | 1 | 4 | 6
+S003,numeric-looking (stored as text),0,0.0,108,8 | 76 | 276 | 300 | 380 | 484 | 604 | 688
+COUNTRY_ALPHA,text/categorical,0,0.0,108,ALB | BRA | DEU | GRC | ITA | MEX | PER | SRB
+COW_NUM,numeric-looking (stored as text),0,0.0,109,339 | 140 | 260 | 350 | 325 | 70 | 135 | 348
+COW_ALPHA,text/categorical,0,0.0,108,ALB | BRA | GMY | GRC | ITA | MEX | PER | SRB
+S004,numeric-looking (stored as text),0,0.0,3,1 | -4 | 2
+S006,numeric-looking (stored as text),0,0.0,"more than 1,000",1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+S007,numeric-looking (stored as text),0,0.0,"more than 1,000",80320001 | 80320002 | 80320003 | 80320004 | 80320005 | 80320006 | 80320007 | 80320008
+S008,numeric-looking (stored as text),0,0.0,"more than 1,000",-4 | 771
+MODE,numeric-looking (stored as text),0,0.0,7,6 | 1 | 2
+S010,numeric-looking (stored as text),0,0.0,407,60 | -4 | -5 | 65 | 70 | 50 | 40 | 101
+S011A,numeric-looking (stored as text),0,0.0,"more than 1,000",-4 | 16.3 | 11.5 | 17.5 | 19.2 | 13.3 | 20.15 | 17.2
+S011B,numeric-looking (stored as text),0,0.0,"more than 1,000",-4 | 17.35 | 13 | 19 | 20.2 | 14.2 | 21.16 | 18.3
+S012,numeric-looking (stored as text),0,0.0,"more than 1,000",-4 | 20170925 | 20170923 | 20111111
+S013,numeric-looking (stored as text),0,0.0,7,1 | 2 | -4 | 3
+S013B,numeric-looking (stored as text),0,0.0,6,-4 | 2 | 1
+S016,numeric-looking (stored as text),0,0.0,138,-2 | 364 | 1054 | 207 | -4 | 426 | 184
+S016B,numeric-looking (stored as text),0,0.0,145,-4 | 3530 | 1580 | 1990 | 1270 | 1770 | 3780
+S017,numeric-looking (stored as text),0,0.0,"more than 1,000",1 | 1.213094 | 0.862069 | 0.991071 | 1.6875 | 1.322581 | 1.108108 | 0.796519
+S018,numeric-looking (stored as text),0,0.0,194,1.001001 | 0.567537 | 0.493583 | 0.833333 | 0.988142 | 0.544366 | 0.825764 | 1
+S020,numeric-looking (stored as text),0,0.0,34,1998 | 2018 | 1997 | 2017 | 2005 | 1981 | 1996 | 2001
+S021,numeric-looking (stored as text),0,0.0,307,803211998 | 7607212018 | 27603211997 | 30007212017 | 38005212005 | 48401211981 | 60403211996 | 68804212001
+S022,numeric-looking (stored as text),0,0.0,164,199812 | 201805 | 199703 | 201709 | 200505 | 198101 | 199605 | 200110
+S023,numeric-looking (stored as text),0,0.0,165,199812 | 201806 | 199705 | 201710 | 200511 | 198112 | 199605 | 200111
+S024,numeric-looking (stored as text),0,0.0,306,83 | 767 | 2763 | 3007 | 3805 | 4841 | 6043 | 6884
+S025,numeric-looking (stored as text),0,0.0,307,81998 | 762018 | 2761997 | 3002017 | 3802005 | 4841981 | 6041996 | 6882001
+A001,numeric-looking (stored as text),0,0.0,8,1 | 2 | -4
+A002,numeric-looking (stored as text),0,0.0,8,2 | 1 | 3 | -4
+A003,numeric-looking (stored as text),0,0.0,8,2 | 1 | 3 | -4
+A004,numeric-looking (stored as text),0,0.0,8,4 | 3 | 1 | 2 | -4
+A005,numeric-looking (stored as text),0,0.0,8,2 | 1 | 3 | -4
+A006,numeric-looking (stored as text),0,0.0,8,2 | 1 | 4 | 3 | -4
+A008,numeric-looking (stored as text),0,0.0,8,3 | 2 | 1
+A009,numeric-looking (stored as text),0,0.0,9,1 | 2 | 3 | 4
+A010,numeric-looking (stored as text),0,0.0,5,-4
+A011,numeric-looking (stored as text),0,0.0,5,-4
+A012,numeric-looking (stored as text),0,0.0,5,-4
+A013,numeric-looking (stored as text),0,0.0,5,-4
+A014,numeric-looking (stored as text),0,0.0,5,-4
+A015,numeric-looking (stored as text),0,0.0,5,-4
+A016,numeric-looking (stored as text),0,0.0,5,-4
+A017,numeric-looking (stored as text),0,0.0,5,-4
+A018,numeric-looking (stored as text),0,0.0,5,-4
+A019,numeric-looking (stored as text),0,0.0,5,-4
+A025,numeric-looking (stored as text),0,0.0,5,1 | -4 | 2 | -1
+A026,numeric-looking (stored as text),0,0.0,6,1 | 2 | -4 | 3
+A027,numeric-looking (stored as text),0,0.0,6,1 | 0 | -4
+A029,numeric-looking (stored as text),0,0.0,6,1 | 0
+A030,numeric-looking (stored as text),0,0.0,6,0 | 1
+A032,numeric-looking (stored as text),0,0.0,6,0 | 1
+A034,numeric-looking (stored as text),0,0.0,6,0 | 1
+A035,numeric-looking (stored as text),0,0.0,6,1 | 0
+A038,numeric-looking (stored as text),0,0.0,6,0 | 1
+A039,numeric-looking (stored as text),0,0.0,6,0 | 1
+A040,numeric-looking (stored as text),0,0.0,6,1 | 0
+A041,numeric-looking (stored as text),0,0.0,6,0 | 1
+A042,numeric-looking (stored as text),0,0.0,6,1 | 0
+A043B,numeric-looking (stored as text),0,0.0,4,-4 | 1
+A044,numeric-looking (stored as text),0,0.0,7,2 | 3 | 4 | -4 | 1
+A045,numeric-looking (stored as text),0,0.0,7,4 | 1 | 3 | -4 | 2
+A046,numeric-looking (stored as text),0,0.0,5,-4
+A047,numeric-looking (stored as text),0,0.0,5,-4
+A048,numeric-looking (stored as text),0,0.0,5,-4
+A049,numeric-looking (stored as text),0,0.0,5,-4
+A057,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 3
+A058,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 2
+A059,numeric-looking (stored as text),0,0.0,8,-4 | -1 | 3 | 1
+A060,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 1 | 3
+A061,numeric-looking (stored as text),0,0.0,8,-4 | 2 | -1 | 1 | 4
+A062,numeric-looking (stored as text),0,0.0,7,2 | 1 | 3 | -4
+A063,numeric-looking (stored as text),0,0.0,7,-4
+A064,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A065,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1
+A066,numeric-looking (stored as text),0,0.0,6,-4 | 0
+A080_02,numeric-looking (stored as text),0,0.0,6,-4 | 0
+A067,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1
+A068,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1
+A069,numeric-looking (stored as text),0,0.0,3,-4 | 0 | 1
+A080_01,numeric-looking (stored as text),0,0.0,6,-4 | 0
+A070,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A071,numeric-looking (stored as text),0,0.0,6,-4 | 0 | -1 | 1
+A071B,numeric-looking (stored as text),0,0.0,3,-4
+A071C,numeric-looking (stored as text),0,0.0,3,-4
+A072,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1
+A073,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A074,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1
+A075,numeric-looking (stored as text),0,0.0,6,-4 | 0
+A076,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A077,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A079,numeric-looking (stored as text),0,0.0,6,-4 | 0
+A080,numeric-looking (stored as text),0,0.0,3,-4
+A081,numeric-looking (stored as text),0,0.0,3,-4 | 0 | 1
+A082,numeric-looking (stored as text),0,0.0,3,-4 | 0 | 1
+A083,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A084,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A085,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A086,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A087,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A088,numeric-looking (stored as text),0,0.0,3,-4 | 1 | 0
+A088B,numeric-looking (stored as text),0,0.0,3,-4
+A088C,numeric-looking (stored as text),0,0.0,3,-4
+A089,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A090,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A091,numeric-looking (stored as text),0,0.0,3,-4 | 0 | 1
+A092,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A093,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A094,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A096,numeric-looking (stored as text),0,0.0,3,-4
+A097,numeric-looking (stored as text),0,0.0,3,-4
+A098,numeric-looking (stored as text),0,0.0,7,2 | 0 | 1 | -4
+A099,numeric-looking (stored as text),0,0.0,7,1 | 2 | 0 | -4
+A100,numeric-looking (stored as text),0,0.0,7,0 | 2 | -4 | 1
+A101,numeric-looking (stored as text),0,0.0,7,0 | 2 | 1 | -4
+A102,numeric-looking (stored as text),0,0.0,7,0 | 1 | -4
+A103,numeric-looking (stored as text),0,0.0,7,0 | -1 | 2 | 1 | -4
+A104,numeric-looking (stored as text),0,0.0,7,0 | 1 | 2 | -4
+A105,numeric-looking (stored as text),0,0.0,7,0 | 1 | -4
+A106,numeric-looking (stored as text),0,0.0,7,0 | 2 | 1 | -2 | -4
+A106B,numeric-looking (stored as text),0,0.0,7,-4 | 0
+A106C,numeric-looking (stored as text),0,0.0,7,-4 | 0
+A106D,numeric-looking (stored as text),0,0.0,7,-4 | 0
+A107,numeric-looking (stored as text),0,0.0,8,-4
+A108,numeric-looking (stored as text),0,0.0,8,-4
+A109,numeric-looking (stored as text),0,0.0,8,-4
+A110,numeric-looking (stored as text),0,0.0,8,-4
+A111,numeric-looking (stored as text),0,0.0,8,-4
+A112,numeric-looking (stored as text),0,0.0,8,-4
+A113,numeric-looking (stored as text),0,0.0,8,-4
+A114,numeric-looking (stored as text),0,0.0,8,-4
+A115,numeric-looking (stored as text),0,0.0,8,-4
+A116,numeric-looking (stored as text),0,0.0,8,-4
+A117,numeric-looking (stored as text),0,0.0,8,-4
+A118,numeric-looking (stored as text),0,0.0,8,-4
+A119,numeric-looking (stored as text),0,0.0,8,-4
+A120,numeric-looking (stored as text),0,0.0,8,-4
+A124_01,numeric-looking (stored as text),0,0.0,5,1 | -4 | 0
+A124_02,numeric-looking (stored as text),0,0.0,5,0 | 1
+A124_03,numeric-looking (stored as text),0,0.0,6,1 | 0
+A124_04,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+A124_05,numeric-looking (stored as text),0,0.0,4,-4 | 0 | 1
+A124_06,numeric-looking (stored as text),0,0.0,5,0 | 1
+A124_07,numeric-looking (stored as text),0,0.0,5,1 | 0 | -4
+A124_08,numeric-looking (stored as text),0,0.0,5,1 | 0 | -4
+A124_09,numeric-looking (stored as text),0,0.0,6,1 | 0 | -4
+A124_10,numeric-looking (stored as text),0,0.0,5,-4
+A124_11,numeric-looking (stored as text),0,0.0,3,-4
+A124_12,numeric-looking (stored as text),0,0.0,5,1 | 0 | -4
+A124_13,numeric-looking (stored as text),0,0.0,3,-4
+A124_14,numeric-looking (stored as text),0,0.0,5,-4
+A124_15,numeric-looking (stored as text),0,0.0,3,-4
+A124_16,numeric-looking (stored as text),0,0.0,4,-4
+A124_17,numeric-looking (stored as text),0,0.0,3,-4 | 1 | 0
+A124_18,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+A124_19,numeric-looking (stored as text),0,0.0,3,-4
+A124_20,numeric-looking (stored as text),0,0.0,3,-4
+A124_21,numeric-looking (stored as text),0,0.0,3,-4
+A124_22,numeric-looking (stored as text),0,0.0,3,-4
+A124_23,numeric-looking (stored as text),0,0.0,3,-4
+A124_24,numeric-looking (stored as text),0,0.0,5,-4
+A124_25,numeric-looking (stored as text),0,0.0,3,-4
+A124_27,numeric-looking (stored as text),0,0.0,3,-4
+A124_28,numeric-looking (stored as text),0,0.0,3,-4
+A124_29,numeric-looking (stored as text),0,0.0,3,-4
+A124_30,numeric-looking (stored as text),0,0.0,3,-4
+A124_31,numeric-looking (stored as text),0,0.0,3,-4
+A124_32,numeric-looking (stored as text),0,0.0,3,-4
+A124_33,numeric-looking (stored as text),0,0.0,3,-4 | 0
+A124_34,numeric-looking (stored as text),0,0.0,5,-4
+A124_35,numeric-looking (stored as text),0,0.0,3,-4
+A124_36,numeric-looking (stored as text),0,0.0,3,-4
+A124_37,numeric-looking (stored as text),0,0.0,4,-4
+A124_38,numeric-looking (stored as text),0,0.0,5,-4
+A124_42,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1 | -2
+A124_43,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1
+A124_45,numeric-looking (stored as text),0,0.0,5,-4
+A124_46,numeric-looking (stored as text),0,0.0,5,-4
+A124_47,numeric-looking (stored as text),0,0.0,5,-4
+A124_48,numeric-looking (stored as text),0,0.0,5,-4
+A124_49,numeric-looking (stored as text),0,0.0,5,-4
+A124_50,numeric-looking (stored as text),0,0.0,5,-4
+A124_51,numeric-looking (stored as text),0,0.0,5,-4
+A124_52,numeric-looking (stored as text),0,0.0,5,-4
+A124_53,numeric-looking (stored as text),0,0.0,3,-4
+A124_54,numeric-looking (stored as text),0,0.0,3,-4
+A124_55,numeric-looking (stored as text),0,0.0,3,-4
+A124_56,numeric-looking (stored as text),0,0.0,3,-4
+A124_57,numeric-looking (stored as text),0,0.0,3,-4
+A124_58,numeric-looking (stored as text),0,0.0,5,-4
+A124_59,numeric-looking (stored as text),0,0.0,5,-4
+A124_60,numeric-looking (stored as text),0,0.0,3,-4
+A124_61,numeric-looking (stored as text),0,0.0,3,-4
+A165,numeric-looking (stored as text),0,0.0,5,2 | 1 | -1 | -2
+A168,numeric-looking (stored as text),0,0.0,5,-4 | 2 | -1 | 1
+A168A,numeric-looking (stored as text),0,0.0,14,-4 | 10 | 6 | 2 | 8 | 9 | 3
+A169,numeric-looking (stored as text),0,0.0,7,1 | 2 | -4 | -1
+A170,numeric-looking (stored as text),0,0.0,14,3 | 9 | 4 | 7 | 5 | 2 | 8 | 10
+A173,numeric-looking (stored as text),0,0.0,14,5 | 7 | 3 | 6 | 4 | 10 | 8 | -2
+A174,numeric-looking (stored as text),0,0.0,7,-4 | 0
+A189,numeric-looking (stored as text),0,0.0,10,-4 | 3 | 4 | 5
+A190,numeric-looking (stored as text),0,0.0,10,-4 | 4 | 3 | 1 | 6
+A191,numeric-looking (stored as text),0,0.0,10,-4 | 4 | 5 | 3 | 6
+A192,numeric-looking (stored as text),0,0.0,10,-4 | 5 | 4 | 2
+A193,numeric-looking (stored as text),0,0.0,10,-4
+A194,numeric-looking (stored as text),0,0.0,10,-4 | 4 | 2 | 3
+A195,numeric-looking (stored as text),0,0.0,10,-4 | 3 | 2 | 1 | 5
+A196,numeric-looking (stored as text),0,0.0,10,-4 | 2 | 4 | 3
+A197,numeric-looking (stored as text),0,0.0,10,-4 | 3 | 2 | 4
+A198,numeric-looking (stored as text),0,0.0,10,-4 | 3 | 2 | 4 | 1
+A199,numeric-looking (stored as text),0,0.0,10,-4 | 5 | 2 | 3 | 4
+A200,numeric-looking (stored as text),0,0.0,14,-4 | 3 | 6 | 5 | 4
+A201,numeric-looking (stored as text),0,0.0,14,-4 | 4 | 7 | 3 | 6
+A202,numeric-looking (stored as text),0,0.0,14,-4 | 4 | 5 | 6 | 7
+A203,numeric-looking (stored as text),0,0.0,14,-4 | 9 | 7 | 3 | 8 | 5
+A204,numeric-looking (stored as text),0,0.0,9,-4 | 3 | 2 | 1
+A205,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 1
+A206,numeric-looking (stored as text),0,0.0,9,-4 | 3 | 2 | 4
+A207,numeric-looking (stored as text),0,0.0,14,-4 | 6 | 9 | 7 | 5 | 8
+A208,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 4 | 2
+A209,numeric-looking (stored as text),0,0.0,8,-4 | 2
+A210,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 4
+A211,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 3 | 1 | 4
+A212,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 3
+A213,numeric-looking (stored as text),0,0.0,9,-4
+A214,numeric-looking (stored as text),0,0.0,9,-4
+A215,numeric-looking (stored as text),0,0.0,9,-4
+A216,numeric-looking (stored as text),0,0.0,9,-4
+A217,numeric-looking (stored as text),0,0.0,9,-4
+A218,numeric-looking (stored as text),0,0.0,9,-4
+A219,numeric-looking (stored as text),0,0.0,9,-4
+A220,numeric-looking (stored as text),0,0.0,9,-4
+A221,numeric-looking (stored as text),0,0.0,9,-4
+A222,numeric-looking (stored as text),0,0.0,9,-4
+B001,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 2 | 4 | 1 | -1
+B002,numeric-looking (stored as text),0,0.0,8,2 | 1 | -4 | -1 | 3 | 4
+B003,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 2 | -1 | 3
+B004,numeric-looking (stored as text),0,0.0,7,2 | 3 | -4 | -1
+B005,numeric-looking (stored as text),0,0.0,7,-4
+B006,numeric-looking (stored as text),0,0.0,7,-4
+B007,numeric-looking (stored as text),0,0.0,7,-4
+B008,numeric-looking (stored as text),0,0.0,7,1 | 2 | -1 | 3 | -4
+B009,numeric-looking (stored as text),0,0.0,7,2 | 1 | -1 | -4
+B010,numeric-looking (stored as text),0,0.0,7,2 | -1 | 3 | -4 | 1
+B011,numeric-looking (stored as text),0,0.0,5,0 | 1 | -4
+B012,numeric-looking (stored as text),0,0.0,5,0 | 1 | -4
+B013,numeric-looking (stored as text),0,0.0,5,1 | 0 | -4
+B014,numeric-looking (stored as text),0,0.0,5,0 | -4 | 1
+B015,numeric-looking (stored as text),0,0.0,5,0 | -4 | 1
+B016,numeric-looking (stored as text),0,0.0,6,2 | 1 | -4 | -1
+B017,numeric-looking (stored as text),0,0.0,6,2 | 1 | -1 | -4
+B018,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 2
+B019,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 3
+B020,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 4 | 3
+B021,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 2
+B022,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 2
+B023,numeric-looking (stored as text),0,0.0,8,-4 | 1
+B030,numeric-looking (stored as text),0,0.0,6,-4 | 2
+B031,numeric-looking (stored as text),0,0.0,6,-4 | 2
+C001,numeric-looking (stored as text),0,0.0,7,1 | 2 | 3 | -4
+C001_01,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 2 | 3 | 5
+C002,numeric-looking (stored as text),0,0.0,7,1 | 2 | 3 | -4
+C002_01,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 2 | 3
+C004,numeric-looking (stored as text),0,0.0,6,1 | -4 | 2 | -1 | 3
+C005,numeric-looking (stored as text),0,0.0,6,-4
+C006,numeric-looking (stored as text),0,0.0,14,6 | 7 | 3 | 5 | 4 | 10 | 8 | 1
+C008,numeric-looking (stored as text),0,0.0,8,5 | 1 | -4 | 3 | 4 | 2
+C009,numeric-looking (stored as text),0,0.0,9,3 | 2 | 1 | -4 | 4
+C010,numeric-looking (stored as text),0,0.0,9,2 | 3 | 1 | -4 | 4
+C011,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+C012,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+C013,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+C014,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+C015,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+C016,numeric-looking (stored as text),0,0.0,3,1 | 0 | -4
+C017,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+C018,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+C019,numeric-looking (stored as text),0,0.0,3,1 | 0 | -4
+C020,numeric-looking (stored as text),0,0.0,3,1 | 0 | -4
+C021,numeric-looking (stored as text),0,0.0,3,1 | -4 | 0
+C022,numeric-looking (stored as text),0,0.0,3,-4
+C023,numeric-looking (stored as text),0,0.0,3,-4
+C024,numeric-looking (stored as text),0,0.0,3,-4
+C025,numeric-looking (stored as text),0,0.0,3,-4
+C027_90,numeric-looking (stored as text),0,0.0,3,-4
+C031,numeric-looking (stored as text),0,0.0,8,-4
+C033,numeric-looking (stored as text),0,0.0,14,-4
+C034,numeric-looking (stored as text),0,0.0,14,-4
+C036,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 3 | 2
+C037,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 2 | 3 | 1
+C038,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 4 | 3 | 5 | 1
+C039,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 4 | 3 | 1
+C040,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 3 | 5 | 2
+C041,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 4 | 5 | 3 | 1 | -1
+C042B1,numeric-looking (stored as text),0,0.0,3,-4
+C042B2,numeric-looking (stored as text),0,0.0,3,-4
+C042B3,numeric-looking (stored as text),0,0.0,3,-4
+C042B4,numeric-looking (stored as text),0,0.0,3,-4
+C042B5,numeric-looking (stored as text),0,0.0,3,-4
+C042B6,numeric-looking (stored as text),0,0.0,3,-4
+C042B7,numeric-looking (stored as text),0,0.0,3,-4
+C059,numeric-looking (stored as text),0,0.0,6,1 | -4 | 0 | -1 | -2
+C060,numeric-looking (stored as text),0,0.0,7,2 | 4 | 1 | -4 | -1
+C061,numeric-looking (stored as text),0,0.0,6,3 | 1 | -4 | 2 | -1
+C062,numeric-looking (stored as text),0,0.0,7,1 | 3 | 2 | -4
+C063,numeric-looking (stored as text),0,0.0,7,1 | 2 | -4 | 3
+C064,numeric-looking (stored as text),0,0.0,7,1 | 3 | -1 | -4 | 2
+D001,numeric-looking (stored as text),0,0.0,9,-4
+D001_B,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 1
+D002,numeric-looking (stored as text),0,0.0,13,-4
+D003,numeric-looking (stored as text),0,0.0,4,-4
+D004,numeric-looking (stored as text),0,0.0,4,-4
+D005,numeric-looking (stored as text),0,0.0,4,-4
+D006,numeric-looking (stored as text),0,0.0,4,-4
+D007,numeric-looking (stored as text),0,0.0,4,-4
+D008,numeric-looking (stored as text),0,0.0,4,-4
+D009,numeric-looking (stored as text),0,0.0,4,-4
+D010,numeric-looking (stored as text),0,0.0,3,-4
+D011,numeric-looking (stored as text),0,0.0,3,-4
+D012,numeric-looking (stored as text),0,0.0,3,-4
+D013,numeric-looking (stored as text),0,0.0,3,-4
+D014,numeric-looking (stored as text),0,0.0,3,-4
+D015,numeric-looking (stored as text),0,0.0,3,-4
+D016,numeric-looking (stored as text),0,0.0,3,-4
+D017,numeric-looking (stored as text),0,0.0,15,2 | 3 | -4 | 1 | -1
+D018,numeric-looking (stored as text),0,0.0,6,1 | -4 | -1
+D019,numeric-looking (stored as text),0,0.0,5,1 | -4 | -1 | 0 | -2
+D022,numeric-looking (stored as text),0,0.0,6,0 | -1 | -4 | 1
+D023,numeric-looking (stored as text),0,0.0,7,1 | 2 | -4 | -1 | 0
+D024,numeric-looking (stored as text),0,0.0,6,3 | -4 | -1 | 2 | 1
+D025,numeric-looking (stored as text),0,0.0,6,1 | 3 | 2 | -4
+D026_03,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 2 | 3 | 5
+D026_05,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 4 | 5
+D027,numeric-looking (stored as text),0,0.0,6,-4
+D028,numeric-looking (stored as text),0,0.0,6,-4
+D029,numeric-looking (stored as text),0,0.0,6,-4
+D030,numeric-looking (stored as text),0,0.0,6,-4
+D031,numeric-looking (stored as text),0,0.0,6,-4
+D032,numeric-looking (stored as text),0,0.0,6,-4
+D033,numeric-looking (stored as text),0,0.0,6,-4
+D034,numeric-looking (stored as text),0,0.0,6,-4
+D035,numeric-looking (stored as text),0,0.0,6,-4
+D036,numeric-looking (stored as text),0,0.0,6,-4
+D037,numeric-looking (stored as text),0,0.0,6,-4
+D038,numeric-looking (stored as text),0,0.0,6,-4
+D043,numeric-looking (stored as text),0,0.0,6,-4
+D054,numeric-looking (stored as text),0,0.0,8,1 | 2 | 3 | -4 | -1
+D055,numeric-looking (stored as text),0,0.0,8,1 | -4 | 2 | 4 | 3
+D056,numeric-looking (stored as text),0,0.0,7,1 | 3 | 2 | -4 | 4
+D057,numeric-looking (stored as text),0,0.0,8,3 | 4 | 2 | 1 | -1 | -4
+D058,numeric-looking (stored as text),0,0.0,7,2 | 1 | -4
+D059,numeric-looking (stored as text),0,0.0,8,3 | 1 | 4 | 2 | -1 | -4
+D060,numeric-looking (stored as text),0,0.0,8,4 | 3 | 1 | -1 | 2 | -4
+D061,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 3 | 2
+D062,numeric-looking (stored as text),0,0.0,7,-4
+D063,numeric-looking (stored as text),0,0.0,7,-4
+D063_B,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 3 | 2
+D066,numeric-looking (stored as text),0,0.0,7,3 | 1 | -4 | 4 | 2
+D066_B,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 1 | 3
+D066_01,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 2 | 3 | 5
+D067,numeric-looking (stored as text),0,0.0,8,-4
+D068,numeric-looking (stored as text),0,0.0,8,-4
+D069,numeric-looking (stored as text),0,0.0,8,-4
+D070,numeric-looking (stored as text),0,0.0,8,-4
+D071,numeric-looking (stored as text),0,0.0,8,-4
+D072,numeric-looking (stored as text),0,0.0,8,-4
+D073,numeric-looking (stored as text),0,0.0,8,-4
+D074,numeric-looking (stored as text),0,0.0,8,-4
+D075,numeric-looking (stored as text),0,0.0,8,-4
+D076,numeric-looking (stored as text),0,0.0,8,-4
+D077,numeric-looking (stored as text),0,0.0,8,-4
+D078,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 1 | 2 | 4
+D079,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 3 | 1
+D080,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 1 | -2
+D081,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 4 | 3 | 5
+E001,numeric-looking (stored as text),0,0.0,8,1 | 3 | 4 | 2 | -4 | -1
+E002,numeric-looking (stored as text),0,0.0,9,4 | 3 | 1 | 2 | -1 | -4
+E003,numeric-looking (stored as text),0,0.0,8,1 | 2 | 4 | 3
+E004,numeric-looking (stored as text),0,0.0,9,4 | 2 | 3 | 1 | -2
+E005,numeric-looking (stored as text),0,0.0,8,1 | 4 | 2 | 3 | -4
+E006,numeric-looking (stored as text),0,0.0,9,4 | 3 | 2 | 1 | -2 | -4
+E007,numeric-looking (stored as text),0,0.0,7,1 | -4 | 2 | 3
+E008,numeric-looking (stored as text),0,0.0,7,1 | 2 | -4 | 3
+E009,numeric-looking (stored as text),0,0.0,7,1 | 2 | -4 | 3
+E010,numeric-looking (stored as text),0,0.0,7,1 | 2 | -4
+E012,numeric-looking (stored as text),0,0.0,7,1 | -1 | 0 | -2
+E014,numeric-looking (stored as text),0,0.0,6,3 | 2 | -4 | -1 | 1
+E015,numeric-looking (stored as text),0,0.0,7,3 | 1 | 2 | -1
+E016,numeric-looking (stored as text),0,0.0,7,1 | 2 | 3
+E017,numeric-looking (stored as text),0,0.0,6,-4
+E018,numeric-looking (stored as text),0,0.0,6,1 | 2 | 3 | -1
+E019,numeric-looking (stored as text),0,0.0,7,1 | -4 | 2
+E020,numeric-looking (stored as text),0,0.0,6,-4
+E022,numeric-looking (stored as text),0,0.0,7,1 | 2 | -4 | 3 | -1
+E023,numeric-looking (stored as text),0,0.0,8,4 | 3 | 2 | 1
+E025,numeric-looking (stored as text),0,0.0,6,2 | 3 | -1 | 1
+E025B,numeric-looking (stored as text),0,0.0,7,-4 | -2 | 1 | -3
+E026,numeric-looking (stored as text),0,0.0,7,3 | -1 | 2 | 1
+E026B,numeric-looking (stored as text),0,0.0,7,-4 | -3
+E027,numeric-looking (stored as text),0,0.0,7,3 | -1 | 2 | 1
+E028,numeric-looking (stored as text),0,0.0,7,3 | 2 | 1 | -4
+E028B,numeric-looking (stored as text),0,0.0,6,-4 | -3
+E029,numeric-looking (stored as text),0,0.0,6,3 | -4 | 2 | -1
+E032,numeric-looking (stored as text),0,0.0,6,-4
+E033,numeric-looking (stored as text),0,0.0,14,2 | 8 | 5 | 3 | 4 | 7 | 1 | -1
+E034,numeric-looking (stored as text),0,0.0,7,2 | 3 | 1 | -4
+E035,numeric-looking (stored as text),0,0.0,14,5 | 8 | 4 | 6 | 1 | 3 | 10 | -4
+E036,numeric-looking (stored as text),0,0.0,14,4 | 5 | 2 | 10 | 8 | 1 | 3 | -1
+E037,numeric-looking (stored as text),0,0.0,14,8 | 5 | 6 | 7 | 2 | 10 | 9 | -4
+E038,numeric-looking (stored as text),0,0.0,13,-4
+E039,numeric-looking (stored as text),0,0.0,14,3 | 4 | 1 | 2 | 5 | 10 | 6 | -4
+E040,numeric-looking (stored as text),0,0.0,14,3 | 4 | 2 | 1 | 5 | 10 | 7 | -4
+E041,numeric-looking (stored as text),0,0.0,14,7 | 8 | 4 | 3 | 5 | 6 | -4 | 10
+E045,numeric-looking (stored as text),0,0.0,13,3 | 5 | 4 | 2 | -4 | 7 | 1
+E046,numeric-looking (stored as text),0,0.0,13,7 | 3 | 5 | 4 | 2 | -4 | 6 | 10
+E047,numeric-looking (stored as text),0,0.0,13,-4
+E048,numeric-looking (stored as text),0,0.0,3,-4
+E049,numeric-looking (stored as text),0,0.0,3,-4
+E050,numeric-looking (stored as text),0,0.0,3,-4
+E051,numeric-looking (stored as text),0,0.0,3,-4
+E052,numeric-looking (stored as text),0,0.0,3,-4
+E053,numeric-looking (stored as text),0,0.0,3,-4
+E054,numeric-looking (stored as text),0,0.0,3,-4
+E055,numeric-looking (stored as text),0,0.0,3,-4
+E056,numeric-looking (stored as text),0,0.0,3,-4
+E057,numeric-looking (stored as text),0,0.0,8,-4
+E058,numeric-looking (stored as text),0,0.0,8,-4
+E059,numeric-looking (stored as text),0,0.0,8,-4
+E060,numeric-looking (stored as text),0,0.0,8,-4
+E061,numeric-looking (stored as text),0,0.0,8,-4
+E062,numeric-looking (stored as text),0,0.0,6,2 | 1 | -4
+E063,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 3 | 5 | 1
+E064,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 2 | 3 | 1 | -1
+E065,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 4 | 2 | 5
+E066,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 1 | 5 | 3 | 2
+E067,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 1 | 2 | 5 | -1
+E068,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 1 | 4
+E069_01,numeric-looking (stored as text),0,0.0,8,1 | 2 | 4 | 3 | -1
+E069_02,numeric-looking (stored as text),0,0.0,8,3 | 2 | 4 | 1
+E069_03,numeric-looking (stored as text),0,0.0,7,-4
+E069_04,numeric-looking (stored as text),0,0.0,8,3 | 4 | 2
+E069_05,numeric-looking (stored as text),0,0.0,8,3 | -1 | 2 | 4 | 1
+E069_06,numeric-looking (stored as text),0,0.0,8,3 | 2 | 4 | 1
+E069_07,numeric-looking (stored as text),0,0.0,8,3 | 2 | 4 | -1
+E069_08,numeric-looking (stored as text),0,0.0,8,2 | 3 | 4 | -1
+E069_09,numeric-looking (stored as text),0,0.0,7,-4
+E069_10,numeric-looking (stored as text),0,0.0,8,3 | 2 | 4 | -4
+E069_11,numeric-looking (stored as text),0,0.0,8,2 | 3 | 4 | -1 | -4
+E069_12,numeric-looking (stored as text),0,0.0,8,3 | 4 | 2 | -1 | -4
+E069_13,numeric-looking (stored as text),0,0.0,8,3 | -1 | 4 | 2 | 1
+E069_14,numeric-looking (stored as text),0,0.0,8,2 | -1 | 3 | 4 | -4
+E069_15,numeric-looking (stored as text),0,0.0,8,2 | 3 | -1 | -4 | 4 | 1
+E069_17,numeric-looking (stored as text),0,0.0,8,3 | 4 | 2 | -1 | 1 | -4
+E069_18,numeric-looking (stored as text),0,0.0,8,3 | 2 | 4 | -4 | -1 | 1
+E069_18A,numeric-looking (stored as text),0,0.0,8,3 | 2 | 4 | -1 | -4 | 1
+E069_19,numeric-looking (stored as text),0,0.0,8,-4 | 2 | -1 | 4 | 3
+E069_20,numeric-looking (stored as text),0,0.0,8,3 | 2 | 4 | -1 | -4 | 1
+E069_21,numeric-looking (stored as text),0,0.0,7,-4
+E069_22,numeric-looking (stored as text),0,0.0,8,-4
+E069_23,numeric-looking (stored as text),0,0.0,8,-4
+E069_24,numeric-looking (stored as text),0,0.0,8,-4
+E069_25,numeric-looking (stored as text),0,0.0,6,-4
+E069_26,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 4 | -1
+E069_27,numeric-looking (stored as text),0,0.0,7,-4
+E069_28,numeric-looking (stored as text),0,0.0,7,-4
+E069_29,numeric-looking (stored as text),0,0.0,7,-4
+E069_30,numeric-looking (stored as text),0,0.0,7,-4
+E069_31,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 1 | 4
+E069_32,numeric-looking (stored as text),0,0.0,7,-4
+E069_33,numeric-looking (stored as text),0,0.0,7,-4
+E069_34,numeric-looking (stored as text),0,0.0,6,-4
+E069_35,numeric-looking (stored as text),0,0.0,7,-4
+E069_38,numeric-looking (stored as text),0,0.0,6,-4
+E069_39,numeric-looking (stored as text),0,0.0,6,-4
+E069_40,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 1 | 3 | 4
+E069_41,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 1 | -1 | 4 | 3
+E069_42,numeric-looking (stored as text),0,0.0,7,-4
+E069_43,numeric-looking (stored as text),0,0.0,8,-4
+E069_44,numeric-looking (stored as text),0,0.0,7,-4
+E069_45,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 4 | -1
+E069_46,numeric-looking (stored as text),0,0.0,7,-4
+E069_47,numeric-looking (stored as text),0,0.0,7,-4
+E069_48,numeric-looking (stored as text),0,0.0,7,-4
+E069_49,numeric-looking (stored as text),0,0.0,7,-4
+E069_51,numeric-looking (stored as text),0,0.0,6,-4
+E069_52,numeric-looking (stored as text),0,0.0,6,-4
+E069_54,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 3 | 4 | 1
+E069_55,numeric-looking (stored as text),0,0.0,7,-4
+E069_56,numeric-looking (stored as text),0,0.0,7,-4
+E069_57,numeric-looking (stored as text),0,0.0,7,-4
+E069_58,numeric-looking (stored as text),0,0.0,7,-4
+E069_59,numeric-looking (stored as text),0,0.0,7,-4
+E069_60,numeric-looking (stored as text),0,0.0,6,-4
+E069_61,numeric-looking (stored as text),0,0.0,8,-4 | 2 | -1 | 4 | 3
+E069_62,numeric-looking (stored as text),0,0.0,8,-4 | 2 | -1 | 3 | 4
+E069_63,numeric-looking (stored as text),0,0.0,8,-4 | 2 | -1 | 4 | 3
+E069_64,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 4 | 2 | 1
+E069_65,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 4 | -1
+E069_66,numeric-looking (stored as text),0,0.0,7,-4
+E069_67,numeric-looking (stored as text),0,0.0,8,-4
+E104,numeric-looking (stored as text),0,0.0,7,-4
+E105,numeric-looking (stored as text),0,0.0,7,-4
+E106,numeric-looking (stored as text),0,0.0,7,-4
+E107,numeric-looking (stored as text),0,0.0,7,-4
+E108,numeric-looking (stored as text),0,0.0,7,-4
+E109,numeric-looking (stored as text),0,0.0,7,-4
+E110,numeric-looking (stored as text),0,0.0,7,-4 | 3 | 2 | -1
+E111,numeric-looking (stored as text),0,0.0,13,5 | 3 | 4 | 7 | -4 | 2
+E112,numeric-looking (stored as text),0,0.0,13,3 | 2 | 4 | -4 | -1 | 7 | 10 | 8
+E113,numeric-looking (stored as text),0,0.0,13,8 | 9 | 6 | 7 | -4 | 5 | 2 | 10
+E114,numeric-looking (stored as text),0,0.0,8,3 | 2 | -2 | 1 | -1 | 4 | -4
+E115,numeric-looking (stored as text),0,0.0,8,1 | -2 | 2 | -1 | 4 | 3 | -4
+E116,numeric-looking (stored as text),0,0.0,8,2 | 1 | 3 | -1 | 4 | -4
+E117,numeric-looking (stored as text),0,0.0,8,1 | 2 | -1 | -4
+E117B,numeric-looking (stored as text),0,0.0,8,-4 | 3 | -1 | 2 | 4
+E118,numeric-looking (stored as text),0,0.0,5,2 | -1 | 1 | -4
+E119,numeric-looking (stored as text),0,0.0,5,1 | -4 | -1 | 2
+E120,numeric-looking (stored as text),0,0.0,7,3 | 1 | -4 | 2 | 4
+E121,numeric-looking (stored as text),0,0.0,7,3 | -1 | 1 | -4 | 2 | 4
+E122,numeric-looking (stored as text),0,0.0,7,3 | 4 | -4 | 2 | -1
+E123,numeric-looking (stored as text),0,0.0,7,2 | 1 | -4 | 3 | -1
+E124,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 1 | 2 | -1
+E125,numeric-looking (stored as text),0,0.0,7,3 | 4 | -4 | 2 | 1 | -1
+E127,numeric-looking (stored as text),0,0.0,4,-4 | 1
+E128,numeric-looking (stored as text),0,0.0,5,1 | -1 | -4 | 2
+E129,numeric-looking (stored as text),0,0.0,8,-4 | -1 | 5 | 4
+E129A,numeric-looking (stored as text),0,0.0,7,-4
+E129B,numeric-looking (stored as text),0,0.0,9,-4
+E129C,numeric-looking (stored as text),0,0.0,7,-4 | 0 | -1 | 1
+E129D,numeric-looking (stored as text),0,0.0,7,1 | -4 | -2 | 2 | 3
+E130,numeric-looking (stored as text),0,0.0,6,1 | 2 | -4 | 3
+E131,numeric-looking (stored as text),0,0.0,6,2 | -4 | -1 | 1
+E132,numeric-looking (stored as text),0,0.0,5,2 | 1 | -4
+E133,numeric-looking (stored as text),0,0.0,6,3 | -4 | 2
+E134,numeric-looking (stored as text),0,0.0,6,3 | -4 | -2 | 2 | 1
+E135,numeric-looking (stored as text),0,0.0,10,-4 | 4 | 2 | 1 | 3 | -1
+E136,numeric-looking (stored as text),0,0.0,10,-4 | 1 | 4 | 3 | -1
+E137,numeric-looking (stored as text),0,0.0,10,-4 | 4 | 1 | 2 | -1 | 3
+E138,numeric-looking (stored as text),0,0.0,10,-4 | 1 | 4 | 2 | -1 | 3
+E139,numeric-looking (stored as text),0,0.0,10,-4 | 4 | 1 | 2 | 3 | -1
+E140,numeric-looking (stored as text),0,0.0,7,-4
+E141,numeric-looking (stored as text),0,0.0,7,-4
+E142,numeric-looking (stored as text),0,0.0,7,-4
+E143,numeric-looking (stored as text),0,0.0,8,1 | 2 | 3 | 4 | -4
+E150,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 5 | 1 | 2
+E179WVS,numeric-looking (stored as text),0,0.0,"more than 1,000",8001 | 8002 | 4 | -1 | 76015 | 5 | 276002 | 2
+E179_WVS7LOC,numeric-looking (stored as text),0,0.0,"more than 1,000",8001 | 8002 | 4 | -1 | 76015 | 5 | 276002 | 2
+E180WVS,numeric-looking (stored as text),0,0.0,"more than 1,000",8005 | 8004 | 4 | -4 | -1 | 604017 | -2 | 688033
+E182,numeric-looking (stored as text),0,0.0,973,8002 | 8001 | 4 | -4 | 276011 | 276005 | -2 | 604016
+E184,numeric-looking (stored as text),0,0.0,8,-4
+E185,numeric-looking (stored as text),0,0.0,8,-4
+E186,numeric-looking (stored as text),0,0.0,8,-4
+E188,numeric-looking (stored as text),0,0.0,7,3 | 2 | 4 | -4 | 1
+E189,numeric-looking (stored as text),0,0.0,7,-4 | 4 | 3 | 2
+E190,numeric-looking (stored as text),0,0.0,8,-4
+E191,numeric-looking (stored as text),0,0.0,8,-4
+E192,numeric-looking (stored as text),0,0.0,41,6 | -4 | 3 | 2 | 5 | 7 | 24
+E193,numeric-looking (stored as text),0,0.0,5,0 | -4 | 1
+E194,numeric-looking (stored as text),0,0.0,5,1 | 0 | -1 | -4
+E195,numeric-looking (stored as text),0,0.0,5,0 | -4 | 1
+E196,numeric-looking (stored as text),0,0.0,7,3 | 4 | -4 | 2
+E198,numeric-looking (stored as text),0,0.0,7,2 | 1 | -4 | -2 | 4
+E203,numeric-looking (stored as text),0,0.0,6,-4
+E204,numeric-looking (stored as text),0,0.0,5,-4
+E205,numeric-looking (stored as text),0,0.0,6,-4
+E206,numeric-looking (stored as text),0,0.0,4,-4
+E207,numeric-looking (stored as text),0,0.0,6,-4
+E208,numeric-looking (stored as text),0,0.0,6,-4
+E209,numeric-looking (stored as text),0,0.0,4,-4
+E211,numeric-looking (stored as text),0,0.0,5,-4
+E212,numeric-looking (stored as text),0,0.0,6,-4
+E213,numeric-looking (stored as text),0,0.0,6,-4
+E214,numeric-looking (stored as text),0,0.0,6,-4
+E215,numeric-looking (stored as text),0,0.0,6,-4
+E216,numeric-looking (stored as text),0,0.0,7,-4
+E217,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 10 | 1 | -1 | 7 | 6 | 8
+E218,numeric-looking (stored as text),0,0.0,15,-4 | 10 | 5 | 1 | 8 | 7 | 6 | 3
+E219,numeric-looking (stored as text),0,0.0,15,-4 | 10 | 6 | 5 | 2 | 7
+E220,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 1 | 10 | 6 | 8 | 7
+E221B,numeric-looking (stored as text),0,0.0,7,-4 | -3
+E222,numeric-looking (stored as text),0,0.0,8,-4 | -2 | 3 | 2
+E222B,numeric-looking (stored as text),0,0.0,7,-4 | -3
+E224,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 10 | 1 | 8 | 3 | 7
+E225,numeric-looking (stored as text),0,0.0,15,-4 | 5 | -1 | 1 | 6 | 2
+E226,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 10 | 7 | 9
+E227,numeric-looking (stored as text),0,0.0,15,-4 | 10 | 1 | 4 | 6 | 8
+E228,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 10 | 1 | 0 | 6 | 2
+E229,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 10 | -1 | 6 | 9 | 8
+E230,numeric-looking (stored as text),0,0.0,14,-4
+E231,numeric-looking (stored as text),0,0.0,14,-4
+E232,numeric-looking (stored as text),0,0.0,14,-4
+E233,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 10 | -1 | 9 | 6 | 8
+E233A,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 10 | 6 | 4 | 7 | 8
+E233B,numeric-looking (stored as text),0,0.0,15,-4 | 5 | 1 | 10 | 4 | 2
+E234,numeric-looking (stored as text),0,0.0,14,-4 | 10 | 5 | 2 | 9 | 8 | 4
+E235,numeric-looking (stored as text),0,0.0,14,-4 | 10 | 5 | 8 | 9 | 7 | 6
+E236,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 5 | 3 | 2 | 4 | 10 | 7
+E237,numeric-looking (stored as text),0,0.0,6,-4 | 0
+E238,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 2 | 3
+E239,numeric-looking (stored as text),0,0.0,9,-4 | -1 | 5 | 3 | 1 | 4
+E240,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 4
+E241,numeric-looking (stored as text),0,0.0,9,-4 | -1 | 5 | 4
+E242,numeric-looking (stored as text),0,0.0,8,-4
+E243,numeric-looking (stored as text),0,0.0,8,-4
+E244,numeric-looking (stored as text),0,0.0,8,-4
+E245,numeric-looking (stored as text),0,0.0,8,-4
+E246,numeric-looking (stored as text),0,0.0,8,-4
+E247,numeric-looking (stored as text),0,0.0,14,-4 | 10 | 9 | 8 | 7 | 5
+E248,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1 | -2
+E248B,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 2 | 5 | 3 | 4
+E249,numeric-looking (stored as text),0,0.0,6,-4 | 1 | -2
+E250,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1 | -2
+E250B,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 1
+E251,numeric-looking (stored as text),0,0.0,6,-4 | 1 | -2 | 0
+E252,numeric-looking (stored as text),0,0.0,6,-4 | 0 | -2 | 1
+E253,numeric-looking (stored as text),0,0.0,6,-4 | 0 | -2 | 1
+E253B,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 4 | 2 | 3 | 5
+E254,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1 | -2
+E254B,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 1 | 4 | 5
+E255,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 2 | 3
+E256,numeric-looking (stored as text),0,0.0,47,-4
+E257,numeric-looking (stored as text),0,0.0,7,-4 | -2 | 1 | 0 | -1
+E258,numeric-looking (stored as text),0,0.0,5,-4
+E258B,numeric-looking (stored as text),0,0.0,10,-4 | 1 | 2 | 4
+E259,numeric-looking (stored as text),0,0.0,5,-4
+E259B,numeric-looking (stored as text),0,0.0,9,-4 | 5 | 4 | 1 | 3
+E260,numeric-looking (stored as text),0,0.0,5,-4
+E260B,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 2 | 4 | 3 | 5
+E261,numeric-looking (stored as text),0,0.0,5,-4
+E261B,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 5 | 1 | 2
+E262,numeric-looking (stored as text),0,0.0,5,-4
+E262B,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 2 | 5 | 4
+E263,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 3 | 2
+E264,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 3 | 2
+E265_01,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 1
+E265_02,numeric-looking (stored as text),0,0.0,9,-4 | 3 | 2 | -1 | 1 | 4
+E265_03,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 1
+E265_04,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 3 | 2 | 4
+E265_05,numeric-looking (stored as text),0,0.0,9,-4 | 3 | 2 | 1 | 4
+E265_06,numeric-looking (stored as text),0,0.0,9,-4 | 3 | -1 | 2 | 1
+E265_07,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 1 | 3 | 4
+E265_08,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 4 | 1 | 3
+E265_09,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 2 | 3
+E265_10,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 1 | -1
+E266,numeric-looking (stored as text),0,0.0,9,-4 | 1 | 2 | 3
+E267,numeric-looking (stored as text),0,0.0,9,-4
+E268,numeric-looking (stored as text),0,0.0,14,-4 | 10 | 8 | 6
+E269,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 4
+E270,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 2 | -1 | 4
+E271,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 3 | 4
+E272,numeric-looking (stored as text),0,0.0,8,-4 | 2 | -1 | 3 | 1
+E273,numeric-looking (stored as text),0,0.0,8,-4 | 2 | -1 | 4 | 3
+E274,numeric-looking (stored as text),0,0.0,8,-4 | -1 | 2 | 3 | 4 | 1
+E275,numeric-looking (stored as text),0,0.0,9,-4 | 3 | 1 | 0 | 4
+E276,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 10 | 3 | 6 | 8 | 7
+E277,numeric-looking (stored as text),0,0.0,7,-4 | 3 | 1 | 2
+E278,numeric-looking (stored as text),0,0.0,14,-4 | 5 | 1 | 3 | 7
+E289,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 3
+E290,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 4 | 2
+E279,numeric-looking (stored as text),0,0.0,7,-4 | 2 | -1 | 3
+E280,numeric-looking (stored as text),0,0.0,7,-4 | 1 | -1 | 3
+E281,numeric-looking (stored as text),0,0.0,7,-4 | 2 | -1
+E282,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 3 | -1 | 2
+E283,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 2 | -1 | 3
+E284,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 3
+E285,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 3
+E286,numeric-looking (stored as text),0,0.0,7,-4 | 1 | -1 | 3 | 2
+E287,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 3 | -1 | 2
+E288,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 3
+E291,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 2 | 5 | 3 | 1
+F001,numeric-looking (stored as text),0,0.0,8,2 | 3 | 1 | -4
+F003,numeric-looking (stored as text),0,0.0,7,-4
+F004,numeric-looking (stored as text),0,0.0,6,-4
+F005,numeric-looking (stored as text),0,0.0,6,-4
+F006,numeric-looking (stored as text),0,0.0,6,-4
+F007,numeric-looking (stored as text),0,0.0,6,-4
+F008,numeric-looking (stored as text),0,0.0,6,-4
+F009,numeric-looking (stored as text),0,0.0,6,-4
+F010,numeric-looking (stored as text),0,0.0,6,-4
+F022,numeric-looking (stored as text),0,0.0,6,1 | -4 | 2 | 3 | -1
+F024,numeric-looking (stored as text),0,0.0,5,-4
+F025,numeric-looking (stored as text),0,0.0,14,2 | 5 | 3 | 9 | 0 | 1
+F025_WVS,numeric-looking (stored as text),0,0.0,152,20000000 | 50000000 | 30100000 | 90000000 | 100000020 | 10100000 | 30112000
+F027,numeric-looking (stored as text),0,0.0,13,-4
+F028,numeric-looking (stored as text),0,0.0,13,1 | 7 | 3 | 2 | 8 | 4 | -2 | 6
+F028B,numeric-looking (stored as text),0,0.0,12,-4 | 7 | 2 | 3 | 8 | 5 | -1
+F029,numeric-looking (stored as text),0,0.0,6,1 | 0 | -4
+F031,numeric-looking (stored as text),0,0.0,5,-4
+F032,numeric-looking (stored as text),0,0.0,5,-4
+F033,numeric-looking (stored as text),0,0.0,5,-4
+F034,numeric-looking (stored as text),0,0.0,7,1 | 2 | -1 | 3
+F035,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | -1
+F036,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | -1
+F037,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | -1
+F038,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | -1
+F040,numeric-looking (stored as text),0,0.0,5,-4
+F041,numeric-looking (stored as text),0,0.0,5,-4
+F042,numeric-looking (stored as text),0,0.0,5,-4
+F043,numeric-looking (stored as text),0,0.0,5,-4
+F044,numeric-looking (stored as text),0,0.0,5,-4
+F045,numeric-looking (stored as text),0,0.0,5,-4
+F046,numeric-looking (stored as text),0,0.0,5,-4
+F047,numeric-looking (stored as text),0,0.0,5,-4
+F048,numeric-looking (stored as text),0,0.0,5,-4
+F049,numeric-looking (stored as text),0,0.0,5,-4
+F050,numeric-looking (stored as text),0,0.0,7,1 | 0 | -2 | -4
+F051,numeric-looking (stored as text),0,0.0,6,1 | 0 | -2 | -4 | -1
+F052,numeric-looking (stored as text),0,0.0,5,1 | 0 | -2 | -4 | -1
+F053,numeric-looking (stored as text),0,0.0,6,1 | -2 | 0 | -4 | -1
+F054,numeric-looking (stored as text),0,0.0,6,1 | -2 | 0 | -4 | -1
+F055,numeric-looking (stored as text),0,0.0,6,1 | -2 | 0 | -4
+F057,numeric-looking (stored as text),0,0.0,5,-4
+F059,numeric-looking (stored as text),0,0.0,5,1 | 0 | -2 | -4
+F060,numeric-looking (stored as text),0,0.0,5,-4
+F062,numeric-looking (stored as text),0,0.0,7,-4
+F063,numeric-looking (stored as text),0,0.0,13,10 | 8 | 9 | 5 | 7 | 4 | 6
+F064,numeric-looking (stored as text),0,0.0,5,1 | 0 | -4 | -1
+F065,numeric-looking (stored as text),0,0.0,6,-4 | 1 | 0 | -1
+F066,numeric-looking (stored as text),0,0.0,10,-4 | 7 | 1 | -1 | 6
+F067,numeric-looking (stored as text),0,0.0,8,-4
+F102,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 5 | 2 | 3 | 1
+F103,numeric-looking (stored as text),0,0.0,9,-4 | -1 | 2 | 4 | 3 | 1
+F104,numeric-looking (stored as text),0,0.0,9,-4 | -1 | 5 | 2 | 3 | 4
+F105,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 1 | 4 | 3
+F108,numeric-looking (stored as text),0,0.0,7,-4
+F109,numeric-looking (stored as text),0,0.0,7,-4
+F110,numeric-looking (stored as text),0,0.0,8,-4
+F111,numeric-looking (stored as text),0,0.0,9,-4
+F114A,numeric-looking (stored as text),0,0.0,14,8 | 7 | 5 | 2 | 1 | 10 | 4
+F114E,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 5 | 2
+F114B,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 10 | 5 | 3 | 2 | 4
+F114C,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 5 | 2 | 10 | 6 | 3 | 4
+F114D,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 8 | 5 | 4 | 2 | 3
+F115,numeric-looking (stored as text),0,0.0,14,2 | 1 | 5 | 10 | 7 | 4 | 3
+F116,numeric-looking (stored as text),0,0.0,14,2 | 1 | 5 | 10 | 4 | 3 | 6
+F117,numeric-looking (stored as text),0,0.0,14,1 | 2 | 10 | 4 | 3 | 5 | 6
+F118,numeric-looking (stored as text),0,0.0,14,1 | 2 | 10 | 5 | 8 | 3
+F119,numeric-looking (stored as text),0,0.0,14,1 | 3 | 2 | 5 | 10 | -1 | 8
+F120,numeric-looking (stored as text),0,0.0,14,5 | 4 | 3 | 6 | 10 | 1 | -1 | 8
+F121,numeric-looking (stored as text),0,0.0,14,5 | 4 | 6 | 10 | -1 | 8 | 7 | 3
+F122,numeric-looking (stored as text),0,0.0,14,1 | 2 | 3 | 10 | 8 | 9 | -4 | 5
+F123,numeric-looking (stored as text),0,0.0,14,1 | 2 | 5 | 8 | 10 | 3 | -1
+F124,numeric-looking (stored as text),0,0.0,13,-4
+F125,numeric-looking (stored as text),0,0.0,13,-4
+F126,numeric-looking (stored as text),0,0.0,13,-4
+F127,numeric-looking (stored as text),0,0.0,13,-4
+F128,numeric-looking (stored as text),0,0.0,13,-4
+F129,numeric-looking (stored as text),0,0.0,13,-4
+F130,numeric-looking (stored as text),0,0.0,13,-4
+F132,numeric-looking (stored as text),0,0.0,14,-4 | 10 | 1 | 5 | 7
+F135,numeric-looking (stored as text),0,0.0,13,-4
+F135A,numeric-looking (stored as text),0,0.0,14,-4 | 7 | 5 | 10 | 8 | 9
+F136,numeric-looking (stored as text),0,0.0,13,-4
+F139,numeric-looking (stored as text),0,0.0,13,2 | 1 | 3 | -4 | 8 | 5 | 4
+F140,numeric-looking (stored as text),0,0.0,13,-4
+F141,numeric-looking (stored as text),0,0.0,13,-4
+F142,numeric-looking (stored as text),0,0.0,13,-4
+F143,numeric-looking (stored as text),0,0.0,13,-4
+F144,numeric-looking (stored as text),0,0.0,13,-4
+F144_02,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 10 | 5 | 2 | 4 | 3
+F164,numeric-looking (stored as text),0,0.0,8,-4
+F165,numeric-looking (stored as text),0,0.0,8,-4
+F166,numeric-looking (stored as text),0,0.0,7,-4
+F167,numeric-looking (stored as text),0,0.0,7,-4
+F168,numeric-looking (stored as text),0,0.0,7,-4
+F169,numeric-looking (stored as text),0,0.0,7,-4
+F170,numeric-looking (stored as text),0,0.0,7,-4
+F171,numeric-looking (stored as text),0,0.0,7,-4
+F172,numeric-looking (stored as text),0,0.0,8,-4
+F173,numeric-looking (stored as text),0,0.0,8,-4
+F174,numeric-looking (stored as text),0,0.0,7,-4
+F175,numeric-looking (stored as text),0,0.0,7,-4
+F176,numeric-looking (stored as text),0,0.0,6,-4
+F177,numeric-looking (stored as text),0,0.0,4,-4
+F178,numeric-looking (stored as text),0,0.0,4,-4
+F179,numeric-looking (stored as text),0,0.0,5,-4
+F186,numeric-looking (stored as text),0,0.0,7,-4
+F187,numeric-looking (stored as text),0,0.0,7,-4
+F188,numeric-looking (stored as text),0,0.0,5,-4
+F189,numeric-looking (stored as text),0,0.0,6,-4
+F190,numeric-looking (stored as text),0,0.0,8,-4
+F191,numeric-looking (stored as text),0,0.0,8,-4
+F192,numeric-looking (stored as text),0,0.0,6,-4
+F193,numeric-looking (stored as text),0,0.0,8,-4
+F194,numeric-looking (stored as text),0,0.0,8,-4
+F195,numeric-looking (stored as text),0,0.0,8,-4
+F196,numeric-looking (stored as text),0,0.0,8,-4
+F197,numeric-looking (stored as text),0,0.0,8,-4
+F198,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 5 | 4 | 2 | 6 | 10
+F199,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 2 | 3
+F200,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 1 | -2
+F201,numeric-looking (stored as text),0,0.0,8,-4 | 2 | -2
+F202,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 4 | 2
+F203,numeric-looking (stored as text),0,0.0,9,-4 | 3 | -5 | 2 | 4
+F204,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 3
+F205,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3
+F206,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 10 | 5 | 3 | -2
+G001,numeric-looking (stored as text),0,0.0,9,3 | 4 | 2 | -4 | 1
+G001CS,numeric-looking (stored as text),0,0.0,51,-4
+G002,numeric-looking (stored as text),0,0.0,9,4 | 5 | 3 | -4 | 2 | 1
+G002CS,numeric-looking (stored as text),0,0.0,51,-4
+G003CS,numeric-looking (stored as text),0,0.0,31,-4
+G005,numeric-looking (stored as text),0,0.0,4,-4
+G006,numeric-looking (stored as text),0,0.0,9,2 | 3 | 4 | 1 | -1
+G007_01,numeric-looking (stored as text),0,0.0,8,-4
+G007_02,numeric-looking (stored as text),0,0.0,7,-4
+G007_03,numeric-looking (stored as text),0,0.0,7,-4
+G007_04,numeric-looking (stored as text),0,0.0,7,-4
+G007_05,numeric-looking (stored as text),0,0.0,7,-4
+G007_06,numeric-looking (stored as text),0,0.0,8,-4
+G007_07,numeric-looking (stored as text),0,0.0,8,-4
+G007_08,numeric-looking (stored as text),0,0.0,8,-4
+G007_09,numeric-looking (stored as text),0,0.0,7,-4
+G007_10,numeric-looking (stored as text),0,0.0,7,-4
+G007_11,numeric-looking (stored as text),0,0.0,7,-4
+G007_12,numeric-looking (stored as text),0,0.0,7,-4
+G007_13,numeric-looking (stored as text),0,0.0,6,-4
+G007_16,numeric-looking (stored as text),0,0.0,7,-4
+G007_17,numeric-looking (stored as text),0,0.0,7,-4
+G007_18,numeric-looking (stored as text),0,0.0,7,-4
+G007_18_B,numeric-looking (stored as text),0,0.0,9,-4 | 4 | 2 | 1 | 3
+G007_19,numeric-looking (stored as text),0,0.0,7,-4
+G007_20,numeric-looking (stored as text),0,0.0,7,-4
+G007_21,numeric-looking (stored as text),0,0.0,7,-4
+G007_22,numeric-looking (stored as text),0,0.0,7,-4
+G007_28,numeric-looking (stored as text),0,0.0,7,-4
+G007_30,numeric-looking (stored as text),0,0.0,7,-4
+G007_31,numeric-looking (stored as text),0,0.0,7,-4
+G007_32,numeric-looking (stored as text),0,0.0,7,-4
+G007_33_B,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 1 | 3 | 4
+G007_34_B,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 4 | 1
+G007_35_B,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 4 | 1 | -2
+G007_36_B,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 4 | 1 | -1 | -2
+G007_37,numeric-looking (stored as text),0,0.0,8,-4
+G007_39,numeric-looking (stored as text),0,0.0,8,-4
+G007_40,numeric-looking (stored as text),0,0.0,8,-4
+G007_41,numeric-looking (stored as text),0,0.0,7,-4
+G007_42,numeric-looking (stored as text),0,0.0,7,-4
+G007_43,numeric-looking (stored as text),0,0.0,8,-4
+G007_44,numeric-looking (stored as text),0,0.0,7,-4
+G007_45,numeric-looking (stored as text),0,0.0,8,-4
+G007_48,numeric-looking (stored as text),0,0.0,7,-4
+G007_49,numeric-looking (stored as text),0,0.0,7,-4
+G007_50,numeric-looking (stored as text),0,0.0,7,-4
+G007_51,numeric-looking (stored as text),0,0.0,7,-4
+G007_52,numeric-looking (stored as text),0,0.0,8,-4
+G007_53,numeric-looking (stored as text),0,0.0,8,-4
+G007_54,numeric-looking (stored as text),0,0.0,8,-4
+G007_55,numeric-looking (stored as text),0,0.0,7,-4
+G007_56,numeric-looking (stored as text),0,0.0,8,-4
+G007_57,numeric-looking (stored as text),0,0.0,7,-4
+G007_58,numeric-looking (stored as text),0,0.0,7,-4
+G007_59,numeric-looking (stored as text),0,0.0,7,-4
+G007_60,numeric-looking (stored as text),0,0.0,7,-4
+G007_61,numeric-looking (stored as text),0,0.0,7,-4
+G007_62,numeric-looking (stored as text),0,0.0,7,-4
+G007_63,numeric-looking (stored as text),0,0.0,7,-4
+G007_64,numeric-looking (stored as text),0,0.0,8,-4
+G007_65,numeric-looking (stored as text),0,0.0,7,-4
+G007_66,numeric-looking (stored as text),0,0.0,7,-4
+G007_67,numeric-looking (stored as text),0,0.0,7,-4
+G015,numeric-looking (stored as text),0,0.0,154,301 | -4 | 5103 | 5104 | 5105
+G015B,numeric-looking (stored as text),0,0.0,196,-4 | 8107 | 8105 | 8101 | 8103
+G016,numeric-looking (stored as text),0,0.0,347,100 | 3530 | 1530 | 1580 | 9900 | -4 | 1270 | 1770
+G017,numeric-looking (stored as text),0,0.0,11,-4 | 1
+G018,numeric-looking (stored as text),0,0.0,9,-4 | -3
+G019,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 1 | 3 | 2
+G020,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 1 | 2 | 3
+G021,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 1 | 2
+G022A,numeric-looking (stored as text),0,0.0,7,-4
+G022B,numeric-looking (stored as text),0,0.0,8,-4
+G022C,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 1 | 3 | 2
+G022D,numeric-looking (stored as text),0,0.0,7,-4
+G022E,numeric-looking (stored as text),0,0.0,8,-4
+G022F,numeric-looking (stored as text),0,0.0,7,-4 | 3 | 2
+G022G,numeric-looking (stored as text),0,0.0,7,-4
+G022H,numeric-looking (stored as text),0,0.0,7,-4
+G022I,numeric-looking (stored as text),0,0.0,8,-4
+G022J,numeric-looking (stored as text),0,0.0,7,-4
+G022K,numeric-looking (stored as text),0,0.0,8,-4
+G022L,numeric-looking (stored as text),0,0.0,7,-4
+G022M,numeric-looking (stored as text),0,0.0,8,-4
+G022N,numeric-looking (stored as text),0,0.0,7,-4
+G022O,numeric-looking (stored as text),0,0.0,7,-4
+G022P,numeric-looking (stored as text),0,0.0,7,-4
+G022Q,numeric-looking (stored as text),0,0.0,7,-4
+G022R,numeric-looking (stored as text),0,0.0,7,-4
+G023,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 3 | -1 | 2 | 4
+G024,numeric-looking (stored as text),0,0.0,12,-4
+G025,numeric-looking (stored as text),0,0.0,12,-4
+G026,numeric-looking (stored as text),0,0.0,7,-4 | 0
+G026_01,numeric-looking (stored as text),0,0.0,72,-4
+G027,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0
+G027_01,numeric-looking (stored as text),0,0.0,74,-4
+G027A,numeric-looking (stored as text),0,0.0,6,-4 | 1
+G027B,numeric-looking (stored as text),0,0.0,6,-4 | 1
+G028,numeric-looking (stored as text),0,0.0,7,-4 | -1 | 1 | 2 | 3
+G029,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 2
+G030,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 1
+G031,numeric-looking (stored as text),0,0.0,7,-4 | 1
+G032,numeric-looking (stored as text),0,0.0,14,-4 | -2 | 4 | 7 | 5 | 6 | 1 | 8
+G052,numeric-looking (stored as text),0,0.0,9,-4 | 3 | 4 | 1 | 2
+G053,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | 2
+G054,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 1 | 0
+G055,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | 2
+G056,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 0 | 1
+G057,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | 2
+G058,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | 2
+G059,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 1 | 0
+G060,numeric-looking (stored as text),0,0.0,7,-4 | 2 | 1
+G062,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 2 | 4
+G063,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 2 | 4
+G255,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 4 | 3 | 1
+H001,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 4 | 3 | 1 | -2
+H002_01,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 3 | 2
+H002_02,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 2 | 3 | 4
+H002_03,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 3 | 2 | -1
+H002_04,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 2 | 1 | 3
+H002_05,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 4 | 2 | 3
+H003_01,numeric-looking (stored as text),0,0.0,6,-4 | 1 | 0
+H003_02,numeric-looking (stored as text),0,0.0,6,-4 | 1 | 0
+H003_03,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1
+H004,numeric-looking (stored as text),0,0.0,6,-4 | 0 | 1 | -2
+H005,numeric-looking (stored as text),0,0.0,7,-4 | 1 | 0 | -2
+H006_01,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 1 | 3
+H006_02,numeric-looking (stored as text),0,0.0,9,-4 | -5 | 1 | 4 | 2
+H006_03,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 3 | 1 | 2
+H006_04,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 1 | 3 | 2
+H006_05,numeric-looking (stored as text),0,0.0,8,-4 | 2 | 1 | 3 | 4
+H006_06,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 3
+H007,numeric-looking (stored as text),0,0.0,6,-4 | -2 | 1 | 0
+H008_01,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 2 | 3
+H008_02,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 3 | 1
+H008_03,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 2 | 3 | 1
+H008_04,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 2 | 1 | 3
+H008_05,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 4 | 2
+H008_06,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 4 | -1
+H008_07,numeric-looking (stored as text),0,0.0,6,-4 | 2 | 1
+H008_08,numeric-looking (stored as text),0,0.0,6,-4 | 2 | 1
+H008_09,numeric-looking (stored as text),0,0.0,8,-4 | 4
+H009,numeric-looking (stored as text),0,0.0,8,-4 | 1 | 2 | 4
+H010,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 2 | 1 | 4
+H011,numeric-looking (stored as text),0,0.0,8,-4 | 4 | 2 | 3 | 1
+I001,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 5 | 10 | 8 | 4 | 2 | 3
+I002,numeric-looking (stored as text),0,0.0,14,-4 | 1 | 10 | 5 | 8 | 6 | 7 | -2
+V001A,numeric-looking (stored as text),0,0.0,158,-4 | 276 | 76 | 300
+V002A,numeric-looking (stored as text),0,0.0,163,-4 | 76 | 300
+V004AF_01,numeric-looking (stored as text),0,0.0,15,-4 | 8 | 2 | 1 | 3 | -1 | 6 | 0
+V004AM_01,numeric-looking (stored as text),0,0.0,15,-4 | 6 | 1 | 3 | -1 | 2 | 0
+V004RF,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 1 | 2 | -1
+V004RM,numeric-looking (stored as text),0,0.0,8,-4 | 3 | 1 | 2 | -1
+V097EF,numeric-looking (stored as text),0,0.0,16,-4 | 3 | 5 | 8 | -5 | 2
+W002A_01,numeric-looking (stored as text),0,0.0,15,-4 | -3 | 3 | 2
+W002D,numeric-looking (stored as text),0,0.0,388,-4 | -3 | 300104 | 300102 | 300105
+W002R,numeric-looking (stored as text),0,0.0,8,-4 | -3 | 2 | 1
+W003,numeric-looking (stored as text),0,0.0,14,-4 | -3 | 1 | 7 | 5
+W006E,numeric-looking (stored as text),0,0.0,17,-4 | -3 | 5 | -5 | 8 | 0
+X001,numeric-looking (stored as text),0,0.0,6,2 | 1 | -4
+X002,numeric-looking (stored as text),0,0.0,121,1978 | 1972 | 1970 | 1966 | 1958 | 1961 | 1955 | 1988
+X002_02A,numeric-looking (stored as text),0,0.0,158,-4 | 76 | 300
+X003,numeric-looking (stored as text),0,0.0,95,18 | 24 | 26 | 30 | 38 | 35 | 41 | 29
+X007,numeric-looking (stored as text),0,0.0,10,6 | 1 | 2 | 3
+X008,numeric-looking (stored as text),0,0.0,6,-4
+X010,numeric-looking (stored as text),0,0.0,8,-4
+X011,numeric-looking (stored as text),0,0.0,10,0 | 1 | 2 | 4 | 5 | 3
+X011A,numeric-looking (stored as text),0,0.0,3,-4 | 0 | 1
+X012,numeric-looking (stored as text),0,0.0,10,-4
+X013,numeric-looking (stored as text),0,0.0,37,-4 | 2 | 5 | 4 | 3
+X023,numeric-looking (stored as text),0,0.0,104,-4 | 12 | 10 | 14 | 16 | 28 | 15 | 19
+X023R,numeric-looking (stored as text),0,0.0,14,-4
+X024B,numeric-looking (stored as text),0,0.0,4,-4
+X025,numeric-looking (stored as text),0,0.0,13,3 | 4 | 2 | 8 | -4 | 1 | 6
+X025A_01,numeric-looking (stored as text),0,0.0,13,-4 | 6 | 2 | 3 | 1
+X025CSWVS,numeric-looking (stored as text),0,0.0,"more than 1,000",8004 | 8005 | 8003 | 8009 | -4 | 276005 | 276003 | 300004
+X025LIT,numeric-looking (stored as text),0,0.0,6,-4 | 1
+X025R,numeric-looking (stored as text),0,0.0,7,2 | 1 | 3 | -4
+X026,numeric-looking (stored as text),0,0.0,6,1 | 0 | -2
+X028,numeric-looking (stored as text),0,0.0,13,6 | -1 | 1 | 2 | 3 | 7 | 4 | 5
+X031,numeric-looking (stored as text),0,0.0,7,-4 | -3 | 0 | 1
+X036,numeric-looking (stored as text),0,0.0,21,61 | 33 | 32 | 21 | -4 | 23 | 16 | -3
+X036E,numeric-looking (stored as text),0,0.0,17,-4 | 7 | 5 | 4 | 6 | 3
+X040,numeric-looking (stored as text),0,0.0,7,0 | 1 | -2 | -3
+X041,numeric-looking (stored as text),0,0.0,7,1 | -3 | -4 | 0
+X043,numeric-looking (stored as text),0,0.0,21,21 | 32 | 31 | -3 | -4 | 23 | 61 | 34
+X044,numeric-looking (stored as text),0,0.0,9,1 | 2 | -1 | -2 | 4 | 3 | -4
+X045,numeric-looking (stored as text),0,0.0,10,3 | 4 | 2 | 5 | -4
+X045B,numeric-looking (stored as text),0,0.0,9,-4
+X047_WVS,numeric-looking (stored as text),0,0.0,14,5 | 4 | 3 | 6 | 8 | -2 | 1 | -1
+X047CS,numeric-looking (stored as text),0,0.0,635,5 | 4 | 3 | 6 | -4 | -2 | 380141 | 380143
+X047R_WVS,numeric-looking (stored as text),0,0.0,7,2 | 1 | 3 | -2 | -1
+X048WVS,numeric-looking (stored as text),0,0.0,"more than 1,000",8001 | 76053 | 76042 | 76044 | 76055 | 76054 | 76048 | 276008
+X049,numeric-looking (stored as text),0,0.0,12,7 | 8 | 5 | 4 | 1 | -4
+X049CS,numeric-looking (stored as text),0,0.0,177,-4 | -2
+X050,numeric-looking (stored as text),0,0.0,5,-4 | 2
+X050B,numeric-looking (stored as text),0,0.0,9,-4 | 2 | 3 | 1 | 4
+X051,numeric-looking (stored as text),0,0.0,909,-4 | 76002 | 76003 | 76001 | 276999 | 276001 | 300001 | 380001
+X052,numeric-looking (stored as text),0,0.0,9,-4 | 2 | -2 | 1 | -3
+X053,numeric-looking (stored as text),0,0.0,15,-4 | -3 | 1 | 10 | 8 | 2 | 9 | 3
+X054,numeric-looking (stored as text),0,0.0,15,-4 | -3 | 1 | 8 | 2 | 7 | 5 | 4
+X055,numeric-looking (stored as text),0,0.0,15,-4 | -3 | 1 | 10 | 8 | 9 | 7 | 4
+X048ISO,numeric-looking (stored as text),0,0.0,"more than 1,000",-5 | 76013 | 76006 | 76010 | 76025 | 76019 | 76001 | 276001
+X003R,numeric-looking (stored as text),0,0.0,10,1 | 2 | 3 | 4 | 6 | 5
+X003R2,numeric-looking (stored as text),0,0.0,7,1 | 2 | 3
+X050C,numeric-looking (stored as text),0,0.0,4,-4 | 1
+Y001,numeric-looking (stored as text),0,0.0,8,1 | 2 | 4 | 3 | 5 | -2 | -4
+Y002,numeric-looking (stored as text),0,0.0,5,2 | 1 | 3 | -5
+Y003,numeric-looking (stored as text),0,0.0,6,-1 | 0 | -2 | 1 | 2
+Y010,numeric-looking (stored as text),15515,3.5,"more than 1,000",0.386667 | 0.581111 | 0.497778 | 0.470278 | 0.400556 | 0.539445 | 0.7625 | 0.484444
+Y011,numeric-looking (stored as text),11073,2.5,63,0.11 | 0.276667 | 0.22 | 0.33 | 0.386667 | 0.443333 | 0.5 | 0.333333
+Y012,numeric-looking (stored as text),14172,3.2,95,0.11 | 0.721111 | 0.111111 | 0.221111 | 0.165556 | 0.776667 | 0.944444 | 0.60583
+Y013,numeric-looking (stored as text),23204,5.23,16,0.666667 | 1 | 0.333333 | 0
+Y014,numeric-looking (stored as text),30909,6.97,64,0.66 | 0.44 | 0.886667 | 0.33 | 1 | 0.928 | 0.776667 | 0.55
+Y020,numeric-looking (stored as text),10674,2.41,"more than 1,000",0.33699 | 0.207917 | 0.427824 | 0.151806 | 0.173056 | 0.284722 | 0.198657 | 0.296018
+Y021,numeric-looking (stored as text),3169,0.71,16,0.333333 | 0 | 0.666667 | 1
+Y022,numeric-looking (stored as text),49221,11.1,97,0.553333 | 0.333333 | 0.666667 | 0.22 | 0 | 0.443333 | 0.803333 | 0.69
+Y023,numeric-looking (stored as text),25790,5.82,356,0.296296 | 0.333333 | 0.222222 | 0.407408 | 0.814815 | 0.148148 | 0.666667 | 0.925926
+Y024,numeric-looking (stored as text),17094,3.85,18,0.165 | 0.415 | 0.25 | 0 | 0.58 | 0.75 | 0.665 | 1
+Y011A,numeric-looking (stored as text),23521,5.3,3,0 | 0.5 | 1
+Y011B,numeric-looking (stored as text),17382,3.92,4,0.33 | 0.66 | 1 | 0
+Y011C,numeric-looking (stored as text),37299,8.41,4,0 | 0.33 | 0.66
+Y012A,numeric-looking (stored as text),22688,5.12,4,0.33 | 0 | 1 | 0.66
+Y012B,numeric-looking (stored as text),33210,7.49,2,0 | 1
+Y012C,numeric-looking (stored as text),29988,6.76,7,0 | 0.833333 | 0.333333 | 0.166667 | 1 | 0.5 | 0.666667
+Y013A,numeric-looking (stored as text),38466,8.67,2,1 | 0
+Y013B,numeric-looking (stored as text),32030,7.22,2,1 | 0
+Y013C,numeric-looking (stored as text),16665,3.76,2,0 | 1
+Y014A,numeric-looking (stored as text),34613,7.8,4,0.66 | 0.33 | 1 | 0
+Y014B,numeric-looking (stored as text),28092,6.33,4,0.66 | 0.33 | 1 | 0
+Y014C,numeric-looking (stored as text),85258,19.22,4,0.66 | 1 | 0.33 | 0
+Y021A,numeric-looking (stored as text),2993,0.67,2,1 | 0
+Y021B,numeric-looking (stored as text),6579,1.48,2,0 | 1
+Y021C,numeric-looking (stored as text),3152,0.71,2,0 | 1
+Y022A,numeric-looking (stored as text),26405,5.95,5,0 | 0.75 | 0.25 | 0.5 | 1
+Y022B,numeric-looking (stored as text),61127,13.78,4,0.66 | 0 | 1 | 0.33
+Y022C,numeric-looking (stored as text),53868,12.15,4,1 | 0.66 | 0 | 0.33
+Y023A,numeric-looking (stored as text),47345,10.68,10,0 | 0.111111 | 1 | 0.444444 | 0.777778 | 0.222222
+Y023B,numeric-looking (stored as text),28060,6.33,10,0.444444 | 0.333333 | 0.222222 | 0.555556 | 1 | 0 | 0.777778 | 0.111111
+Y023C,numeric-looking (stored as text),23135,5.22,10,0.444444 | 0.333333 | 0.555556 | 1 | 0.777778 | 0.666667 | 0.222222
+Y024A,numeric-looking (stored as text),23071,5.2,4,0.33 | 0 | 0.66 | 1
+Y024B,numeric-looking (stored as text),49637,11.19,3,0 | 0.5 | 1
+Y024C,numeric-looking (stored as text),55585,12.53,11,0.165 | 0.415 | 0.25 | 0 | 0.58 | 0.75 | 0.665 | 1
+survself,numeric-looking (stored as text),149223,33.65,"more than 1,000",-1.01127617504158 | -0.688773046651524 | -1.31986270878642 | -1.43378275520508 | -0.406117103690414 | -1.45608247393767 | -1.07091121756417 | -0.685536536273775
+tradrat5,numeric-looking (stored as text),149223,33.65,"more than 1,000",0.160847495644308 | 0.409283236826685 | 0.733955705957105 | 0.572846351793902 | 0.168559247602942 | 1.7710062785499 | 0.139865123998846 | -0.752472145627756
+TradAgg,numeric-looking (stored as text),149223,33.65,"more than 1,000",0.158964467987335 | 0.558946011290963 | 1.08166868659094 | 0.822282626388182 | 0.171380388640736 | 2.75132010846533 | 0.125182849638142 | -1.31148015446069
+SurvSAgg,numeric-looking (stored as text),149223,33.65,"more than 1,000",-1.79240987682527 | -1.20867921443926 | -2.35095150290342 | -2.5571467869212 | -0.697071957679648 | -2.59750927782719 | -1.90034930379114 | -1.20282113065553

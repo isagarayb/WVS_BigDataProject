@@ -1,0 +1,42 @@
+dataset,variable,description,coding_notes
+WVS_Main_Four_Generations_Complete.csv,COUNTRY_ALPHA,Country code,ISO 3166-1 alpha-3 country code.
+WVS_Main_Four_Generations_Complete.csv,S007,Unified respondent number,WVS unified respondent identifier; verified for completeness and uniqueness in the prepared main dataset.
+WVS_Main_Four_Generations_Complete.csv,S020,Year of survey,Survey year (YYYY).
+WVS_Main_Four_Generations_Complete.csv,S024,Country-wave,WVS country-wave identifier.
+WVS_Main_Four_Generations_Complete.csv,S025,Country-year,WVS country-year identifier.
+WVS_Main_Four_Generations_Complete.csv,A001,Importance of family,Importance assigned to family.
+WVS_Main_Four_Generations_Complete.csv,D027,Faithfulness,Importance of faithfulness in a partner.
+WVS_Main_Four_Generations_Complete.csv,D028,Adequate income,Importance of adequate income in a partner.
+WVS_Main_Four_Generations_Complete.csv,D029,Same social background,Importance of same social background in a partner.
+WVS_Main_Four_Generations_Complete.csv,D030,Respect and appreciation,Importance of respect and appreciation in a partner.
+WVS_Main_Four_Generations_Complete.csv,D031,Religious beliefs,Importance of shared religious beliefs in a partner.
+WVS_Main_Four_Generations_Complete.csv,D043,Common tastes and interests,Importance of common tastes and interests in a partner.
+WVS_Main_Four_Generations_Complete.csv,F135A,Sex before marriage,Attitude towards sex before marriage.
+WVS_Main_Four_Generations_Complete.csv,X001,Respondent sex,Respondent's reported sex.
+WVS_Main_Four_Generations_Complete.csv,X002,Year of birth,Respondent's reported year of birth.
+WVS_Main_Four_Generations_Complete.csv,X003,Age,Respondent's reported age.
+WVS_Main_Four_Generations_Complete.csv,X007,Marital status,Respondent's reported marital status.
+WVS_Main_Four_Generations_Complete.csv,X011,Number of children,Respondent's reported number of children.
+WVS_Main_Four_Generations_Complete.csv,Generation,Generation group,"Derived from year of birth: Baby Boomers (1946–1964), Gen X (1965–1980), Millennials (1981–1996), Gen Z (1997–2012)."
+WVS_Partner_Expectations.csv,COUNTRY_ALPHA,Country code,ISO 3166-1 alpha-3 country code.
+WVS_Partner_Expectations.csv,S007,Unified respondent number,WVS unified respondent identifier; verified for completeness and uniqueness in the prepared main dataset.
+WVS_Partner_Expectations.csv,S020,Year of survey,Survey year (YYYY).
+WVS_Partner_Expectations.csv,S024,Country-wave,WVS country-wave identifier.
+WVS_Partner_Expectations.csv,S025,Country-year,WVS country-year identifier.
+WVS_Partner_Expectations.csv,A001,Importance of family,Importance assigned to family.
+WVS_Partner_Expectations.csv,D027,Faithfulness,Importance of faithfulness in a partner.
+WVS_Partner_Expectations.csv,D028,Adequate income,Importance of adequate income in a partner.
+WVS_Partner_Expectations.csv,D029,Same social background,Importance of same social background in a partner.
+WVS_Partner_Expectations.csv,D030,Respect and appreciation,Importance of respect and appreciation in a partner.
+WVS_Partner_Expectations.csv,D031,Religious beliefs,Importance of shared religious beliefs in a partner.
+WVS_Partner_Expectations.csv,D043,Common tastes and interests,Importance of common tastes and interests in a partner.
+WVS_Partner_Expectations.csv,F135A,Sex before marriage,Attitude towards sex before marriage.
+WVS_Partner_Expectations.csv,X001,Respondent sex,Respondent's reported sex.
+WVS_Partner_Expectations.csv,X002,Year of birth,Respondent's reported year of birth.
+WVS_Partner_Expectations.csv,X003,Age,Respondent's reported age.
+WVS_Partner_Expectations.csv,X007,Marital status,Respondent's reported marital status.
+WVS_Partner_Expectations.csv,X011,Number of children,Respondent's reported number of children.
+WVS_Partner_Expectations.csv,Generation,Generation group,"Derived from year of birth: Baby Boomers (1946–1964), Gen X (1965–1980), Millennials (1981–1996), Gen Z (1997–2012)."
+WVS_Main_Four_Generations_Complete.csv,S018,Equilibrated weight-1000,"WVS equilibrated survey weight, standardised to an equivalent total of approximately 1,000 per original sample according to WVS weighting guidance. Store as NUMERIC(12,6). The Version 5.0 codebook lists special missing codes -1 to -5; inspect and handle these as missing if present. Not a population-size weight."
+WVS_Main_Four_Generations_Complete.csv,S021,Country-wave-study-set-year,"WVS identifier combining country, wave, study, set and year; use to distinguish survey samples. Store as TEXT because it is an identifier, not a numeric measure."
+WVS_Main_Four_Generations_Complete.csv,S002VS,Survey wave,WVS survey-wave identifier. Retain the original WVS numeric code; use as a stratification dimension in analysis. Store as INTEGER. Consult the WVS codebook for the wave-code labels.

@@ -1,0 +1,25 @@
+variable,generation,adult_n,code_1_very_important_n,code_2_rather_important_n,code_3_not_very_important_n,expected_scale_total_1_to_3,expected_scale_percent_of_adults,dont_know_minus1_n,no_answer_minus2_n,not_asked_minus4_n,missing_unknown_minus5_n,blank_n,other_positive_codes_n
+D027,Baby Boomer,6971,5867,916,164,6947,99.66,18,6,0,0,0,0
+D027,Generation X,3318,2814,423,66,3303,99.55,6,9,0,0,0,0
+D027,Millennial,0,0,0,0,0,0.0,0,0,0,0,0,0
+D027,Gen Z,0,0,0,0,0,0.0,0,0,0,0,0,0
+D028,Baby Boomer,6971,3567,2856,513,6936,99.5,20,15,0,0,0,0
+D028,Generation X,3318,1689,1318,292,3299,99.43,9,10,0,0,0,0
+D028,Millennial,0,0,0,0,0,0.0,0,0,0,0,0,0
+D028,Gen Z,0,0,0,0,0,0.0,0,0,0,0,0,0
+D029,Baby Boomer,6971,1824,2373,2712,6909,99.11,30,32,0,0,0,0
+D029,Generation X,3318,838,1054,1398,3290,99.16,9,19,0,0,0,0
+D029,Millennial,0,0,0,0,0,0.0,0,0,0,0,0,0
+D029,Gen Z,0,0,0,0,0,0.0,0,0,0,0,0,0
+D030,Baby Boomer,6971,5771,1042,122,6935,99.48,17,19,0,0,0,0
+D030,Generation X,3318,2747,492,57,3296,99.34,12,10,0,0,0,0
+D030,Millennial,0,0,0,0,0,0.0,0,0,0,0,0,0
+D030,Gen Z,0,0,0,0,0,0.0,0,0,0,0,0,0
+D031,Baby Boomer,6971,2108,1932,2836,6876,98.64,48,47,0,0,0,0
+D031,Generation X,3318,1047,961,1280,3288,99.1,11,19,0,0,0,0
+D031,Millennial,0,0,0,0,0,0.0,0,0,0,0,0,0
+D031,Gen Z,0,0,0,0,0,0.0,0,0,0,0,0,0
+D043,Baby Boomer,6971,3126,2908,876,6910,99.12,27,34,0,0,0,0
+D043,Generation X,3318,1636,1271,385,3292,99.22,13,13,0,0,0,0
+D043,Millennial,0,0,0,0,0,0.0,0,0,0,0,0,0
+D043,Gen Z,0,0,0,0,0,0.0,0,0,0,0,0,0

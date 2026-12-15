@@ -1,0 +1,11 @@
+Source file: WVS_Time_Series_1981-2022_csv_v5_0.csv
+Rows scanned: 443,488
+Relationship variables checked: 28
+Minimum respondents per generation: 30
+Country-wave combinations meeting threshold for all four generations: 63
+Adult eligibility: reported age X003 >= 18 only
+Generation classification: X002 birth year only
+No calculated age from S020 - X002 is used.
+Preliminary valid response rule: non-negative and nonblank.
+IMPORTANT: this is only a screening rule. Verify positive codes and question wording in the WVS codebook before final analysis.
+The output is restricted to country-wave combinations with at least the requested number of respondents in EACH of the four generations.

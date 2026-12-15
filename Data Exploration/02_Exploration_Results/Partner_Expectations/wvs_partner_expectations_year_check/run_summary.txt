@@ -1,0 +1,7 @@
+Source: WVS_Time_Series_1981-2022_csv_v5_0.csv
+Rows scanned: 443,488
+Filter: WVS Wave 2 only; reported age X003 >= 18.
+Birth year X002 used only for generation assignment.
+No calculated age is used.
+Preliminary response rule: nonnegative and nonblank; confirm codebook before interpretation.
+WVS Wave 2 overall period in Variables Report V5.0: 1989-1993.

@@ -1,0 +1,13 @@
+Source file: WVS_Time_Series_1981-2022_csv_v5_0.csv
+Rows scanned: 443,488
+Countries included: ARG, CHE, CHL, CHN, ESP, IND, JPN, KOR, MEX, NGA, RUS
+Wave filter: S002VS = 2.
+Adult eligibility: reported age X003 >= 18 only.
+Generation classification: X002 birth year only.
+No calculated age is used.
+Items: D027, D028, D029, D030, D031, D043.
+Expected codebook scale: 1 Very important; 2 Rather important; 3 Not very important.
+Special codes to check: -1 Don't know; -2 No answer; -4 Not asked; -5 Missing/Unknown.
+Labels are provisional and should be checked against the official WVS Variables Report V5.0.
+Any positive code outside 1, 2, 3 is flagged for investigation.
+Only the 11 specified country-year pairs in Wave 2 are included.

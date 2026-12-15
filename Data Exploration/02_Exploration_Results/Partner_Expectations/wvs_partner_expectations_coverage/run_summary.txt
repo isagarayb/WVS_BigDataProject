@@ -1,0 +1,14 @@
+Source file: WVS_Time_Series_1981-2022_csv_v5_0.csv
+Rows scanned: 443,488
+Target variables: D027, D028, D029, D030, D031, D043
+Minimum respondents per generation for candidate flag: 30
+Adult eligibility: reported age X003 >= 18 only.
+Generation classification: birth year X002 only.
+No age calculation using S020 - X002 is performed.
+Generations: Baby Boomers 1946-1964; Generation X 1965-1980; Millennials 1981-1996; Gen Z 1997-2012.
+Code classification is preliminary: nonnegative, nonblank values are counted as responses.
+Negative values are counted as special codes; blanks are counted separately.
+Important: a nonnegative value is not automatically a substantive opinion. Verify each item's response codes and question wording in the WVS codebook before analysis.
+A country-wave may have a valid response for one generation but not another.
+Candidate rows flag a generation with at least the minimum adult sample size AND at least one nonnegative response; compare response rates before choosing samples.
+Source CSV was not modified.

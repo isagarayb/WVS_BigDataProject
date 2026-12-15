@@ -1,0 +1,5 @@
+variable,total_records,actual_missing,special_missing,valid_responses,valid_percentage,distinct_valid_values
+A001,363149,8868,0,354281,97.56,4
+F135A,363149,209416,0,153733,42.33,10
+X007,363149,3662,0,359487,98.99,6
+X011,363149,16039,0,347110,95.58,6
