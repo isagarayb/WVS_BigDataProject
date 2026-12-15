@@ -1,0 +1,120 @@
+name: Reproducibility checks
+
+on:
+  push:
+    branches:
+      - final/integration
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Python reproducibility checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            WVS_Preprocessing/requirements.txt
+            WVS_Preprocessing/world_bank_integration/requirements.txt
+
+      - name: Check Python syntax
+        run: python -m compileall -q "Data Exploration" WVS_Preprocessing
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r WVS_Preprocessing/requirements.txt
+          python -m pip install -r WVS_Preprocessing/world_bank_integration/requirements.txt
+
+      - name: Verify installed libraries
+        run: |
+          python -c "import numpy, pandas, scipy, sklearn, matplotlib, psycopg, requests; print('Dependencies OK')"
+
+      - name: Rebuild clustering datasets
+        run: python WVS_Preprocessing/data_analytical/09_prepare_clustering_datasets.py
+
+      - name: Run clustering experiments
+        run: python WVS_Preprocessing/data_analytical/11_test_clustering.py
+
+      - name: Validate synthetic data
+        run: python WVS_Preprocessing/data_analytical/25_validate_synthetic_joint_distributions.py
+
+      - name: Re-run World Bank analyses
+        run: |
+          python WVS_Preprocessing/world_bank_integration/06_analyse_integrated_dataset.py WVS_Preprocessing/data_processed/integration_results/01_WVS_Main_With_WorldBank.csv
+          python WVS_Preprocessing/world_bank_integration/07_analyse_world_bank_relationships.py WVS_Preprocessing/data_processed/integration_results/01_WVS_Main_With_WorldBank.csv
+
+  postgresql:
+    name: PostgreSQL integration checks
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: wvs_relationships
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d wvs_relationships"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create database schema and tables
+        env:
+          PGPASSWORD: postgres
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y postgresql-client
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/01_create_schema.sql"
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/03_create_tables.sql"
+
+      - name: Import committed CSV datasets
+        env:
+          PGPASSWORD: postgres
+        run: |
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -c "\copy wvs.stg_main FROM 'WVS_Preprocessing/data_processed/WVS_Main_Four_Generations_Complete.csv' WITH (FORMAT csv, HEADER true)"
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -c "\copy wvs.stg_partner_expectations FROM 'WVS_Preprocessing/data_processed/WVS_Partner_Expectations.csv' WITH (FORMAT csv, HEADER true)"
+
+      - name: Import staging data
+        env:
+          PGPASSWORD: postgres
+        run: psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/05_import_data.sql"
+
+      - name: Validate database and create weighted views
+        env:
+          PGPASSWORD: postgres
+        run: |
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/06_validate_data.sql"
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/11_create_weighted_views.sql"
+
+      - name: Require database quality checks to pass
+        env:
+          PGPASSWORD: postgres
+        run: |
+          psql -X -A -F '|' -t -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/12_stronger_data_quality_tests.sql" > sql-quality-results.txt
+          cat sql-quality-results.txt
+          if grep -q '|FAIL|' sql-quality-results.txt; then
+            echo "Database quality checks failed."
+            exit 1
+          fi
+
+      - name: Execute weighted comparison queries
+        env:
+          PGPASSWORD: postgres
+        run: |
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/13_weighted_age_group_comparison.sql"
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/14_weighted_country_comparison.sql"
+          psql -h localhost -U postgres -d wvs_relationships -v ON_ERROR_STOP=1 -f "Data Architecture/sql/15_weighted_country_differences.sql"
