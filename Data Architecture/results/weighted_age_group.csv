@@ -1,13 +1,13 @@
-item_code,item_label,generation,weighted_very_important,weighted_valid_responses,weighted_very_important_percentage
-D027,Faithfulness,Baby Boomers,1000.251,1177.205,84.97
-D027,Faithfulness,Gen X,1956.263,2301.178,85.01
-D028,Adequate income,Baby Boomers,571.644,1179.624,48.46
-D028,Adequate income,Gen X,1153.581,2297.864,50.20
-D029,Same social background,Baby Boomers,282.495,1176.125,24.02
-D029,Same social background,Gen X,566.420,2292.004,24.71
-D030,Respect and appreciation,Baby Boomers,1002.827,1176.209,85.26
-D030,Respect and appreciation,Gen X,1925.630,2295.684,83.88
-D031,Religious beliefs,Baby Boomers,354.039,1170.312,30.25
-D031,Religious beliefs,Gen X,750.102,2289.572,32.76
-D043,Common tastes and interests,Baby Boomers,553.752,1174.192,47.16
-D043,Common tastes and interests,Gen X,1164.397,2293.147,50.78
+survey_wave,age_group,item_code,item_label,generation,weighted_very_important,weighted_valid_responses,weighted_very_important_percentage
+2,18-29,D027,Faithfulness,Baby Boomers,1000.251,1177.205,84.97
+2,18-29,D027,Faithfulness,Gen X,1956.263,2301.178,85.01
+2,18-29,D028,Adequate income,Baby Boomers,571.644,1179.624,48.46
+2,18-29,D028,Adequate income,Gen X,1153.581,2297.864,50.20
+2,18-29,D029,Same social background,Baby Boomers,282.495,1176.125,24.02
+2,18-29,D029,Same social background,Gen X,566.420,2292.004,24.71
+2,18-29,D030,Respect and appreciation,Baby Boomers,1002.827,1176.209,85.26
+2,18-29,D030,Respect and appreciation,Gen X,1925.630,2295.684,83.88
+2,18-29,D031,Religious beliefs,Baby Boomers,354.039,1170.312,30.25
+2,18-29,D031,Religious beliefs,Gen X,750.102,2289.572,32.76
+2,18-29,D043,Common tastes and interests,Baby Boomers,553.752,1174.192,47.16
+2,18-29,D043,Common tastes and interests,Gen X,1164.397,2293.147,50.78

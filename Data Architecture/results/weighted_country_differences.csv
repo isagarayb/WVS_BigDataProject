@@ -1,67 +1,67 @@
-country_alpha,item_code,item_label,baby_boomers_percentage,gen_x_percentage,difference_percentage_points,baby_boomers_valid_responses,gen_x_valid_responses
-ARG,D027,Faithfulness,84.62,78.38,-6.24,377,185
-CHE,D027,Faithfulness,75.09,78.57,3.48,570,112
-CHL,D027,Faithfulness,91.90,90.99,-0.91,654,355
-CHN,D027,Faithfulness,91.06,85.87,-5.19,414,184
-ESP,D027,Faithfulness,73.45,69.60,-3.85,550,273
-IND,D027,Faithfulness,93.86,94.11,0.25,1237,679
-JPN,D027,Faithfulness,69.76,65.33,-4.43,420,150
-KOR,D027,Faithfulness,89.13,91.70,2.57,635,253
-MEX,D027,Faithfulness,80.41,81.91,1.50,689,470
-NGA,D027,Faithfulness,98.04,98.90,0.86,510,365
-RUS,D027,Faithfulness,74.52,70.40,-4.12,891,277
-ARG,D028,Adequate income,42.44,37.84,-4.60,377,185
-CHE,D028,Adequate income,28.35,22.52,-5.83,568,111
-CHL,D028,Adequate income,67.43,58.31,-9.12,654,355
-CHN,D028,Adequate income,31.97,26.09,-5.88,416,184
-ESP,D028,Adequate income,41.13,36.76,-4.37,547,272
-IND,D028,Adequate income,59.74,59.65,-0.09,1237,679
-JPN,D028,Adequate income,56.29,50.34,-5.95,421,149
-KOR,D028,Adequate income,34.60,28.69,-5.91,633,251
-MEX,D028,Adequate income,53.14,55.63,2.49,685,471
-NGA,D028,Adequate income,74.12,73.97,-0.15,510,365
-RUS,D028,Adequate income,57.43,55.96,-1.47,888,277
-ARG,D029,Same social background,20.16,14.59,-5.57,377,185
-CHE,D029,Same social background,11.33,7.21,-4.12,565,111
-CHL,D029,Same social background,30.58,16.62,-13.96,654,355
-CHN,D029,Same social background,12.14,14.36,2.22,412,181
-ESP,D029,Same social background,20.22,16.91,-3.31,544,272
-IND,D029,Same social background,48.02,42.56,-5.46,1237,679
-JPN,D029,Same social background,19.76,20.67,0.91,420,150
-KOR,D029,Same social background,22.10,18.58,-3.52,629,253
-MEX,D029,Same social background,26.69,26.88,0.19,682,465
-NGA,D029,Same social background,49.22,45.21,-4.01,510,365
-RUS,D029,Same social background,8.53,5.47,-3.06,879,274
-ARG,D030,Respect and appreciation,89.66,85.95,-3.71,377,185
-CHE,D030,Respect and appreciation,90.37,92.73,2.36,571,110
-CHL,D030,Respect and appreciation,95.41,94.93,-0.48,654,355
-CHN,D030,Respect and appreciation,84.26,76.09,-8.17,413,184
-ESP,D030,Respect and appreciation,77.92,76.30,-1.62,548,270
-IND,D030,Respect and appreciation,80.44,78.50,-1.94,1237,679
-JPN,D030,Respect and appreciation,75.12,71.14,-3.98,422,149
-KOR,D030,Respect and appreciation,66.56,70.12,3.56,628,251
-MEX,D030,Respect and appreciation,87.76,86.60,-1.16,686,470
-NGA,D030,Respect and appreciation,96.86,96.44,-0.42,510,365
-RUS,D030,Respect and appreciation,77.84,82.37,4.53,889,278
-ARG,D031,Religious beliefs,26.79,14.05,-12.74,377,185
-CHE,D031,Religious beliefs,13.37,6.42,-6.95,546,109
-CHL,D031,Religious beliefs,49.39,38.03,-11.36,654,355
-CHN,D031,Religious beliefs,6.13,5.49,-0.64,408,182
-ESP,D031,Religious beliefs,18.40,16.85,-1.55,549,273
-IND,D031,Religious beliefs,39.85,34.32,-5.53,1237,679
-JPN,D031,Religious beliefs,14.32,11.41,-2.91,419,149
-KOR,D031,Religious beliefs,21.41,13.41,-8.00,626,246
-MEX,D031,Religious beliefs,46.01,48.41,2.40,676,471
-NGA,D031,Religious beliefs,82.35,80.82,-1.53,510,365
-RUS,D031,Religious beliefs,7.67,6.20,-1.47,874,274
-ARG,D043,Common tastes and interests,60.21,48.65,-11.56,377,185
-CHE,D043,Common tastes and interests,29.73,26.61,-3.12,565,109
-CHL,D043,Common tastes and interests,61.47,55.21,-6.26,654,355
-CHN,D043,Common tastes and interests,33.90,40.22,6.32,413,184
-ESP,D043,Common tastes and interests,42.34,44.44,2.10,548,270
-IND,D043,Common tastes and interests,49.96,46.54,-3.42,1237,679
-JPN,D043,Common tastes and interests,26.56,41.61,15.05,418,149
-KOR,D043,Common tastes and interests,20.03,23.29,3.26,629,249
-MEX,D043,Common tastes and interests,57.54,64.19,6.65,683,472
-NGA,D043,Common tastes and interests,79.22,78.36,-0.86,510,365
-RUS,D043,Common tastes and interests,34.82,37.09,2.27,876,275
+country_alpha,survey_wave,sample_id,age_group,item_code,item_label,baby_boomers_percentage,gen_x_percentage,difference_percentage_points,baby_boomers_valid_responses,gen_x_valid_responses
+ARG,2,3202211991,18-29,D027,Faithfulness,85.37,78.38,-6.99,82,185
+ARG,2,3202211991,18-29,D028,Adequate income,50.00,37.84,-12.16,82,185
+ARG,2,3202211991,18-29,D029,Same social background,19.51,14.59,-4.92,82,185
+ARG,2,3202211991,18-29,D030,Respect and appreciation,85.37,85.95,0.58,82,185
+ARG,2,3202211991,18-29,D031,Religious beliefs,25.61,14.05,-11.56,82,185
+ARG,2,3202211991,18-29,D043,Common tastes and interests,53.66,48.65,-5.01,82,185
+CHE,2,75602211989,18-29,D027,Faithfulness,78.52,78.57,0.05,135,112
+CHE,2,75602211989,18-29,D028,Adequate income,20.44,22.52,2.08,137,111
+CHE,2,75602211989,18-29,D029,Same social background,7.30,7.21,-0.09,137,111
+CHE,2,75602211989,18-29,D030,Respect and appreciation,91.24,92.73,1.49,137,110
+CHE,2,75602211989,18-29,D031,Religious beliefs,8.33,6.42,-1.91,132,109
+CHE,2,75602211989,18-29,D043,Common tastes and interests,29.20,26.61,-2.59,137,109
+CHL,2,15202211990,18-29,D027,Faithfulness,92.94,90.99,-1.95,184,355
+CHL,2,15202211990,18-29,D028,Adequate income,62.50,58.31,-4.19,184,355
+CHL,2,15202211990,18-29,D029,Same social background,23.37,16.62,-6.75,184,355
+CHL,2,15202211990,18-29,D030,Respect and appreciation,94.56,94.93,0.37,184,355
+CHL,2,15202211990,18-29,D031,Religious beliefs,44.57,38.03,-6.54,184,355
+CHL,2,15202211990,18-29,D043,Common tastes and interests,59.24,55.21,-4.03,184,355
+CHN,2,15602211990,18-29,D027,Faithfulness,86.21,85.87,-0.34,116,184
+CHN,2,15602211990,18-29,D028,Adequate income,28.45,26.09,-2.36,116,184
+CHN,2,15602211990,18-29,D029,Same social background,11.21,14.36,3.15,116,181
+CHN,2,15602211990,18-29,D030,Respect and appreciation,84.48,76.09,-8.39,116,184
+CHN,2,15602211990,18-29,D031,Religious beliefs,2.59,5.49,2.90,116,182
+CHN,2,15602211990,18-29,D043,Common tastes and interests,39.66,40.22,0.56,116,184
+ESP,2,72402211990,18-29,D027,Faithfulness,66.91,69.60,2.69,139,273
+ESP,2,72402211990,18-29,D028,Adequate income,34.53,36.76,2.23,139,272
+ESP,2,72402211990,18-29,D029,Same social background,10.87,16.91,6.04,138,272
+ESP,2,72402211990,18-29,D030,Respect and appreciation,79.86,76.30,-3.56,139,270
+ESP,2,72402211990,18-29,D031,Religious beliefs,11.51,16.85,5.34,139,273
+ESP,2,72402211990,18-29,D043,Common tastes and interests,37.68,44.44,6.76,138,270
+IND,2,35602211990,18-29,D027,Faithfulness,93.63,94.11,0.48,267,679
+IND,2,35602211990,18-29,D028,Adequate income,55.81,59.65,3.84,267,679
+IND,2,35602211990,18-29,D029,Same social background,46.07,42.56,-3.51,267,679
+IND,2,35602211990,18-29,D030,Respect and appreciation,82.77,78.50,-4.27,267,679
+IND,2,35602211990,18-29,D031,Religious beliefs,31.84,34.32,2.48,267,679
+IND,2,35602211990,18-29,D043,Common tastes and interests,48.69,46.54,-2.15,267,679
+JPN,2,39202211990,18-29,D027,Faithfulness,63.49,65.33,1.84,63,150
+JPN,2,39202211990,18-29,D028,Adequate income,48.44,50.34,1.90,64,149
+JPN,2,39202211990,18-29,D029,Same social background,28.12,20.67,-7.45,64,150
+JPN,2,39202211990,18-29,D030,Respect and appreciation,79.69,71.14,-8.55,64,149
+JPN,2,39202211990,18-29,D031,Religious beliefs,15.62,11.41,-4.21,64,149
+JPN,2,39202211990,18-29,D043,Common tastes and interests,36.51,41.61,5.10,63,149
+KOR,2,41002211990,18-29,D027,Faithfulness,92.05,91.70,-0.35,151,253
+KOR,2,41002211990,18-29,D028,Adequate income,35.10,28.69,-6.41,151,251
+KOR,2,41002211990,18-29,D029,Same social background,22.52,18.58,-3.94,151,253
+KOR,2,41002211990,18-29,D030,Respect and appreciation,69.13,70.12,0.99,149,251
+KOR,2,41002211990,18-29,D031,Religious beliefs,18.79,13.41,-5.38,149,246
+KOR,2,41002211990,18-29,D043,Common tastes and interests,18.79,23.29,4.50,149,249
+MEX,2,48402211990,18-29,D027,Faithfulness,77.95,81.91,3.96,195,470
+MEX,2,48402211990,18-29,D028,Adequate income,50.77,55.63,4.86,195,471
+MEX,2,48402211990,18-29,D029,Same social background,25.39,26.88,1.49,193,465
+MEX,2,48402211990,18-29,D030,Respect and appreciation,89.12,86.60,-2.52,193,470
+MEX,2,48402211990,18-29,D031,Religious beliefs,39.79,48.41,8.62,191,471
+MEX,2,48402211990,18-29,D043,Common tastes and interests,59.28,64.19,4.91,194,472
+NGA,2,56602211990,18-29,D027,Faithfulness,99.39,98.90,-0.49,164,365
+NGA,2,56602211990,18-29,D028,Adequate income,70.73,73.97,3.24,164,365
+NGA,2,56602211990,18-29,D029,Same social background,44.51,45.21,0.70,164,365
+NGA,2,56602211990,18-29,D030,Respect and appreciation,95.12,96.44,1.32,164,365
+NGA,2,56602211990,18-29,D031,Religious beliefs,80.49,80.82,0.33,164,365
+NGA,2,56602211990,18-29,D043,Common tastes and interests,78.05,78.36,0.31,164,365
+RUS,2,64302211990,18-29,D027,Faithfulness,76.02,70.40,-5.62,171,277
+RUS,2,64302211990,18-29,D028,Adequate income,64.33,55.96,-8.37,171,277
+RUS,2,64302211990,18-29,D029,Same social background,10.12,5.47,-4.65,168,274
+RUS,2,64302211990,18-29,D030,Respect and appreciation,77.06,82.37,5.31,170,278
+RUS,2,64302211990,18-29,D031,Religious beliefs,10.71,6.20,-4.51,168,274
+RUS,2,64302211990,18-29,D043,Common tastes and interests,32.74,37.09,4.35,168,275

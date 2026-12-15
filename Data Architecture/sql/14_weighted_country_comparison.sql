@@ -1,5 +1,8 @@
 SELECT
     country_alpha,
+    survey_wave,
+    sample_id,
+    age_group,
     item_code,
     item_label,
     generation,
@@ -14,8 +17,10 @@ SELECT
         3
     ) AS weighted_very_important,
 
-    ROUND(SUM(weighted_responses), 3)
-        AS weighted_valid_responses,
+    ROUND(
+        SUM(weighted_responses),
+        3
+    ) AS weighted_valid_responses,
 
     ROUND(
         100.0 * SUM(
@@ -34,11 +39,18 @@ WHERE response_code IN (1, 2, 3)
 
 GROUP BY
     country_alpha,
+    survey_wave,
+    sample_id,
+    age_group,
     item_code,
     item_label,
     generation
 
 ORDER BY
     country_alpha,
+    survey_wave,
+    sample_id,
+    age_group,
     item_code,
     generation;
+
