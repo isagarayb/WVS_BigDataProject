@@ -1,0 +1,253 @@
+Generation,Cluster,COUNTRY_ALPHA,respondent_count
+Baby Boomers,1,BGD,165
+Baby Boomers,1,CHN,916
+Baby Boomers,1,CYP,249
+Baby Boomers,1,EGY,227
+Baby Boomers,1,ETH,57
+Baby Boomers,1,IDN,528
+Baby Boomers,1,IRN,200
+Baby Boomers,1,IRQ,177
+Baby Boomers,1,JOR,321
+Baby Boomers,1,JPN,466
+Baby Boomers,1,KOR,414
+Baby Boomers,1,LBN,224
+Baby Boomers,1,LBY,113
+Baby Boomers,1,MAC,185
+Baby Boomers,1,MAR,124
+Baby Boomers,1,MDV,114
+Baby Boomers,1,MMR,199
+Baby Boomers,1,MYS,210
+Baby Boomers,1,NGA,85
+Baby Boomers,1,PAK,147
+Baby Boomers,1,TJK,235
+Baby Boomers,1,TUN,251
+Baby Boomers,1,TUR,515
+Baby Boomers,1,UZB,92
+Baby Boomers,1,VNM,159
+Baby Boomers,1,ZWE,176
+Baby Boomers,2,AND,269
+Baby Boomers,2,ARG,249
+Baby Boomers,2,ARM,408
+Baby Boomers,2,AUS,721
+Baby Boomers,2,BOL,402
+Baby Boomers,2,BRA,456
+Baby Boomers,2,CAN,1131
+Baby Boomers,2,CHL,276
+Baby Boomers,2,COL,290
+Baby Boomers,2,CZE,333
+Baby Boomers,2,DEU,469
+Baby Boomers,2,ECU,240
+Baby Boomers,2,GBR,766
+Baby Boomers,2,GRC,376
+Baby Boomers,2,GTM,96
+Baby Boomers,2,HKG,397
+Baby Boomers,2,IND,165
+Baby Boomers,2,KAZ,252
+Baby Boomers,2,KEN,33
+Baby Boomers,2,KGZ,240
+Baby Boomers,2,MEX,431
+Baby Boomers,2,MNG,249
+Baby Boomers,2,NIC,155
+Baby Boomers,2,NLD,790
+Baby Boomers,2,PER,273
+Baby Boomers,2,PHL,296
+Baby Boomers,2,PRI,391
+Baby Boomers,2,ROU,386
+Baby Boomers,2,RUS,483
+Baby Boomers,2,SGP,618
+Baby Boomers,2,SRB,299
+Baby Boomers,2,SVK,444
+Baby Boomers,2,TWN,407
+Baby Boomers,2,UKR,374
+Baby Boomers,2,URY,325
+Baby Boomers,2,USA,652
+Baby Boomers,2,VEN,173
+Gen X,1,ARM,321
+Gen X,1,BGD,339
+Gen X,1,CHN,1093
+Gen X,1,CYP,293
+Gen X,1,EGY,398
+Gen X,1,ETH,227
+Gen X,1,GRC,363
+Gen X,1,HKG,271
+Gen X,1,IDN,1176
+Gen X,1,IND,398
+Gen X,1,IRN,466
+Gen X,1,IRQ,325
+Gen X,1,JOR,431
+Gen X,1,JPN,352
+Gen X,1,KAZ,405
+Gen X,1,KEN,151
+Gen X,1,KGZ,327
+Gen X,1,KOR,424
+Gen X,1,LBN,388
+Gen X,1,LBY,477
+Gen X,1,MAC,185
+Gen X,1,MAR,315
+Gen X,1,MDV,246
+Gen X,1,MMR,405
+Gen X,1,MYS,394
+Gen X,1,NGA,266
+Gen X,1,PAK,644
+Gen X,1,PHL,349
+Gen X,1,ROU,348
+Gen X,1,SGP,610
+Gen X,1,SRB,297
+Gen X,1,TJK,355
+Gen X,1,TUN,401
+Gen X,1,TUR,638
+Gen X,1,TWN,363
+Gen X,1,UKR,399
+Gen X,1,UZB,268
+Gen X,1,VNM,341
+Gen X,1,ZWE,301
+Gen X,2,AND,358
+Gen X,2,ARG,263
+Gen X,2,AUS,419
+Gen X,2,BOL,512
+Gen X,2,BRA,471
+Gen X,2,CAN,1148
+Gen X,2,CHL,359
+Gen X,2,COL,401
+Gen X,2,CZE,363
+Gen X,2,DEU,423
+Gen X,2,ECU,342
+Gen X,2,GBR,623
+Gen X,2,GTM,273
+Gen X,2,MEX,498
+Gen X,2,MNG,440
+Gen X,2,NIC,269
+Gen X,2,NLD,644
+Gen X,2,PER,418
+Gen X,2,PRI,274
+Gen X,2,RUS,510
+Gen X,2,SVK,354
+Gen X,2,URY,235
+Gen X,2,USA,713
+Gen X,2,VEN,288
+Millennials,1,AND,271
+Millennials,1,ARG,362
+Millennials,1,AUS,330
+Millennials,1,BOL,894
+Millennials,1,BRA,556
+Millennials,1,CAN,1209
+Millennials,1,CHL,273
+Millennials,1,COL,582
+Millennials,1,CZE,316
+Millennials,1,DEU,342
+Millennials,1,ECU,455
+Millennials,1,GBR,628
+Millennials,1,GTM,460
+Millennials,1,IND,495
+Millennials,1,MEX,576
+Millennials,1,MNG,710
+Millennials,1,NIC,505
+Millennials,1,NLD,448
+Millennials,1,PER,506
+Millennials,1,PHL,407
+Millennials,1,PRI,258
+Millennials,1,ROU,283
+Millennials,1,SVK,273
+Millennials,1,URY,264
+Millennials,1,USA,996
+Millennials,1,VEN,458
+Millennials,2,ARM,333
+Millennials,2,BGD,554
+Millennials,2,CHN,824
+Millennials,2,CYP,360
+Millennials,2,EGY,463
+Millennials,2,ETH,610
+Millennials,2,GRC,259
+Millennials,2,HKG,192
+Millennials,2,IDN,1223
+Millennials,2,IRN,559
+Millennials,2,IRQ,557
+Millennials,2,JOR,359
+Millennials,2,JPN,236
+Millennials,2,KAZ,519
+Millennials,2,KEN,695
+Millennials,2,KGZ,455
+Millennials,2,KOR,324
+Millennials,2,LBN,461
+Millennials,2,LBY,428
+Millennials,2,MAC,300
+Millennials,2,MAR,517
+Millennials,2,MDV,473
+Millennials,2,MMR,422
+Millennials,2,MYS,620
+Millennials,2,NGA,731
+Millennials,2,PAK,1012
+Millennials,2,RUS,580
+Millennials,2,SGP,582
+Millennials,2,SRB,322
+Millennials,2,TJK,412
+Millennials,2,TUN,413
+Millennials,2,TUR,1099
+Millennials,2,TWN,296
+Millennials,2,UKR,375
+Millennials,2,UZB,613
+Millennials,2,VNM,566
+Millennials,2,ZWE,463
+Gen Z,1,ARM,93
+Gen Z,1,BGD,142
+Gen Z,1,CHN,203
+Gen Z,1,CYP,74
+Gen Z,1,EGY,104
+Gen Z,1,ETH,334
+Gen Z,1,GTM,381
+Gen Z,1,IDN,232
+Gen Z,1,IND,303
+Gen Z,1,IRN,252
+Gen Z,1,IRQ,141
+Gen Z,1,JOR,92
+Gen Z,1,KAZ,73
+Gen Z,1,KEN,379
+Gen Z,1,KGZ,158
+Gen Z,1,LBY,163
+Gen Z,1,MAR,240
+Gen Z,1,MDV,195
+Gen Z,1,MMR,167
+Gen Z,1,NGA,142
+Gen Z,1,PAK,172
+Gen Z,1,TJK,184
+Gen Z,1,TUN,97
+Gen Z,1,USA,100
+Gen Z,1,UZB,272
+Gen Z,1,VNM,133
+Gen Z,1,ZWE,235
+Gen Z,2,AND,36
+Gen Z,2,ARG,75
+Gen Z,2,AUS,31
+Gen Z,2,BOL,192
+Gen Z,2,BRA,111
+Gen Z,2,CAN,338
+Gen Z,2,CHL,45
+Gen Z,2,COL,217
+Gen Z,2,CZE,108
+Gen Z,2,DEU,60
+Gen Z,2,ECU,131
+Gen Z,2,GBR,174
+Gen Z,2,GRC,30
+Gen Z,2,HKG,43
+Gen Z,2,JPN,55
+Gen Z,2,KOR,46
+Gen Z,2,LBN,89
+Gen Z,2,MAC,120
+Gen Z,2,MEX,138
+Gen Z,2,MNG,227
+Gen Z,2,MYS,82
+Gen Z,2,NIC,203
+Gen Z,2,NLD,105
+Gen Z,2,PER,163
+Gen Z,2,PHL,107
+Gen Z,2,PRI,74
+Gen Z,2,ROU,94
+Gen Z,2,RUS,86
+Gen Z,2,SGP,100
+Gen Z,2,SRB,40
+Gen Z,2,SVK,57
+Gen Z,2,TUR,153
+Gen Z,2,TWN,60
+Gen Z,2,UKR,76
+Gen Z,2,URY,94
+Gen Z,2,VEN,255

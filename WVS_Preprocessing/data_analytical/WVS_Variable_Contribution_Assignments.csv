@@ -1,0 +1,757 @@
+COUNTRY_ALPHA,Generation,Configuration,Cluster
+AND,Baby Boomers,A001_only,2
+ARG,Baby Boomers,A001_only,2
+ARM,Baby Boomers,A001_only,1
+AUS,Baby Boomers,A001_only,2
+BGD,Baby Boomers,A001_only,1
+BOL,Baby Boomers,A001_only,2
+BRA,Baby Boomers,A001_only,2
+CAN,Baby Boomers,A001_only,2
+CHL,Baby Boomers,A001_only,2
+CHN,Baby Boomers,A001_only,2
+COL,Baby Boomers,A001_only,2
+CYP,Baby Boomers,A001_only,1
+CZE,Baby Boomers,A001_only,2
+DEU,Baby Boomers,A001_only,2
+ECU,Baby Boomers,A001_only,2
+EGY,Baby Boomers,A001_only,1
+ETH,Baby Boomers,A001_only,1
+GBR,Baby Boomers,A001_only,2
+GRC,Baby Boomers,A001_only,2
+GTM,Baby Boomers,A001_only,1
+HKG,Baby Boomers,A001_only,2
+IDN,Baby Boomers,A001_only,1
+IND,Baby Boomers,A001_only,2
+IRN,Baby Boomers,A001_only,1
+IRQ,Baby Boomers,A001_only,1
+JOR,Baby Boomers,A001_only,1
+JPN,Baby Boomers,A001_only,2
+KAZ,Baby Boomers,A001_only,2
+KEN,Baby Boomers,A001_only,1
+KGZ,Baby Boomers,A001_only,2
+KOR,Baby Boomers,A001_only,2
+LBN,Baby Boomers,A001_only,1
+LBY,Baby Boomers,A001_only,1
+MAC,Baby Boomers,A001_only,2
+MAR,Baby Boomers,A001_only,2
+MDV,Baby Boomers,A001_only,1
+MEX,Baby Boomers,A001_only,1
+MMR,Baby Boomers,A001_only,2
+MNG,Baby Boomers,A001_only,2
+MYS,Baby Boomers,A001_only,1
+NGA,Baby Boomers,A001_only,1
+NIC,Baby Boomers,A001_only,2
+NLD,Baby Boomers,A001_only,2
+PAK,Baby Boomers,A001_only,2
+PER,Baby Boomers,A001_only,2
+PHL,Baby Boomers,A001_only,1
+PRI,Baby Boomers,A001_only,2
+ROU,Baby Boomers,A001_only,2
+RUS,Baby Boomers,A001_only,2
+SGP,Baby Boomers,A001_only,2
+SRB,Baby Boomers,A001_only,1
+SVK,Baby Boomers,A001_only,2
+TJK,Baby Boomers,A001_only,1
+TUN,Baby Boomers,A001_only,1
+TUR,Baby Boomers,A001_only,2
+TWN,Baby Boomers,A001_only,2
+UKR,Baby Boomers,A001_only,2
+URY,Baby Boomers,A001_only,2
+USA,Baby Boomers,A001_only,2
+UZB,Baby Boomers,A001_only,2
+VEN,Baby Boomers,A001_only,2
+VNM,Baby Boomers,A001_only,2
+ZWE,Baby Boomers,A001_only,1
+AND,Baby Boomers,X007_only,1
+ARG,Baby Boomers,X007_only,1
+ARM,Baby Boomers,X007_only,2
+AUS,Baby Boomers,X007_only,1
+BGD,Baby Boomers,X007_only,2
+BOL,Baby Boomers,X007_only,1
+BRA,Baby Boomers,X007_only,1
+CAN,Baby Boomers,X007_only,1
+CHL,Baby Boomers,X007_only,1
+CHN,Baby Boomers,X007_only,2
+COL,Baby Boomers,X007_only,1
+CYP,Baby Boomers,X007_only,2
+CZE,Baby Boomers,X007_only,2
+DEU,Baby Boomers,X007_only,1
+ECU,Baby Boomers,X007_only,1
+EGY,Baby Boomers,X007_only,2
+ETH,Baby Boomers,X007_only,2
+GBR,Baby Boomers,X007_only,1
+GRC,Baby Boomers,X007_only,1
+GTM,Baby Boomers,X007_only,1
+HKG,Baby Boomers,X007_only,1
+IDN,Baby Boomers,X007_only,2
+IND,Baby Boomers,X007_only,2
+IRN,Baby Boomers,X007_only,2
+IRQ,Baby Boomers,X007_only,2
+JOR,Baby Boomers,X007_only,2
+JPN,Baby Boomers,X007_only,2
+KAZ,Baby Boomers,X007_only,2
+KEN,Baby Boomers,X007_only,1
+KGZ,Baby Boomers,X007_only,2
+KOR,Baby Boomers,X007_only,2
+LBN,Baby Boomers,X007_only,2
+LBY,Baby Boomers,X007_only,2
+MAC,Baby Boomers,X007_only,2
+MAR,Baby Boomers,X007_only,2
+MDV,Baby Boomers,X007_only,2
+MEX,Baby Boomers,X007_only,1
+MMR,Baby Boomers,X007_only,2
+MNG,Baby Boomers,X007_only,1
+MYS,Baby Boomers,X007_only,2
+NGA,Baby Boomers,X007_only,2
+NIC,Baby Boomers,X007_only,1
+NLD,Baby Boomers,X007_only,1
+PAK,Baby Boomers,X007_only,2
+PER,Baby Boomers,X007_only,1
+PHL,Baby Boomers,X007_only,2
+PRI,Baby Boomers,X007_only,1
+ROU,Baby Boomers,X007_only,2
+RUS,Baby Boomers,X007_only,2
+SGP,Baby Boomers,X007_only,1
+SRB,Baby Boomers,X007_only,2
+SVK,Baby Boomers,X007_only,2
+TJK,Baby Boomers,X007_only,2
+TUN,Baby Boomers,X007_only,2
+TUR,Baby Boomers,X007_only,2
+TWN,Baby Boomers,X007_only,1
+UKR,Baby Boomers,X007_only,2
+URY,Baby Boomers,X007_only,1
+USA,Baby Boomers,X007_only,1
+UZB,Baby Boomers,X007_only,2
+VEN,Baby Boomers,X007_only,1
+VNM,Baby Boomers,X007_only,2
+ZWE,Baby Boomers,X007_only,2
+AND,Baby Boomers,Both_variables,2
+ARG,Baby Boomers,Both_variables,2
+ARM,Baby Boomers,Both_variables,2
+AUS,Baby Boomers,Both_variables,2
+BGD,Baby Boomers,Both_variables,1
+BOL,Baby Boomers,Both_variables,2
+BRA,Baby Boomers,Both_variables,2
+CAN,Baby Boomers,Both_variables,2
+CHL,Baby Boomers,Both_variables,2
+CHN,Baby Boomers,Both_variables,1
+COL,Baby Boomers,Both_variables,2
+CYP,Baby Boomers,Both_variables,1
+CZE,Baby Boomers,Both_variables,2
+DEU,Baby Boomers,Both_variables,2
+ECU,Baby Boomers,Both_variables,2
+EGY,Baby Boomers,Both_variables,1
+ETH,Baby Boomers,Both_variables,1
+GBR,Baby Boomers,Both_variables,2
+GRC,Baby Boomers,Both_variables,2
+GTM,Baby Boomers,Both_variables,2
+HKG,Baby Boomers,Both_variables,2
+IDN,Baby Boomers,Both_variables,1
+IND,Baby Boomers,Both_variables,2
+IRN,Baby Boomers,Both_variables,1
+IRQ,Baby Boomers,Both_variables,1
+JOR,Baby Boomers,Both_variables,1
+JPN,Baby Boomers,Both_variables,1
+KAZ,Baby Boomers,Both_variables,2
+KEN,Baby Boomers,Both_variables,2
+KGZ,Baby Boomers,Both_variables,2
+KOR,Baby Boomers,Both_variables,1
+LBN,Baby Boomers,Both_variables,1
+LBY,Baby Boomers,Both_variables,1
+MAC,Baby Boomers,Both_variables,1
+MAR,Baby Boomers,Both_variables,1
+MDV,Baby Boomers,Both_variables,1
+MEX,Baby Boomers,Both_variables,2
+MMR,Baby Boomers,Both_variables,1
+MNG,Baby Boomers,Both_variables,2
+MYS,Baby Boomers,Both_variables,1
+NGA,Baby Boomers,Both_variables,1
+NIC,Baby Boomers,Both_variables,2
+NLD,Baby Boomers,Both_variables,2
+PAK,Baby Boomers,Both_variables,1
+PER,Baby Boomers,Both_variables,2
+PHL,Baby Boomers,Both_variables,2
+PRI,Baby Boomers,Both_variables,2
+ROU,Baby Boomers,Both_variables,2
+RUS,Baby Boomers,Both_variables,2
+SGP,Baby Boomers,Both_variables,2
+SRB,Baby Boomers,Both_variables,2
+SVK,Baby Boomers,Both_variables,2
+TJK,Baby Boomers,Both_variables,1
+TUN,Baby Boomers,Both_variables,1
+TUR,Baby Boomers,Both_variables,1
+TWN,Baby Boomers,Both_variables,2
+UKR,Baby Boomers,Both_variables,2
+URY,Baby Boomers,Both_variables,2
+USA,Baby Boomers,Both_variables,2
+UZB,Baby Boomers,Both_variables,1
+VEN,Baby Boomers,Both_variables,2
+VNM,Baby Boomers,Both_variables,1
+ZWE,Baby Boomers,Both_variables,1
+AND,Gen X,A001_only,2
+ARG,Gen X,A001_only,2
+ARM,Gen X,A001_only,1
+AUS,Gen X,A001_only,2
+BGD,Gen X,A001_only,1
+BOL,Gen X,A001_only,2
+BRA,Gen X,A001_only,2
+CAN,Gen X,A001_only,2
+CHL,Gen X,A001_only,1
+CHN,Gen X,A001_only,2
+COL,Gen X,A001_only,2
+CYP,Gen X,A001_only,2
+CZE,Gen X,A001_only,2
+DEU,Gen X,A001_only,2
+ECU,Gen X,A001_only,2
+EGY,Gen X,A001_only,1
+ETH,Gen X,A001_only,1
+GBR,Gen X,A001_only,1
+GRC,Gen X,A001_only,1
+GTM,Gen X,A001_only,2
+HKG,Gen X,A001_only,2
+IDN,Gen X,A001_only,1
+IND,Gen X,A001_only,1
+IRN,Gen X,A001_only,1
+IRQ,Gen X,A001_only,1
+JOR,Gen X,A001_only,1
+JPN,Gen X,A001_only,1
+KAZ,Gen X,A001_only,1
+KEN,Gen X,A001_only,1
+KGZ,Gen X,A001_only,2
+KOR,Gen X,A001_only,2
+LBN,Gen X,A001_only,1
+LBY,Gen X,A001_only,1
+MAC,Gen X,A001_only,2
+MAR,Gen X,A001_only,2
+MDV,Gen X,A001_only,1
+MEX,Gen X,A001_only,1
+MMR,Gen X,A001_only,2
+MNG,Gen X,A001_only,2
+MYS,Gen X,A001_only,1
+NGA,Gen X,A001_only,1
+NIC,Gen X,A001_only,2
+NLD,Gen X,A001_only,2
+PAK,Gen X,A001_only,1
+PER,Gen X,A001_only,2
+PHL,Gen X,A001_only,1
+PRI,Gen X,A001_only,1
+ROU,Gen X,A001_only,2
+RUS,Gen X,A001_only,2
+SGP,Gen X,A001_only,1
+SRB,Gen X,A001_only,2
+SVK,Gen X,A001_only,2
+TJK,Gen X,A001_only,1
+TUN,Gen X,A001_only,1
+TUR,Gen X,A001_only,2
+TWN,Gen X,A001_only,1
+UKR,Gen X,A001_only,2
+URY,Gen X,A001_only,1
+USA,Gen X,A001_only,2
+UZB,Gen X,A001_only,1
+VEN,Gen X,A001_only,2
+VNM,Gen X,A001_only,1
+ZWE,Gen X,A001_only,1
+AND,Gen X,X007_only,2
+ARG,Gen X,X007_only,2
+ARM,Gen X,X007_only,1
+AUS,Gen X,X007_only,2
+BGD,Gen X,X007_only,1
+BOL,Gen X,X007_only,2
+BRA,Gen X,X007_only,2
+CAN,Gen X,X007_only,2
+CHL,Gen X,X007_only,2
+CHN,Gen X,X007_only,1
+COL,Gen X,X007_only,2
+CYP,Gen X,X007_only,1
+CZE,Gen X,X007_only,2
+DEU,Gen X,X007_only,2
+ECU,Gen X,X007_only,2
+EGY,Gen X,X007_only,1
+ETH,Gen X,X007_only,1
+GBR,Gen X,X007_only,2
+GRC,Gen X,X007_only,1
+GTM,Gen X,X007_only,2
+HKG,Gen X,X007_only,1
+IDN,Gen X,X007_only,1
+IND,Gen X,X007_only,1
+IRN,Gen X,X007_only,1
+IRQ,Gen X,X007_only,1
+JOR,Gen X,X007_only,1
+JPN,Gen X,X007_only,1
+KAZ,Gen X,X007_only,1
+KEN,Gen X,X007_only,1
+KGZ,Gen X,X007_only,1
+KOR,Gen X,X007_only,1
+LBN,Gen X,X007_only,1
+LBY,Gen X,X007_only,1
+MAC,Gen X,X007_only,1
+MAR,Gen X,X007_only,1
+MDV,Gen X,X007_only,1
+MEX,Gen X,X007_only,2
+MMR,Gen X,X007_only,1
+MNG,Gen X,X007_only,2
+MYS,Gen X,X007_only,1
+NGA,Gen X,X007_only,1
+NIC,Gen X,X007_only,2
+NLD,Gen X,X007_only,2
+PAK,Gen X,X007_only,1
+PER,Gen X,X007_only,2
+PHL,Gen X,X007_only,1
+PRI,Gen X,X007_only,2
+ROU,Gen X,X007_only,1
+RUS,Gen X,X007_only,2
+SGP,Gen X,X007_only,1
+SRB,Gen X,X007_only,1
+SVK,Gen X,X007_only,2
+TJK,Gen X,X007_only,1
+TUN,Gen X,X007_only,1
+TUR,Gen X,X007_only,1
+TWN,Gen X,X007_only,1
+UKR,Gen X,X007_only,1
+URY,Gen X,X007_only,2
+USA,Gen X,X007_only,2
+UZB,Gen X,X007_only,1
+VEN,Gen X,X007_only,2
+VNM,Gen X,X007_only,1
+ZWE,Gen X,X007_only,1
+AND,Gen X,Both_variables,2
+ARG,Gen X,Both_variables,2
+ARM,Gen X,Both_variables,1
+AUS,Gen X,Both_variables,2
+BGD,Gen X,Both_variables,1
+BOL,Gen X,Both_variables,2
+BRA,Gen X,Both_variables,2
+CAN,Gen X,Both_variables,2
+CHL,Gen X,Both_variables,2
+CHN,Gen X,Both_variables,1
+COL,Gen X,Both_variables,2
+CYP,Gen X,Both_variables,1
+CZE,Gen X,Both_variables,2
+DEU,Gen X,Both_variables,2
+ECU,Gen X,Both_variables,2
+EGY,Gen X,Both_variables,1
+ETH,Gen X,Both_variables,1
+GBR,Gen X,Both_variables,2
+GRC,Gen X,Both_variables,1
+GTM,Gen X,Both_variables,2
+HKG,Gen X,Both_variables,1
+IDN,Gen X,Both_variables,1
+IND,Gen X,Both_variables,1
+IRN,Gen X,Both_variables,1
+IRQ,Gen X,Both_variables,1
+JOR,Gen X,Both_variables,1
+JPN,Gen X,Both_variables,1
+KAZ,Gen X,Both_variables,1
+KEN,Gen X,Both_variables,1
+KGZ,Gen X,Both_variables,1
+KOR,Gen X,Both_variables,1
+LBN,Gen X,Both_variables,1
+LBY,Gen X,Both_variables,1
+MAC,Gen X,Both_variables,1
+MAR,Gen X,Both_variables,1
+MDV,Gen X,Both_variables,1
+MEX,Gen X,Both_variables,2
+MMR,Gen X,Both_variables,1
+MNG,Gen X,Both_variables,2
+MYS,Gen X,Both_variables,1
+NGA,Gen X,Both_variables,1
+NIC,Gen X,Both_variables,2
+NLD,Gen X,Both_variables,2
+PAK,Gen X,Both_variables,1
+PER,Gen X,Both_variables,2
+PHL,Gen X,Both_variables,1
+PRI,Gen X,Both_variables,2
+ROU,Gen X,Both_variables,1
+RUS,Gen X,Both_variables,2
+SGP,Gen X,Both_variables,1
+SRB,Gen X,Both_variables,1
+SVK,Gen X,Both_variables,2
+TJK,Gen X,Both_variables,1
+TUN,Gen X,Both_variables,1
+TUR,Gen X,Both_variables,1
+TWN,Gen X,Both_variables,1
+UKR,Gen X,Both_variables,1
+URY,Gen X,Both_variables,2
+USA,Gen X,Both_variables,2
+UZB,Gen X,Both_variables,1
+VEN,Gen X,Both_variables,2
+VNM,Gen X,Both_variables,1
+ZWE,Gen X,Both_variables,1
+AND,Millennials,A001_only,1
+ARG,Millennials,A001_only,2
+ARM,Millennials,A001_only,2
+AUS,Millennials,A001_only,2
+BGD,Millennials,A001_only,2
+BOL,Millennials,A001_only,1
+BRA,Millennials,A001_only,1
+CAN,Millennials,A001_only,1
+CHL,Millennials,A001_only,2
+CHN,Millennials,A001_only,1
+COL,Millennials,A001_only,1
+CYP,Millennials,A001_only,2
+CZE,Millennials,A001_only,1
+DEU,Millennials,A001_only,1
+ECU,Millennials,A001_only,1
+EGY,Millennials,A001_only,2
+ETH,Millennials,A001_only,2
+GBR,Millennials,A001_only,2
+GRC,Millennials,A001_only,2
+GTM,Millennials,A001_only,1
+HKG,Millennials,A001_only,1
+IDN,Millennials,A001_only,2
+IND,Millennials,A001_only,2
+IRN,Millennials,A001_only,2
+IRQ,Millennials,A001_only,2
+JOR,Millennials,A001_only,2
+JPN,Millennials,A001_only,2
+KAZ,Millennials,A001_only,2
+KEN,Millennials,A001_only,2
+KGZ,Millennials,A001_only,2
+KOR,Millennials,A001_only,1
+LBN,Millennials,A001_only,2
+LBY,Millennials,A001_only,2
+MAC,Millennials,A001_only,1
+MAR,Millennials,A001_only,2
+MDV,Millennials,A001_only,2
+MEX,Millennials,A001_only,2
+MMR,Millennials,A001_only,2
+MNG,Millennials,A001_only,1
+MYS,Millennials,A001_only,2
+NGA,Millennials,A001_only,2
+NIC,Millennials,A001_only,1
+NLD,Millennials,A001_only,1
+PAK,Millennials,A001_only,2
+PER,Millennials,A001_only,1
+PHL,Millennials,A001_only,2
+PRI,Millennials,A001_only,2
+ROU,Millennials,A001_only,2
+RUS,Millennials,A001_only,1
+SGP,Millennials,A001_only,2
+SRB,Millennials,A001_only,2
+SVK,Millennials,A001_only,2
+TJK,Millennials,A001_only,2
+TUN,Millennials,A001_only,2
+TUR,Millennials,A001_only,2
+TWN,Millennials,A001_only,1
+UKR,Millennials,A001_only,1
+URY,Millennials,A001_only,2
+USA,Millennials,A001_only,2
+UZB,Millennials,A001_only,2
+VEN,Millennials,A001_only,1
+VNM,Millennials,A001_only,2
+ZWE,Millennials,A001_only,2
+AND,Millennials,X007_only,1
+ARG,Millennials,X007_only,1
+ARM,Millennials,X007_only,2
+AUS,Millennials,X007_only,1
+BGD,Millennials,X007_only,2
+BOL,Millennials,X007_only,1
+BRA,Millennials,X007_only,1
+CAN,Millennials,X007_only,1
+CHL,Millennials,X007_only,1
+CHN,Millennials,X007_only,2
+COL,Millennials,X007_only,1
+CYP,Millennials,X007_only,2
+CZE,Millennials,X007_only,1
+DEU,Millennials,X007_only,1
+ECU,Millennials,X007_only,1
+EGY,Millennials,X007_only,2
+ETH,Millennials,X007_only,2
+GBR,Millennials,X007_only,1
+GRC,Millennials,X007_only,2
+GTM,Millennials,X007_only,1
+HKG,Millennials,X007_only,2
+IDN,Millennials,X007_only,2
+IND,Millennials,X007_only,2
+IRN,Millennials,X007_only,2
+IRQ,Millennials,X007_only,2
+JOR,Millennials,X007_only,2
+JPN,Millennials,X007_only,2
+KAZ,Millennials,X007_only,2
+KEN,Millennials,X007_only,1
+KGZ,Millennials,X007_only,2
+KOR,Millennials,X007_only,2
+LBN,Millennials,X007_only,2
+LBY,Millennials,X007_only,2
+MAC,Millennials,X007_only,2
+MAR,Millennials,X007_only,2
+MDV,Millennials,X007_only,2
+MEX,Millennials,X007_only,1
+MMR,Millennials,X007_only,2
+MNG,Millennials,X007_only,1
+MYS,Millennials,X007_only,2
+NGA,Millennials,X007_only,2
+NIC,Millennials,X007_only,1
+NLD,Millennials,X007_only,1
+PAK,Millennials,X007_only,2
+PER,Millennials,X007_only,1
+PHL,Millennials,X007_only,1
+PRI,Millennials,X007_only,1
+ROU,Millennials,X007_only,1
+RUS,Millennials,X007_only,1
+SGP,Millennials,X007_only,2
+SRB,Millennials,X007_only,2
+SVK,Millennials,X007_only,1
+TJK,Millennials,X007_only,2
+TUN,Millennials,X007_only,2
+TUR,Millennials,X007_only,2
+TWN,Millennials,X007_only,2
+UKR,Millennials,X007_only,2
+URY,Millennials,X007_only,1
+USA,Millennials,X007_only,1
+UZB,Millennials,X007_only,2
+VEN,Millennials,X007_only,1
+VNM,Millennials,X007_only,2
+ZWE,Millennials,X007_only,2
+AND,Millennials,Both_variables,1
+ARG,Millennials,Both_variables,1
+ARM,Millennials,Both_variables,2
+AUS,Millennials,Both_variables,1
+BGD,Millennials,Both_variables,2
+BOL,Millennials,Both_variables,1
+BRA,Millennials,Both_variables,1
+CAN,Millennials,Both_variables,1
+CHL,Millennials,Both_variables,1
+CHN,Millennials,Both_variables,2
+COL,Millennials,Both_variables,1
+CYP,Millennials,Both_variables,2
+CZE,Millennials,Both_variables,1
+DEU,Millennials,Both_variables,1
+ECU,Millennials,Both_variables,1
+EGY,Millennials,Both_variables,2
+ETH,Millennials,Both_variables,2
+GBR,Millennials,Both_variables,1
+GRC,Millennials,Both_variables,2
+GTM,Millennials,Both_variables,1
+HKG,Millennials,Both_variables,2
+IDN,Millennials,Both_variables,2
+IND,Millennials,Both_variables,1
+IRN,Millennials,Both_variables,2
+IRQ,Millennials,Both_variables,2
+JOR,Millennials,Both_variables,2
+JPN,Millennials,Both_variables,2
+KAZ,Millennials,Both_variables,2
+KEN,Millennials,Both_variables,2
+KGZ,Millennials,Both_variables,2
+KOR,Millennials,Both_variables,2
+LBN,Millennials,Both_variables,2
+LBY,Millennials,Both_variables,2
+MAC,Millennials,Both_variables,2
+MAR,Millennials,Both_variables,2
+MDV,Millennials,Both_variables,2
+MEX,Millennials,Both_variables,1
+MMR,Millennials,Both_variables,2
+MNG,Millennials,Both_variables,1
+MYS,Millennials,Both_variables,2
+NGA,Millennials,Both_variables,2
+NIC,Millennials,Both_variables,1
+NLD,Millennials,Both_variables,1
+PAK,Millennials,Both_variables,2
+PER,Millennials,Both_variables,1
+PHL,Millennials,Both_variables,1
+PRI,Millennials,Both_variables,1
+ROU,Millennials,Both_variables,1
+RUS,Millennials,Both_variables,2
+SGP,Millennials,Both_variables,2
+SRB,Millennials,Both_variables,2
+SVK,Millennials,Both_variables,1
+TJK,Millennials,Both_variables,2
+TUN,Millennials,Both_variables,2
+TUR,Millennials,Both_variables,2
+TWN,Millennials,Both_variables,2
+UKR,Millennials,Both_variables,2
+URY,Millennials,Both_variables,1
+USA,Millennials,Both_variables,1
+UZB,Millennials,Both_variables,2
+VEN,Millennials,Both_variables,1
+VNM,Millennials,Both_variables,2
+ZWE,Millennials,Both_variables,2
+AND,Gen Z,A001_only,2
+ARG,Gen Z,A001_only,2
+ARM,Gen Z,A001_only,2
+AUS,Gen Z,A001_only,2
+BGD,Gen Z,A001_only,1
+BOL,Gen Z,A001_only,2
+BRA,Gen Z,A001_only,2
+CAN,Gen Z,A001_only,2
+CHL,Gen Z,A001_only,2
+CHN,Gen Z,A001_only,2
+COL,Gen Z,A001_only,2
+CYP,Gen Z,A001_only,2
+CZE,Gen Z,A001_only,2
+DEU,Gen Z,A001_only,1
+ECU,Gen Z,A001_only,2
+EGY,Gen Z,A001_only,1
+ETH,Gen Z,A001_only,1
+GBR,Gen Z,A001_only,2
+GRC,Gen Z,A001_only,1
+GTM,Gen Z,A001_only,2
+HKG,Gen Z,A001_only,2
+IDN,Gen Z,A001_only,1
+IND,Gen Z,A001_only,1
+IRN,Gen Z,A001_only,1
+IRQ,Gen Z,A001_only,1
+JOR,Gen Z,A001_only,1
+JPN,Gen Z,A001_only,2
+KAZ,Gen Z,A001_only,1
+KEN,Gen Z,A001_only,1
+KGZ,Gen Z,A001_only,2
+KOR,Gen Z,A001_only,2
+LBN,Gen Z,A001_only,1
+LBY,Gen Z,A001_only,1
+MAC,Gen Z,A001_only,2
+MAR,Gen Z,A001_only,2
+MDV,Gen Z,A001_only,1
+MEX,Gen Z,A001_only,1
+MMR,Gen Z,A001_only,2
+MNG,Gen Z,A001_only,2
+MYS,Gen Z,A001_only,1
+NGA,Gen Z,A001_only,1
+NIC,Gen Z,A001_only,2
+NLD,Gen Z,A001_only,2
+PAK,Gen Z,A001_only,2
+PER,Gen Z,A001_only,2
+PHL,Gen Z,A001_only,1
+PRI,Gen Z,A001_only,2
+ROU,Gen Z,A001_only,2
+RUS,Gen Z,A001_only,2
+SGP,Gen Z,A001_only,2
+SRB,Gen Z,A001_only,2
+SVK,Gen Z,A001_only,2
+TJK,Gen Z,A001_only,2
+TUN,Gen Z,A001_only,1
+TUR,Gen Z,A001_only,2
+TWN,Gen Z,A001_only,2
+UKR,Gen Z,A001_only,2
+URY,Gen Z,A001_only,2
+USA,Gen Z,A001_only,2
+UZB,Gen Z,A001_only,2
+VEN,Gen Z,A001_only,2
+VNM,Gen Z,A001_only,1
+ZWE,Gen Z,A001_only,2
+AND,Gen Z,X007_only,2
+ARG,Gen Z,X007_only,2
+ARM,Gen Z,X007_only,1
+AUS,Gen Z,X007_only,2
+BGD,Gen Z,X007_only,1
+BOL,Gen Z,X007_only,2
+BRA,Gen Z,X007_only,2
+CAN,Gen Z,X007_only,2
+CHL,Gen Z,X007_only,2
+CHN,Gen Z,X007_only,1
+COL,Gen Z,X007_only,2
+CYP,Gen Z,X007_only,1
+CZE,Gen Z,X007_only,2
+DEU,Gen Z,X007_only,2
+ECU,Gen Z,X007_only,2
+EGY,Gen Z,X007_only,1
+ETH,Gen Z,X007_only,1
+GBR,Gen Z,X007_only,2
+GRC,Gen Z,X007_only,2
+GTM,Gen Z,X007_only,1
+HKG,Gen Z,X007_only,2
+IDN,Gen Z,X007_only,1
+IND,Gen Z,X007_only,1
+IRN,Gen Z,X007_only,1
+IRQ,Gen Z,X007_only,1
+JOR,Gen Z,X007_only,1
+JPN,Gen Z,X007_only,2
+KAZ,Gen Z,X007_only,1
+KEN,Gen Z,X007_only,1
+KGZ,Gen Z,X007_only,1
+KOR,Gen Z,X007_only,2
+LBN,Gen Z,X007_only,2
+LBY,Gen Z,X007_only,1
+MAC,Gen Z,X007_only,2
+MAR,Gen Z,X007_only,1
+MDV,Gen Z,X007_only,1
+MEX,Gen Z,X007_only,2
+MMR,Gen Z,X007_only,1
+MNG,Gen Z,X007_only,2
+MYS,Gen Z,X007_only,2
+NGA,Gen Z,X007_only,1
+NIC,Gen Z,X007_only,2
+NLD,Gen Z,X007_only,2
+PAK,Gen Z,X007_only,1
+PER,Gen Z,X007_only,2
+PHL,Gen Z,X007_only,2
+PRI,Gen Z,X007_only,2
+ROU,Gen Z,X007_only,2
+RUS,Gen Z,X007_only,2
+SGP,Gen Z,X007_only,2
+SRB,Gen Z,X007_only,2
+SVK,Gen Z,X007_only,2
+TJK,Gen Z,X007_only,1
+TUN,Gen Z,X007_only,1
+TUR,Gen Z,X007_only,2
+TWN,Gen Z,X007_only,2
+UKR,Gen Z,X007_only,2
+URY,Gen Z,X007_only,2
+USA,Gen Z,X007_only,2
+UZB,Gen Z,X007_only,1
+VEN,Gen Z,X007_only,2
+VNM,Gen Z,X007_only,1
+ZWE,Gen Z,X007_only,1
+AND,Gen Z,Both_variables,2
+ARG,Gen Z,Both_variables,2
+ARM,Gen Z,Both_variables,1
+AUS,Gen Z,Both_variables,2
+BGD,Gen Z,Both_variables,1
+BOL,Gen Z,Both_variables,2
+BRA,Gen Z,Both_variables,2
+CAN,Gen Z,Both_variables,2
+CHL,Gen Z,Both_variables,2
+CHN,Gen Z,Both_variables,1
+COL,Gen Z,Both_variables,2
+CYP,Gen Z,Both_variables,1
+CZE,Gen Z,Both_variables,2
+DEU,Gen Z,Both_variables,2
+ECU,Gen Z,Both_variables,2
+EGY,Gen Z,Both_variables,1
+ETH,Gen Z,Both_variables,1
+GBR,Gen Z,Both_variables,2
+GRC,Gen Z,Both_variables,2
+GTM,Gen Z,Both_variables,1
+HKG,Gen Z,Both_variables,2
+IDN,Gen Z,Both_variables,1
+IND,Gen Z,Both_variables,1
+IRN,Gen Z,Both_variables,1
+IRQ,Gen Z,Both_variables,1
+JOR,Gen Z,Both_variables,1
+JPN,Gen Z,Both_variables,2
+KAZ,Gen Z,Both_variables,1
+KEN,Gen Z,Both_variables,1
+KGZ,Gen Z,Both_variables,1
+KOR,Gen Z,Both_variables,2
+LBN,Gen Z,Both_variables,2
+LBY,Gen Z,Both_variables,1
+MAC,Gen Z,Both_variables,2
+MAR,Gen Z,Both_variables,1
+MDV,Gen Z,Both_variables,1
+MEX,Gen Z,Both_variables,2
+MMR,Gen Z,Both_variables,1
+MNG,Gen Z,Both_variables,2
+MYS,Gen Z,Both_variables,2
+NGA,Gen Z,Both_variables,1
+NIC,Gen Z,Both_variables,2
+NLD,Gen Z,Both_variables,2
+PAK,Gen Z,Both_variables,1
+PER,Gen Z,Both_variables,2
+PHL,Gen Z,Both_variables,2
+PRI,Gen Z,Both_variables,2
+ROU,Gen Z,Both_variables,2
+RUS,Gen Z,Both_variables,2
+SGP,Gen Z,Both_variables,2
+SRB,Gen Z,Both_variables,2
+SVK,Gen Z,Both_variables,2
+TJK,Gen Z,Both_variables,1
+TUN,Gen Z,Both_variables,1
+TUR,Gen Z,Both_variables,2
+TWN,Gen Z,Both_variables,2
+UKR,Gen Z,Both_variables,2
+URY,Gen Z,Both_variables,2
+USA,Gen Z,Both_variables,1
+UZB,Gen Z,Both_variables,1
+VEN,Gen Z,Both_variables,2
+VNM,Gen Z,Both_variables,1
+ZWE,Gen Z,Both_variables,1

@@ -1,0 +1,13 @@
+Generation,Configuration_A,Configuration_B,Adjusted_Rand_Index
+Baby Boomers,A001_only,X007_only,0.09574979631947186
+Baby Boomers,A001_only,Both_variables,0.22902930479846126
+Baby Boomers,X007_only,Both_variables,0.4141053263152153
+Gen X,A001_only,X007_only,0.19970760233918128
+Gen X,A001_only,Both_variables,0.19970760233918128
+Gen X,X007_only,Both_variables,1.0
+Millennials,A001_only,X007_only,0.1701368233194527
+Millennials,A001_only,Both_variables,0.14264919941775836
+Millennials,X007_only,Both_variables,0.815655588382432
+Gen Z,A001_only,X007_only,0.19802831811565436
+Gen Z,A001_only,Both_variables,0.1701368233194527
+Gen Z,X007_only,Both_variables,0.9365035915539488

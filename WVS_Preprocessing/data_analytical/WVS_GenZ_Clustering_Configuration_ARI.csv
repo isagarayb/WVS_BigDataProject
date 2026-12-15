@@ -1,0 +1,7 @@
+Configuration_A,Configuration_B,Adjusted_Rand_Index
+ward_k2,ward_k3,0.6697232575782565
+ward_k2,average_k2,0.8156329651656754
+ward_k2,average_k3,0.5439973614775726
+ward_k3,average_k2,0.4917701509077279
+ward_k3,average_k3,0.8579294470273112
+average_k2,average_k3,0.6163866093526117

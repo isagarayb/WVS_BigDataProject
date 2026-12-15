@@ -1,0 +1,13 @@
+Generation,Configuration,Silhouette,Cluster_Count,Smallest_Cluster,Largest_Cluster
+Baby Boomers,A001_only,0.42218183928519065,2,22,41
+Baby Boomers,X007_only,0.32944143512248136,2,26,37
+Baby Boomers,Both_variables,0.2769688802523597,2,26,37
+Gen X,A001_only,0.39947187514742727,2,31,32
+Gen X,X007_only,0.4256543233006292,2,24,39
+Gen X,Both_variables,0.3937311623503155,2,24,39
+Millennials,A001_only,0.43552275835022985,2,21,42
+Millennials,X007_only,0.4186756532536247,2,27,36
+Millennials,Both_variables,0.39561024531786393,2,26,37
+Gen Z,A001_only,0.3857485239638473,2,21,42
+Gen Z,X007_only,0.3106635997638404,2,26,37
+Gen Z,Both_variables,0.2604472752776031,2,27,36

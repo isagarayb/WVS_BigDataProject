@@ -1,0 +1,5 @@
+Configuration,Method,Requested_k,Actual_clusters,Silhouette,Smallest_cluster,Largest_cluster
+average_k3,average,3,3,0.3210800510954982,19,24
+ward_k3,ward,3,3,0.30588164393342465,17,27
+average_k2,average,2,2,0.2839273911230031,24,39
+ward_k2,ward,2,2,0.2604472752776031,27,36
