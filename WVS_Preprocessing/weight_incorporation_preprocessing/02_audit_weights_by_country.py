@@ -1,9 +1,13 @@
 import pandas as pd
 from pathlib import Path
 
+# Locate project folders
+BASE_FOLDER = Path(__file__).resolve().parents[1]
+SCRIPT_FOLDER = Path(__file__).resolve().parent
+
 # Locate the original WVS dataset
 file_path = (
-    Path(__file__).parent
+    BASE_FOLDER
     / "data_original"
     / "WVS_Time_Series_1981-2022_csv_v5_0.csv"
 )
@@ -74,8 +78,8 @@ final = final.sort_values("records", ascending=False)
 print("\n--- S018 BY COUNTRY ---")
 print(final.round(4).to_string())
 
-# Save results
-output_path = Path(__file__).parent / "S018_country_audit.csv"
+# Save results inside the dedicated folder
+output_path = SCRIPT_FOLDER / "S018_country_audit.csv"
 final.to_csv(output_path)
 
 print(f"\nResults saved to: {output_path}")

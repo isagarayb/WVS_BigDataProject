@@ -1,7 +1,9 @@
 import pandas as pd
 from pathlib import Path
 
-file_path = Path(__file__).parent / "data_original" / "WVS_Time_Series_1981-2022_csv_v5_0.csv"
+BASE_FOLDER = Path(__file__).resolve().parents[1]
+
+file_path = BASE_FOLDER / "data_original" / "WVS_Time_Series_1981-2022_csv_v5_0.csv"
 
 # Read only the survey weight column, in chunks
 chunks = pd.read_csv(
