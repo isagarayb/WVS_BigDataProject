@@ -1,0 +1,7 @@
+column,data_type,non_null_count,missing_count,missing_percent,unique_values
+country_iso3,str,10962,0,0.0,261
+country_name,str,10962,0,0.0,261
+year,int64,10962,0,0.0,42
+gdp_per_capita_current_usd,float64,10156,806,7.35,10083
+youth_unemployment_percent,float64,7391,3571,32.58,6770
+fertility_rate_births_per_woman,float64,10953,9,0.08,6048

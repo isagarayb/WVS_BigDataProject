@@ -1,0 +1,4 @@
+indicator,WVS_respondents_with_country_year_match,non_missing_indicator_values_after_join,missing_indicator_values_after_join,non_missing_percent_of_all_WVS_respondents,non_missing_percent_among_matched_respondents
+gdp_per_capita_current_usd,357555,356912,6237,98.28,99.82
+youth_unemployment_percent,357555,338327,24822,93.16,94.62
+fertility_rate_births_per_woman,357555,357555,5594,98.46,100.0

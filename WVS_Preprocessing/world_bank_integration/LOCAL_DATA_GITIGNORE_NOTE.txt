@@ -1,0 +1,8 @@
+Recommended entries to add to the repository-root .gitignore if they are not already covered:
+
+WVS_Preprocessing/world_bank_integration/External_Data/*.csv
+WVS_Preprocessing/world_bank_integration/External_Data/**/*.csv
+WVS_Preprocessing/world_bank_integration/External_Data/**/*.png
+WVS_Preprocessing/world_bank_integration/External_Data/**/*.txt
+
+Review before adding; generated summaries/plots may be deliverables that your team wants to keep. Do not ignore source scripts or README files.

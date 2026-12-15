@@ -1,0 +1,25 @@
+WVS–WORLD BANK INTEGRATION VALIDATION
+========================================
+WVS input rows: 363,149
+Joined output rows: 363,149
+WVS distinct country-year combinations: 301
+Matched WVS respondents: 357,555
+Unmatched WVS respondents: 5,594
+Matched respondent percentage: 98.46%
+World Bank duplicate country-year keys: 0
+WVS survey-year range: 1981–2023
+Unmatched WVS country-year combinations: 6
+
+Unmatched country-year combinations:
+COUNTRY_ALPHA  S020
+          IND  2023
+          NIR  2022
+          TWN  1998
+          TWN  2006
+          TWN  2012
+          TWN  2019
+
+Validation: WVS row count and S007 respondent IDs/order were preserved.
+Join type: LEFT JOIN on standardized ISO-3 country code and survey year.
+Missing World Bank values were retained as missing; no imputation was performed.
+S018 survey weights were retained from the WVS input and not modified.

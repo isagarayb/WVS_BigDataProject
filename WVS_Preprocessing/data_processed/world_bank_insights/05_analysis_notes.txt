@@ -1,0 +1,60 @@
+WORLD BANK INDICATORS AND WVS RELATIONSHIP ATTITUDES
+==========================================================
+Input: WVS_Preprocessing/data_processed/integration_results/01_WVS_Main_With_WorldBank.csv
+Adult respondent records: 363,149
+Country-year observations in World Bank table: 301
+
+WVS variables and coding:
+  A001: Importance of family
+    Valid codes: [1, 2, 3, 4]
+    Direction: Lower scores mean family is considered more important.
+  D027: Faithfulness for successful marriage/partnership
+    Valid codes: [1, 2, 3]
+    Direction: Lower scores mean greater importance.
+  D028: Adequate income for successful marriage/partnership
+    Valid codes: [1, 2, 3]
+    Direction: Lower scores mean greater importance.
+  D029: Same social background for successful marriage/partnership
+    Valid codes: [1, 2, 3]
+    Direction: Lower scores mean greater importance.
+  D030: Respect and appreciation for successful marriage/partnership
+    Valid codes: [1, 2, 3]
+    Direction: Lower scores mean greater importance.
+  D031: Shared religious beliefs for successful marriage/partnership
+    Valid codes: [1, 2, 3]
+    Direction: Lower scores mean greater importance.
+  D043: Common tastes/interests for successful marriage/partnership
+    Valid codes: [1, 2, 3]
+    Direction: Lower scores mean greater importance.
+  F135A: Justifiability of sex before marriage
+    Valid codes: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    Direction: Higher scores mean greater acceptance/justifiability.
+
+World Bank indicators:
+  gdp_per_capita_current_usd: GDP per capita (current US$)
+  youth_unemployment_percent: Youth unemployment (%)
+  fertility_rate_births_per_woman: Fertility rate (births per woman)
+
+Method:
+  Adult respondents only (X003 >= 18). Country-year and
+  country-year-generation summaries use positive S018
+  equilibrated weights. Unweighted valid respondent counts
+  are retained. Spearman correlations are calculated across
+  country-year summaries, separately by generation and for
+  all adults.
+
+Limitations:
+  These are ecological associations, not individual-level effects.
+  They do not establish causation. GDP, unemployment and fertility
+  describe country-year context, not each respondent's personal
+  income, employment status or family circumstances.
+  The marriage/partnership expectation items may be available only
+  in a small number of historical country-years. Check n in every
+  correlation row before interpreting it.
+  Correlations with fewer than 30 country-year observations are
+  labelled exploratory only and should not support strong conclusions.
+  In this dataset, D027-D043 have only 11 country-years. Youth
+  unemployment has only one available country-year for these items,
+  so those specific correlations are not interpretable.
+  WVS is repeated cross-sectional data, not a panel following
+  the same people over time.

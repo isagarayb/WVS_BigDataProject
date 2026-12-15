@@ -1,0 +1,16 @@
+WORLD BANK COUNTRY-YEAR DATASET PROFILE
+==========================================
+Input file: world_bank_country_year_indicators_1981_2022.csv
+Rows: 10,962
+Columns: 6
+Unique ISO-3 codes: 261
+Unique country names: 261
+Minimum year: 1981
+Maximum year: 2022
+Duplicate country-year key rows: 0
+
+NOTE: The API can include economies and territories as well as
+sovereign countries. ISO-3 count is not automatically a count of
+independent countries.
+
+This is profiling only. No rows are deleted and no values are imputed.
